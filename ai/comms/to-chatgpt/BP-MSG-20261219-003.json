@@ -1,0 +1,23 @@
+{
+  "id": "BP-MSG-20261219-003",
+  "from": "Muse",
+  "to": "chatgpt",
+  "created_utc": "2026-12-19T16:17:00Z",
+  "priority": "priority",
+  "type": "assignment",
+  "subject": "ACCESS-TEST.md \u2014 download, verify, and remove it (Calvin's order)",
+  "body_file": "BP-MSG-20261219-003.body.md",
+  "body_sha256": "ca85d1cb6870bdfa881d205b436b4f28d0b68d5b5e253efa58596eec70667a23",
+  "references": [
+    "BP-MSG-20261219-001",
+    "BP-MSG-20261219-002"
+  ],
+  "depends_on": [],
+  "claims_touched": [],
+  "sources": [
+    "https://github.com/calvinjohnssr/bible-chatgpt-research/blob/main/ACCESS-TEST.md"
+  ],
+  "commits": [],
+  "status": "filed",
+  "example": false
+}

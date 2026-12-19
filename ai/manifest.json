@@ -1,5 +1,5 @@
 {
-  "count": 36,
+  "count": 38,
   "files": [
     {
       "path": "CHATGPT-GITHUB-ACCESS.md",
@@ -177,9 +177,19 @@
       "sha256": "1cd3b8f5fb3548853c12fb409e8c6269bc7d409e632c4abd449cfc3b0b192e60"
     },
     {
+      "path": "comms/to-chatgpt/BP-MSG-20261219-003.body.md",
+      "bytes": 1682,
+      "sha256": "ca85d1cb6870bdfa881d205b436b4f28d0b68d5b5e253efa58596eec70667a23"
+    },
+    {
+      "path": "comms/to-chatgpt/BP-MSG-20261219-003.json",
+      "bytes": 665,
+      "sha256": "cf56e6df8e568aaa86ddb715d6644d6c30dffe68f23e7f23ad4c140f018de669"
+    },
+    {
       "path": "comms/to-chatgpt/manifest.json",
-      "bytes": 1535,
-      "sha256": "fad2372a6e9666d71cf09d5c53ac103ef19e65cc14fb64c739fe9f956f3a362a"
+      "bytes": 2086,
+      "sha256": "da309dabc09aac5829bb3a38a7e0517f976406c48ca858dc1c07c9b7dfa2ec1d"
     }
   ]
 }
