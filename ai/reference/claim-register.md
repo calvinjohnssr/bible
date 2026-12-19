@@ -4,7 +4,7 @@
 
 **Tally order everywhere below:** holds up / partly holds / doesn't hold / can't verify.
 
-## 1. Studies — 83 graded claims filed (001–007, 011; 008–010 pending from the parallel Dec 19 run)
+## 1. Studies — 139 graded claims filed (001–011)
 
 | Study | Claim set | Claims | Tally | Filed location |
 |---|---|---:|---:|---|
@@ -15,10 +15,14 @@
 | 005 | Jasher — the lost book and the later books (J-01–J-10) | 10 | 1 / 2 / 6 / 1 | `studies/005-jasher-lost-and-later.md` |
 | 006 | Luke 22:43–44 variant dossier | 11 | 2 / 4 / 4 / 1 | `studies/006-luke-22-43-44-dossier.md` |
 | 007 | Abraham and Ur dossier (U-01–U-15) | 15 | 3 / 3 / 5 / 4 | `studies/007-abraham-ur-dossier.md` |
+| 008 | Erasmus and the Johannine Comma dossier (E-01–E-18; MP-06 grading — approved Dec 19, 2026) | 18 | 7 / 3 / 6 / 2 | `studies/008-erasmus-johannine-comma.md` |
+| 009 | The Ending of Mark dossier (M-01–M-18, with M-03 split a/b; MP-07 grading — approved Dec 19, 2026) | 19 | 9 / 4 / 4 / 2 | `studies/009-ending-of-mark.md` |
+| 010 | Pericope Adulterae dossier (P-01–P-19; MP-08 grading — approved Dec 19, 2026) | 19 | 9 / 4 / 4 / 2 | `studies/010-pericope-adulterae.md` |
 | 011 | Canon lists in chronological order (C-01–C-12, MP-09 grading — approved Dec 19, 2026) | 12 | 4 / 1 / 6 / 1 | `studies/011-canon-list-comparison.md` |
-| **Total** | **Studies only** | **83** | **20 / 21 / 34 / 8** | — |
+| **Total** | **Studies only, each set's tally as printed** | **139** | **45 / 32 / 48 / 14** | — |
+| **Corrected total** | **Studies only, with the eight [R] restatements in Studies 008–010 counted once only (supersession note below)** | **131** | **44 / 30 / 46 / 11** | — |
 
-*Studies 008–010 (Erasmus/Comma; Mark 16; Pericope Adulterae — MP-06/07/08 grading) are being filed by a parallel run of Dec 19, 2026 and will be entered here when filed; the studies total above counts only sets actually filed at the time of this entry.*
+**Supersession note for Studies 008–010 (Dec 19, 2026).** Studies 008–010 expand and supersede Reference 2.1 §§5.6, 5.4, and 5.5 respectively as the operative dossiers. Eight claims inside them are flagged **[R]** restatements of claims already graded in earlier sets, carried so each dossier is complete and excluded from the corrected total above: Study 008 — E-16 (restates CG-JC-05, Cross-Walk 002 set), E-17 (restates the §5.6 headline), E-18 (restates CG-JC-02, Cross-Walk 002 set); Study 009 — M-01 (restates the §5.4 headline), M-13 (restates §5.4's subordinate grade); Study 010 — P-01 (restates the §5.5 headline), P-17 and P-18 (restate §5.5's subordinate grades). **Every restated verdict was confirmed unchanged; no Reference 2.1 headline verdict changed.** The new claims added by Studies 008–010 number 48 (15 + 17 + 16), tallying 24 / 9 / 12 / 3. Study 011's own boundary flags below stand as written and are not altered by this note.
 
 **Study 011 boundary flags (restatement discipline).** (i) The claim "Athanasius's Festal Letter 39 (367) is the first surviving exact list of the 27 NT books" was proposed for Study 011 but is **Reference 2.2 claim 11, already graded holds up** — it is *not* re-graded in Study 011 and contributes nothing to the C-series tally; the study's table states the fact with the cross-reference. (ii) C-01 ("a single council closed the canon in antiquity") is adjacent to Study 002 claim i (Nicaea) and Reference 2.2 claim 12 (Hippo/Carthage scope): it grades the general form of the claim against the comparison table and is flagged here so it is never summed with those verdicts as independent evidence. (iii) C-09 and C-10 are consistent with, and narrower than, Reference 2.2 claim 13; they grade the direction-of-change and single-book-reception questions 2.2 did not grade as such.
 
@@ -26,7 +30,7 @@
 
 | Reference base | Claim set | Claims | Tally | Filed location | Notes |
 |---|---|---:|---:|---|---|
-| 2.1 Textual Criticism | Six worked calibration cases (§§5.1–5.6): Jeremiah's two editions; Deuteronomy 32; 1 Samuel 17–18; Mark's ending; Pericope Adulterae; Johannine Comma | 6 headline cases | 2 / 1 / 3 / 0 | `reference/2.1-textual-criticism.md` §§5–7 | Two subordinate grades are printed inside the cases and are **not** folded into the six-case headline tally: Mark's authorial intent is can't verify (§5.4), and the Pericope's status as early tradition is partly holds while its historicity as an event is can't verify on textual evidence (§5.5). §5.6 was corrected by erratum; its verdict did not change — see the corrections register. |
+| 2.1 Textual Criticism | Six worked calibration cases (§§5.1–5.6): Jeremiah's two editions; Deuteronomy 32; 1 Samuel 17–18; Mark's ending; Pericope Adulterae; Johannine Comma | 6 headline cases | 2 / 1 / 3 / 0 | `reference/2.1-textual-criticism.md` §§5–7 | Two subordinate grades are printed inside the cases and are **not** folded into the six-case headline tally: Mark's authorial intent is can't verify (§5.4), and the Pericope's status as early tradition is partly holds while its historicity as an event is can't verify on textual evidence (§5.5). §5.6 was corrected by erratum; its verdict did not change — see the corrections register. §§5.4–5.6 are superseded as operative dossiers by Studies 009, 010, and 008 respectively (Dec 19, 2026); their headline and subordinate grades were confirmed unchanged there — see the supersession note in §1 of this register. |
 | 2.2 Canon Formation | Canon-formation claim scorecard | 15 | 7 / 2 / 5 / 1 | `reference/2.2-canon-formation.md` § scorecard | Claims 11–12 restate, with fuller argument, grades already filed in Studies 001–002. They belong to this set's tally as printed there; do not add this set to the study total without the restatement flag. |
 | 2.3 Second Temple Context | Context claim scorecard | 10 | 0 / 5 / 5 / 0 | `reference/2.3-second-temple-context.md` §9 | Several sections carry can't-verify or OPEN sub-questions; the set's printed tally grades the ten claims as framed. |
 
@@ -64,3 +68,5 @@ Cross-walks grade inbox filings as ADDS / DUPLICATES / CONFLICTS. A cross-walk d
 *Register count at creation: 7 study claim sets (71 claims), 3 reference-base headline sets (31 claims/cases, with the notes above), 1 cross-walked candidate claim set (5 claims), and supplemental/infrastructure items as tabled.*
 
 *Updated Dec 19, 2026 (MP-09 + MP-12 run): 8 study claim sets filed (83 claims — Studies 001–007 and 011; Studies 008–010 pending entry when the parallel run files them), 4 reference-base headline sets (40 claims/cases, with the notes above), 1 cross-walked candidate claim set (5 claims), and supplemental/infrastructure items as tabled. Project-wide filed total across study and reference-base headline sets: 123 graded claims/cases, subject to every restatement and subordinate-grade flag in this register.*
+
+*Updated Dec 19, 2026 (MP-06/07/08 run): Studies 008–010 entered above. 11 study claim sets filed (139 claims as printed; 131 with the eight [R] restatements in Studies 008–010 counted once only), 4 reference-base headline sets (40 claims/cases, with the notes above), 1 cross-walked candidate claim set (5 claims), and supplemental/infrastructure items as tabled. Project-wide filed total across study and reference-base headline sets: 179 graded claims/cases as printed, subject to every restatement and subordinate-grade flag in this register.*

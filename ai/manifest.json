@@ -1,5 +1,5 @@
 {
-  "count": 48,
+  "count": 51,
   "files": [
     {
       "path": "CHATGPT-GITHUB-ACCESS.md",
@@ -72,6 +72,21 @@
       "sha256": "a1d83d9389e8354892a0dd87c454af75abe13eaf498bccd11d2d134da1534c6c"
     },
     {
+      "path": "studies/008-erasmus-johannine-comma.md",
+      "bytes": 19174,
+      "sha256": "e50b3e29cc58a017fa7eec70e2a08eea63d6c0582d93dcc30afb9f0a1f8b9f56"
+    },
+    {
+      "path": "studies/009-ending-of-mark.md",
+      "bytes": 20258,
+      "sha256": "3d5b4c212ee6f61f213c9431b294f6c3f5b0186488061c5a9e8d5ca515f1254d"
+    },
+    {
+      "path": "studies/010-pericope-adulterae.md",
+      "bytes": 20170,
+      "sha256": "3e97fef9b9f5cf6771bee6fe1c23e694758156bfc78ac94de972cd9ffee05bee"
+    },
+    {
       "path": "studies/011-canon-list-comparison.md",
       "bytes": 28931,
       "sha256": "e9535bdb2f94830a461eecfefb176e005922fc5b1714822a4adb85c1ac50b560"
@@ -108,8 +123,8 @@
     },
     {
       "path": "reference/claim-register.md",
-      "bytes": 9189,
-      "sha256": "cfcf2269f996c3c841f161fd91d8d79775320d3dab694bc357de7224c9504e82"
+      "bytes": 11334,
+      "sha256": "2e00cd1dec642521c9ddb00fd18fb36290e1b2a2cd4f0890d1131cf0d9cee68e"
     },
     {
       "path": "reference/corrections-register.md",
