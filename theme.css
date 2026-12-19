@@ -381,15 +381,21 @@ nav.crumbs .csep{color:var(--faint);padding:0 .15rem}
 .sitemap .sm-name{font-weight:600;color:var(--ink)}
 .sitemap .sm-desc{color:var(--mut)}
 
+/* F-R4 (V-16): the non-sticky nav breakpoint is 900px, not 640px.
+   The V-16 re-inspection simulated narrow width by browser zoom and
+   still found the nav sticky and tall (~210px, five wrapped rows) —
+   the CSS viewport may never have crossed the old ≤640px rule, so it
+   may never have fired. At ≤900px (tablets and zoomed views included)
+   the nav is static: same content, same order, same look; it scrolls
+   away with the page instead of hovering over it. */
+@media (max-width:900px){
+  nav.main{position:static;padding:.2rem .4rem}
+}
+
 @media (max-width:640px){
   body{font-size:1.02rem}
   header.site{padding:1.9rem 1rem 1.1rem}
   header.site p{max-width:var(--wrap)}
-  /* F-R3 (V-15): at phone widths the five-section nav wraps to ~7 rows;
-     as a sticky block it covered ~40% of the viewport and clipped
-     content tops. Static here — same content, same order, same look;
-     it scrolls away with the page instead of hovering over it. */
-  nav.main{position:static;padding:.2rem .4rem}
   nav.main button,nav.main a{font-size:.68rem;letter-spacing:.09em;padding:.82rem .55rem}
   main{margin:.9rem .55rem 1.5rem;padding:1.35rem 1.05rem 2.3rem}
   main::before{inset:4px}

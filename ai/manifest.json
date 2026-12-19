@@ -173,8 +173,8 @@
     },
     {
       "path": "reference/design-change-register.md",
-      "bytes": 45667,
-      "sha256": "f02aaefa60edc1718a32ed466ace60a409f7169349b175f8acfc6a8f50b937cf"
+      "bytes": 50884,
+      "sha256": "1769d23bc89d9d7330f14e3d6954ad92146116adaa0689909add358bbf7c449c"
     },
     {
       "path": "reference/foundations-palaeography-codicology.md",
@@ -268,8 +268,8 @@
     },
     {
       "path": "reference/verification-activity-log.md",
-      "bytes": 11811,
-      "sha256": "190566c54914f31b98df2f2b867cc1c6163d878bca1ad4d49a7f25c74b73028b"
+      "bytes": 13859,
+      "sha256": "03b04d07cc887ce0e4ed0e6135a9d809fa83c29e19c6a968c667def251ec674b"
     },
     {
       "path": "sources/README.md",
