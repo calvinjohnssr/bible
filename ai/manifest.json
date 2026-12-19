@@ -1,5 +1,5 @@
 {
-  "count": 69,
+  "count": 74,
   "files": [
     {
       "path": "CHATGPT-GITHUB-ACCESS.md",
@@ -207,6 +207,11 @@
       "sha256": "61378e377f6ba6fc34ddcc672cfad083cf86a252db674235b6ae4f8bf95990d4"
     },
     {
+      "path": "reference/vaticanus-nt-layout-survey-protocol.md",
+      "bytes": 8701,
+      "sha256": "13a4afb76840861cdf2d3c33058f8d152dcaa4bf692bb1fd853236bd7b5f4db8"
+    },
+    {
       "path": "sources/README.md",
       "bytes": 229,
       "sha256": "4b8262446c1d82f92d7c59ca6e2d171f54d0662f713b712f59561a5c7cd47de4"
@@ -345,6 +350,26 @@
       "path": "cross-walks/008-chatgpt-cw006-response-and-mp22.md",
       "bytes": 21930,
       "sha256": "d74a240f07be01c8865ce40b2154071e37e3c9c56a873c6b34ea548a87ecfd72"
+    },
+    {
+      "path": "evidence-images/README.md",
+      "bytes": 4609,
+      "sha256": "aeade258a49747f128a4ab8a5054ec078e5f1117388dd8b8b6e5c5de97e89d45"
+    },
+    {
+      "path": "evidence-images/sinaiticus-q89f8-1john5.jpg",
+      "bytes": 295793,
+      "sha256": "36955ec2d54acc2b32fb0b75ba9166c414e2c027c101d35a509519cab2fce210"
+    },
+    {
+      "path": "evidence-images/vaticanus-p1303-mark16.jpg",
+      "bytes": 679720,
+      "sha256": "1908e18439420444b55abdfc1bdb72a9734bb4d798ca52c84bbd12af55eeb2df"
+    },
+    {
+      "path": "evidence-images/vaticanus-p1441-1john5.jpg",
+      "bytes": 904708,
+      "sha256": "ac115f079a858eff1eb9967dc1f32e27cc5832d2f35bc37ee37da04e7555ca77"
     }
   ]
 }
