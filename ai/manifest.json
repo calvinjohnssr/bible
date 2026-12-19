@@ -1,5 +1,5 @@
 {
-  "count": 18,
+  "count": 21,
   "files": [
     {
       "path": "CHATGPT-GITHUB-ACCESS.md",
@@ -43,8 +43,23 @@
     },
     {
       "path": "studies/003-language-writing-abraham.md",
-      "bytes": 11107,
-      "sha256": "1b85d1d8501229fb75a4d8122a3d0cce231c1f87001a4ca144259f3df2481785"
+      "bytes": 11639,
+      "sha256": "ca70c1d07c35a109c314f30091bf345f1322b7dbda7319600aecd079a44bf619"
+    },
+    {
+      "path": "studies/004-jubilees-and-the-canon.md",
+      "bytes": 27322,
+      "sha256": "52bbcf665eff172af3831f557a14d32715a512bf40cbc569d0a05908532b84ae"
+    },
+    {
+      "path": "studies/005-jasher-lost-and-later.md",
+      "bytes": 23051,
+      "sha256": "289b86f7ffb13a7669add5ade3c52b2cd0cb12852117a45c058432e697266626"
+    },
+    {
+      "path": "studies/007-abraham-ur-dossier.md",
+      "bytes": 36149,
+      "sha256": "a1d83d9389e8354892a0dd87c454af75abe13eaf498bccd11d2d134da1534c6c"
     },
     {
       "path": "studies/README.md",
