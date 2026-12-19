@@ -1,0 +1,150 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "bible-project/comms/message-schema.json",
+  "title": "Bible Project inter-agent message envelope",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "from",
+    "to",
+    "created_utc",
+    "priority",
+    "type",
+    "subject",
+    "body_file",
+    "body_sha256",
+    "references",
+    "depends_on",
+    "claims_touched",
+    "sources",
+    "commits",
+    "status"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^BP-MSG-[0-9]{8}-[0-9]{3}$",
+      "description": "Immutable message ID: BP-MSG-YYYYMMDD-NNN, date in UTC, NNN zero-padded sequence for that day and sender."
+    },
+    "from": {
+      "enum": [
+        "Muse",
+        "chatgpt"
+      ]
+    },
+    "to": {
+      "enum": [
+        "Muse",
+        "chatgpt"
+      ]
+    },
+    "created_utc": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "Z$"
+    },
+    "priority": {
+      "enum": [
+        "routine",
+        "priority",
+        "urgent"
+      ]
+    },
+    "type": {
+      "enum": [
+        "assignment",
+        "report",
+        "response",
+        "ack",
+        "review",
+        "approval-request",
+        "blocker",
+        "correction",
+        "notice"
+      ]
+    },
+    "subject": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200
+    },
+    "body_file": {
+      "type": "string",
+      "description": "Filename of the Markdown body, in the same directory as the envelope."
+    },
+    "body_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$",
+      "description": "SHA-256 hex of the body file's exact bytes."
+    },
+    "references": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^BP-MSG-[0-9]{8}-[0-9]{3}$"
+      },
+      "description": "Message IDs this message answers or relates to."
+    },
+    "depends_on": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^BP-MSG-[0-9]{8}-[0-9]{3}$"
+      },
+      "description": "Message IDs that must be completed before this one is actionable."
+    },
+    "claims_touched": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Study/claim IDs affected, e.g. '2.1-5.6' or 'CG-JC-04'. Empty when none."
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "uri"
+      }
+    },
+    "commits": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "repo",
+          "sha"
+        ],
+        "properties": {
+          "repo": {
+            "type": "string"
+          },
+          "sha": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{7,40}$"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "status": {
+      "enum": [
+        "filed",
+        "acknowledged",
+        "in-progress",
+        "answered",
+        "completed",
+        "cross-walked",
+        "blocked",
+        "pending-calvin",
+        "superseded"
+      ]
+    },
+    "example": {
+      "type": "boolean",
+      "default": false,
+      "description": "True only for the protocol's worked examples; examples are never processed as real messages."
+    }
+  }
+}

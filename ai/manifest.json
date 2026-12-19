@@ -1,5 +1,5 @@
 {
-  "count": 24,
+  "count": 26,
   "files": [
     {
       "path": "CHATGPT-GITHUB-ACCESS.md",
@@ -13,8 +13,8 @@
     },
     {
       "path": "CHATGPT-INSTRUCTIONS.md",
-      "bytes": 34300,
-      "sha256": "45172d9f84d116d7571596c61b7752f7c0ab51ac2fe329346d4eca41c51a314c"
+      "bytes": 35416,
+      "sha256": "49882c24adeea3e0e168f239bd56db5a4af6941697f149a2b3a2275580a42acc"
     },
     {
       "path": "CHATGPT-PROMPT.md",
@@ -102,6 +102,11 @@
       "sha256": "7b9bb61cca58ea3cf1611f73f2b257a623894d33fd4cbe4f80ca2fc6a61c14e8"
     },
     {
+      "path": "reference/crosswalk-003-chatgpt-worker-validation-csel.md",
+      "bytes": 14534,
+      "sha256": "f7cdd4b3a1aab9e3d94d11ecd46fcc851215c272738af2a698a7d732dce0c2ad"
+    },
+    {
       "path": "reference/source-corpus-inventory.md",
       "bytes": 43592,
       "sha256": "08d8ca27184073164f287649b2bdc39a3a5ee3903918456bcea1e4fa4620fd7c"
@@ -120,6 +125,11 @@
       "path": "ledgers/README.md",
       "bytes": 227,
       "sha256": "315d991e9937ec2246373a1a70bae8f9bb984a08a3a41455b3d067d6b888562d"
+    },
+    {
+      "path": "comms/message-schema.json",
+      "bytes": 3313,
+      "sha256": "7c576da0b4c9087f765c683c15cd5028bd0bcb7d91bf01427d9ef63f8b177f13"
     }
   ]
 }
