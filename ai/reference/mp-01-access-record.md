@@ -13,7 +13,8 @@
 |---|---|---|
 | Google Books (preview) | Cross-Walk 003 §C | No readable preview of the page obtained |
 | Web search (for the passage / page text) | Cross-Walk 003 §C | No first-hand page text obtained; one secondary assertion located (below) |
-| Internet Archive (catalogue/metadata search) | Cross-Walk 022 (December 19, 2026) | **Attempted — no IA item for the book exists.** Advanced-search by ISBN 9780199567379 returned 0 results; by title (*Priscillian*) returned 6 items, none of them Conti's book (Tillemont's *Mémoires*, 1732, ×4; Schepss, *Priscillian*, 1886; Chadwick, *Priscillian of Avila*, 1976 — a different book under a near-identical title); by creator (Marco Conti) / ISBN-in-description returned 0. The barrier is therefore not lending restriction: **the book is absent from the Internet Archive catalogue entirely**, so no IA copy — open or borrow-only — exists from which p. 34 could be examined. Route closed as attempted-with-documented-barrier; it reopens only if an IA item appears |
+| Internet Archive (catalogue/metadata search) | Cross-Walk 022 (December 19, 2026) | **Internet Archive route attempted; no matching Conti edition located through the documented ISBN and title searches** (conclusion narrowed to this form at Cross-Walk 023, at ChatGPT's recommendation — the search establishes what the documented searches found, not a catalogue-wide metaphysical absence). The searches, preserved exactly: advanced-search by ISBN 9780199567379 returned 0 results; by title (*Priscillian*) returned 6 items, none of them Conti's book (Tillemont's *Mémoires*, 1732, ×4; Schepss, *Priscillian*, 1886; Chadwick, *Priscillian of Avila*, 1976 — a different book under a near-identical title); by creator (Marco Conti) / ISBN-in-description returned 0. On those searches, no IA copy — open or borrow-only — was located from which p. 34 could be examined. Route closed as attempted-with-documented-results; it reopens if an IA item appears |
+| Publisher route (Oxford University Press catalogue) | Cross-Walk 023 (December 19, 2026) | **Attempted — catalogue record located; no free examination route.** The publisher is Oxford University Press (Oxford Early Christian Texts). OUP's catalogue lists exactly one format: **hardback, print on demand, ISBN 9780199567379, published 3 Dec 2009** (OUP Australia list price $413 AUD; the 2010 review record gives £95.00 / $175.00 cloth). The catalogue page offers **no preview, no e-book format, and no sample pages**; no Oxford Academic (Oxford Scholarship Online) full text for the volume was located in search. An inspection/desk copy is a publisher-discretion route tied to course adoption, not a free public route, and was not requested. **p. 34 is therefore not examinable through the publisher by any free route.** Purchase remains possible only with Calvin's approval (Master Plan §6) and is not recommended by this record — it is priced as a library hardback |
 
 ## Secondary corroboration held (NOT the page itself)
 
@@ -26,7 +27,6 @@
 
 ## Routes NOT attempted (absent from the record — stated, not implied)
 
-- Publisher route (Oxford University Press preview / inspection copy)
 - HathiTrust
 - Library / interlibrary-loan routes
 - Purchase (an expenditure; requires Calvin's approval under Master Plan §6 in any case)
@@ -38,6 +38,6 @@
 
 ## Status
 
-**MP-01 remains OPEN.** The p. 34 pinpoint is not first-hand; the claims that rest on the Priscillian material stand on the CSEL 18 first-hand reading plus the labelled secondary corroboration above, and no grade in the operative record depends on Conti p. 34 having been opened. Next routes, in order, when Calvin directs or a free route opens: publisher preview → HathiTrust check → library route. (Internet Archive moved from this list to attempted routes at Cross-Walk 022 — see the table above.)
+**MP-01 remains OPEN.** The p. 34 pinpoint is not first-hand; the claims that rest on the Priscillian material stand on the CSEL 18 first-hand reading plus the labelled secondary corroboration above, and no grade in the operative record depends on Conti p. 34 having been opened. Next routes, in order, when Calvin directs or a free route opens: HathiTrust check → library route. (Internet Archive moved from this list to attempted routes at Cross-Walk 022, and the publisher route at Cross-Walk 023 — see the table above.)
 
 *End of record.*

@@ -43,4 +43,16 @@ For each candidate explanation dimension, the protocol asks two questions: *what
 
 Protocol filed; the §2 comparison has **not** been run; the §3 external set is **not** assembled; Proposition C remains **OPEN**. Assembly proceeds as source-gathering under the Master Plan; any new graded claim arising follows the standing approval pattern.
 
+## 7. Amendment — sensitivity checks (added December 19, 2026, Cross-Walk 023)
+
+*The checks below were proposed in ChatGPT's CW022 response (its §7) and are adopted as a dated amendment to this protocol. They bind any future run of the §2/§3 comparison: a comparison that has not run them is incomplete, and their outcomes are reported with the comparison's own.*
+
+1. **Alternative comparison-set definitions.** Re-run the classification under at least one narrower and one broader definition of the §2 inclusion criteria (e.g., book-end columns only; all partially blank columns regardless of position). Report whether the single-fully-blank-column pattern and any distinguishability outcome survive the redefinition, or are artefacts of the set chosen.
+2. **Partial-blankness thresholds.** Vary the threshold at which a column counts as partially blank (the CORR-004 dual bases — from final text, from final writing — applied at more than one cut-off each) and report how the 15-column PB set changes membership; a conclusion that flips with the threshold is reported as threshold-dependent, not established.
+3. **Damage and image limits.** For each comparison column, record whether damage, show-through, or image quality could mask writing or ruling; columns whose images cannot exclude erased or faint writing are excluded from any "no writing" premise (the CORR-003 wording discipline applies to the whole set, not only to p. 1303).
+4. **Book-end vs quire-end position.** Classify every comparison column by its position relative to both book boundaries and quire boundaries; an explanation that predicts reservation at book-ends only is tested against quire-end blanks separately, and vice versa.
+5. **Ruling visibility.** Record ruling visibility per column as its own variable (discernible / not discernible / indeterminate at the available image), never as a binary premise; §4's table already records ruling visibility as indistinguishable — the sensitivity run states how much of the comparison that removes.
+6. **Hand and production differences.** Record hand changes and production-unit boundaries across the comparison set; a pattern confined to one hand or production unit is reported as such and is not generalised to the codex.
+7. **Outcome discipline.** If the sensitivity checks leave the evidence unable to discriminate between the competing explanations, Proposition C remains **OPEN** — the amendment changes the completeness standard for a run, never the §5 standing rule.
+
 *End of protocol.*

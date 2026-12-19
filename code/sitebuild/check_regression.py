@@ -382,6 +382,19 @@ def check_svg_text():
         report(name, "FAIL", f"svg text exit {proc.returncode}: {summary}")
 
 
+def check_claim_accounting():
+    name = "15. Claim-accounting validator — CG-ACC-001/CG-D21 (tests/claim_accounting_check.py)"
+    proc = subprocess.run(
+        [sys.executable, os.path.join(ROOT, "tests", "claim_accounting_check.py")],
+        capture_output=True, text=True)
+    tail = proc.stdout.strip().splitlines()
+    summary = tail[-1] if tail else ""
+    if proc.returncode == 0:
+        report(name, "PASS", summary)
+    else:
+        report(name, "FAIL", f"claim accounting exit {proc.returncode}: {summary}")
+
+
 def main():
     print("D-23 PRE-PUBLISH REGRESSION CHECKS — mechanically testable subset")
     print("(semantic accuracy is not machine-checkable; it stays with cross-walk review)\n")
@@ -404,6 +417,7 @@ def main():
     check_build_site_fixtures()
     check_verify_fixtures()
     check_svg_text()
+    check_claim_accounting()
     failed = [n for n, s in RESULTS if s == "FAIL"]
     print(f"\nSummary: {sum(1 for _, s in RESULTS if s == 'PASS')} PASS, "
           f"{len(failed)} FAIL, {sum(1 for _, s in RESULTS if s == 'SKIP')} SKIP")

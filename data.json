@@ -247,14 +247,18 @@
     {
       "id": "CORR-005",
       "title": "Study 007's tally line corrected to its own claim table (CORR-005)"
+    },
+    {
+      "id": "CORR-006",
+      "title": "Claim register §7.1–§7.4 re-scoped; counting-unit mapping built for Studies 001–004 (CORR-006)"
     }
   ],
   "generated": {
     "by": "site/code/sitebuild/build_data_json.py",
-    "generated_utc": "2026-12-19T22:55:27Z",
+    "generated_utc": "2026-12-19T23:37:37Z",
     "sources": {
-      "reference/claim-register.md": "11385db52375055817930705f7cab08d7863751f0a25863606146e1c15e1eecc",
-      "reference/corrections-register.md": "5b14a58e759598e8adc1dd70627e807fb4b7cd2ab2430433f97fb0a75f27564a",
+      "reference/claim-register.md": "9ba8410a867c4ba63752630ee8731f329ee542828ebb083f5dc36c5e007300ae",
+      "reference/corrections-register.md": "f167a81ea686e310baa90eed64a59d9df3a9519c934cb63fd69f0fa248fdded2",
       "site/code/sitebuild/data_snapshot.json": "c0ac0c5ecb9c8728e62b11093943e5838937d4659b4d78e4692e94454f47e64a"
     }
   },
