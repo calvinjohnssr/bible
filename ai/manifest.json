@@ -1,5 +1,5 @@
 {
-  "count": 82,
+  "count": 88,
   "files": [
     {
       "path": "CHATGPT-GITHUB-ACCESS.md",
@@ -33,8 +33,8 @@
     },
     {
       "path": "QUEUE.md",
-      "bytes": 54971,
-      "sha256": "7f608ae02668e3f928ef4465a361b529688fefa837f2297b6a6787715b064d39"
+      "bytes": 57640,
+      "sha256": "52cf297bc27e1b1277fe7f48cea98e02e3eed08bc2d2404426bda14df49e9942"
     },
     {
       "path": "README.md",
@@ -118,8 +118,8 @@
     },
     {
       "path": "reference/MASTER-PLAN.md",
-      "bytes": 49675,
-      "sha256": "c0e67a2044f38d0ca6aba30fae09ffd5a9f27d7df7684a6fb736feed8804c6da"
+      "bytes": 53200,
+      "sha256": "4461d639391fc71d05cae4bd9b68d8a0b0c91a60412e0626e1bf8f9c88316346"
     },
     {
       "path": "reference/README.md",
@@ -128,8 +128,8 @@
     },
     {
       "path": "reference/adversarial-challenge-register.md",
-      "bytes": 10937,
-      "sha256": "5b3a7afa6713ee009bf018845a73ed47a8c4ff9d6fd7344e26a6796469b1718d"
+      "bytes": 15276,
+      "sha256": "b465243235692c6b02942e9d7aa0e4c114227bc5f3615efc7c27d407058e6414"
     },
     {
       "path": "reference/approvals-record.md",
@@ -148,8 +148,8 @@
     },
     {
       "path": "reference/corrections-register.md",
-      "bytes": 9686,
-      "sha256": "2a20dc5146a264a844c450957808a0ff6bb31d7db4d36da3c8483a898cd179b4"
+      "bytes": 14714,
+      "sha256": "ac973650b6c9e045d04c2848bc287b60f9ce0c6b3767f60655fc963dd21e11b7"
     },
     {
       "path": "reference/crosswalk-001-chatgpt-worker-infrastructure.md",
@@ -208,18 +208,33 @@
     },
     {
       "path": "reference/vaticanus-nt-layout-survey-protocol.md",
-      "bytes": 9669,
-      "sha256": "e1a25323ce69c75b4a69c771f415b89f531593a8fdf8fa77bd24abc91da800e2"
+      "bytes": 11101,
+      "sha256": "d955d0f741111443e0cf92afca941647af2cc57d30077e1b368e0423a6226e39"
     },
     {
       "path": "reference/vaticanus-nt-layout-survey.md",
-      "bytes": 10531,
-      "sha256": "474ddc9ddb06694eb70f7b679bfc35cde29e5b04e2d139c2ef63b39d97dd86a9"
+      "bytes": 13475,
+      "sha256": "2d7d59b3df10d872471f0a0f9fc447c29db35f77535b6f7a86f723b091d07327"
     },
     {
       "path": "reference/vaticanus-nt-survey-data.csv",
-      "bytes": 27589,
-      "sha256": "67f69528cea5837e1e36f961d27fcc1b68b122fe718884fe221d3a1e25522b9f"
+      "bytes": 29509,
+      "sha256": "1fee665fe0f5dd2c7a1ad1c630e44d5d9d2bf9eda29543759a4bce4271bf7cbe"
+    },
+    {
+      "path": "reference/vaticanus-nt-survey-density.json",
+      "bytes": 287694,
+      "sha256": "461e1a5f9cffeaa1ae6d79d4c9bbbf64f0f3444714a46e1deeee0c57db5bd74c"
+    },
+    {
+      "path": "reference/vaticanus-nt-survey-inkscreen.md",
+      "bytes": 4405,
+      "sha256": "df5f1b379eacf26a68351ed004210278c604d046e3f4aef50c36a6b6136dccca"
+    },
+    {
+      "path": "reference/vaticanus-nt-survey-sample-manifest.md",
+      "bytes": 6492,
+      "sha256": "9f3ea75d698a98d4b4f42f5a482ebd10c7f622fbcc278fcf28f61f1a2f922d63"
     },
     {
       "path": "sources/README.md",
@@ -352,9 +367,19 @@
       "sha256": "e529f1d1f074e48eb1e21ad40ec75e24074580dafa4674cd3277d56657e62f9a"
     },
     {
+      "path": "comms/to-chatgpt/BP-MSG-20261219-016.body.md",
+      "bytes": 7303,
+      "sha256": "3fbe7bc96992fee7e532fc523b277fa983fc63fc96f9f679376786e0a5bba686"
+    },
+    {
+      "path": "comms/to-chatgpt/BP-MSG-20261219-016.json",
+      "bytes": 1624,
+      "sha256": "bc3d91254a9ae4a13f1ce7a9b0a80fa856862fcfdb8d4b6d3aab5a011b4df5ba"
+    },
+    {
       "path": "comms/to-chatgpt/manifest.json",
-      "bytes": 5833,
-      "sha256": "bf8fabc3c510b43852c9efc86f8fc03e7de96200dd6bab82e4f4a25b4fc5927f"
+      "bytes": 6351,
+      "sha256": "db185541c86da59a4fe6dc7180a77b14fe6d79135cdd8b43b60282228e5e27bf"
     },
     {
       "path": "cross-walks/005-chatgpt-master-plan.md",
@@ -390,6 +415,11 @@
       "path": "cross-walks/010-chatgpt-cw009-response.md",
       "bytes": 11643,
       "sha256": "218c2e1738131264172943c8f3768f57431ecd8d5c23c24bc1d610516ed5b472"
+    },
+    {
+      "path": "cross-walks/011-chatgpt-015-reproduction.md",
+      "bytes": 15073,
+      "sha256": "1b393c2b61e5576cfb07830956d1cfe9cc9dd4eaaa84d9053249fc51731c489a"
     },
     {
       "path": "evidence-images/README.md",

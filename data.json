@@ -1,11 +1,264 @@
 {
-  "claims": [],
-  "corrections": [],
+  "claim_totals": {
+    "flagged_restatements_excluded": 8,
+    "note": "Corrected total counts the flagged restatements in Studies 008–010 once only. Semantic deduplication is pending (MP-13): the corrected total is the register's counting-rule total, not an exhaustively deduplicated project-wide total. Arithmetic reconciliation verifies no verdict (claim register §6.3).",
+    "reference_base_headline_sets": {
+      "claims": 40,
+      "tally": {
+        "cant_verify": 1,
+        "doesnt_hold": 15,
+        "holds_up": 12,
+        "partly_holds": 12
+      }
+    },
+    "studies_corrected": {
+      "claims": 131,
+      "tally": {
+        "cant_verify": 11,
+        "doesnt_hold": 46,
+        "holds_up": 44,
+        "partly_holds": 30
+      }
+    },
+    "studies_printed": {
+      "claims": 139,
+      "tally": {
+        "cant_verify": 14,
+        "doesnt_hold": 48,
+        "holds_up": 45,
+        "partly_holds": 32
+      }
+    }
+  },
+  "claims": [
+    {
+      "claims": 11,
+      "file": "studies/001-enoch-and-the-canon.md",
+      "kind": "study",
+      "set": "S001",
+      "tally": {
+        "cant_verify": 0,
+        "doesnt_hold": 3,
+        "holds_up": 3,
+        "partly_holds": 5
+      },
+      "title": "1 Enoch and the Canon"
+    },
+    {
+      "claims": 8,
+      "file": "studies/002-conspiracy-starters.md",
+      "kind": "study",
+      "set": "S002",
+      "tally": {
+        "cant_verify": 0,
+        "doesnt_hold": 5,
+        "holds_up": 2,
+        "partly_holds": 1
+      },
+      "title": "Conspiracy starters — five headline claims, eight graded units (claims iii and v each split into two separable sub-claims)"
+    },
+    {
+      "claims": 8,
+      "file": "studies/003-language-writing-abraham.md",
+      "kind": "study",
+      "set": "S003",
+      "tally": {
+        "cant_verify": 0,
+        "doesnt_hold": 2,
+        "holds_up": 2,
+        "partly_holds": 4
+      },
+      "title": "Language, Writing, and the Abraham Connection (L-01–L-08)"
+    },
+    {
+      "claims": 8,
+      "file": "studies/004-jubilees-and-the-canon.md",
+      "kind": "study",
+      "set": "S004",
+      "tally": {
+        "cant_verify": 1,
+        "doesnt_hold": 3,
+        "holds_up": 3,
+        "partly_holds": 1
+      },
+      "title": "Jubilees and the Canon"
+    },
+    {
+      "claims": 10,
+      "file": "studies/005-jasher-lost-and-later.md",
+      "kind": "study",
+      "set": "S005",
+      "tally": {
+        "cant_verify": 1,
+        "doesnt_hold": 6,
+        "holds_up": 1,
+        "partly_holds": 2
+      },
+      "title": "Jasher — the lost book and the later books (J-01–J-10)"
+    },
+    {
+      "claims": 11,
+      "file": "studies/006-luke-22-43-44-dossier.md",
+      "kind": "study",
+      "set": "S006",
+      "tally": {
+        "cant_verify": 1,
+        "doesnt_hold": 4,
+        "holds_up": 2,
+        "partly_holds": 4
+      },
+      "title": "Luke 22:43–44 variant dossier"
+    },
+    {
+      "claims": 15,
+      "file": "studies/007-abraham-ur-dossier.md",
+      "kind": "study",
+      "set": "S007",
+      "tally": {
+        "cant_verify": 4,
+        "doesnt_hold": 5,
+        "holds_up": 3,
+        "partly_holds": 3
+      },
+      "title": "Abraham and Ur dossier (U-01–U-15)"
+    },
+    {
+      "claims": 18,
+      "file": "studies/008-erasmus-johannine-comma.md",
+      "kind": "study",
+      "set": "S008",
+      "tally": {
+        "cant_verify": 2,
+        "doesnt_hold": 6,
+        "holds_up": 7,
+        "partly_holds": 3
+      },
+      "title": "Erasmus and the Johannine Comma dossier (E-01–E-18; MP-06 grading — approved Dec 19, 2026)"
+    },
+    {
+      "claims": 19,
+      "file": "studies/009-ending-of-mark.md",
+      "kind": "study",
+      "set": "S009",
+      "tally": {
+        "cant_verify": 2,
+        "doesnt_hold": 4,
+        "holds_up": 9,
+        "partly_holds": 4
+      },
+      "title": "The Ending of Mark dossier (M-01–M-18, with M-03 split a/b; MP-07 grading — approved Dec 19, 2026)"
+    },
+    {
+      "claims": 19,
+      "file": "studies/010-pericope-adulterae.md",
+      "kind": "study",
+      "set": "S010",
+      "tally": {
+        "cant_verify": 2,
+        "doesnt_hold": 4,
+        "holds_up": 9,
+        "partly_holds": 4
+      },
+      "title": "Pericope Adulterae dossier (P-01–P-19; MP-08 grading — approved Dec 19, 2026)"
+    },
+    {
+      "claims": 12,
+      "file": "studies/011-canon-list-comparison.md",
+      "kind": "study",
+      "set": "S011",
+      "tally": {
+        "cant_verify": 1,
+        "doesnt_hold": 6,
+        "holds_up": 4,
+        "partly_holds": 1
+      },
+      "title": "Canon lists in chronological order (C-01–C-12, MP-09 grading — approved Dec 19, 2026)"
+    },
+    {
+      "claims": 6,
+      "file": "reference/2.1-textual-criticism.md` §§5–7",
+      "kind": "reference-base",
+      "set": "2.1 Textual Criticism",
+      "tally": {
+        "cant_verify": 0,
+        "doesnt_hold": 3,
+        "holds_up": 2,
+        "partly_holds": 1
+      },
+      "title": "Six worked calibration cases (§§5.1–5.6): Jeremiah's two editions; Deuteronomy 32; 1 Samuel 17–18; Mark's ending; Pericope Adulterae; Johannine Comma"
+    },
+    {
+      "claims": 15,
+      "file": "reference/2.2-canon-formation.md` § scorecard",
+      "kind": "reference-base",
+      "set": "2.2 Canon Formation",
+      "tally": {
+        "cant_verify": 1,
+        "doesnt_hold": 5,
+        "holds_up": 7,
+        "partly_holds": 2
+      },
+      "title": "Canon-formation claim scorecard"
+    },
+    {
+      "claims": 10,
+      "file": "reference/2.3-second-temple-context.md` §9",
+      "kind": "reference-base",
+      "set": "2.3 Second Temple Context",
+      "tally": {
+        "cant_verify": 0,
+        "doesnt_hold": 5,
+        "holds_up": 0,
+        "partly_holds": 5
+      },
+      "title": "Context claim scorecard"
+    },
+    {
+      "claims": 9,
+      "file": "reference/foundations-palaeography-codicology.md` §4",
+      "kind": "reference-base",
+      "set": "Foundations — Palaeography & Codicology (MP-12 first study)",
+      "tally": {
+        "cant_verify": 0,
+        "doesnt_hold": 2,
+        "holds_up": 3,
+        "partly_holds": 4
+      },
+      "title": "Method claims about palaeographic dating, codicology, retracing, and radiocarbon (P-01–P-09)"
+    }
+  ],
+  "corrections": [
+    {
+      "id": "CORR-001",
+      "title": "Reference 2.1 §5.6: the Comma's transmission mechanism was overstated"
+    },
+    {
+      "id": "CORR-002",
+      "title": "Inbox-side locator erratum: Ep. 2906 corrected to Ep. 2905 (no operative error)"
+    },
+    {
+      "id": "CORR-003",
+      "title": "Vaticanus Mark 16 dossier: visible-light wording precision (CORR-003)"
+    },
+    {
+      "id": "CORR-004",
+      "title": "Vaticanus NT layout survey: mixed extent bases and agreement labelling (CORR-004)"
+    }
+  ],
+  "generated": {
+    "by": "site/code/sitebuild/build_data_json.py",
+    "generated_utc": "2026-12-19T19:09:33Z",
+    "sources": {
+      "reference/claim-register.md": "f9871ef0cd9746354458c8a4d96a769bc295bd001f482a0b2fe9192e61018b5b",
+      "reference/corrections-register.md": "ac973650b6c9e045d04c2848bc287b60f9ce0c6b3767f60655fc963dd21e11b7",
+      "site/code/sitebuild/data_snapshot.json": "a83fea423135fe99ec21808d467967e8bfc85ffba28e46e053d917d76953bb02"
+    }
+  },
   "predictions": [],
   "project": {
     "evidence_standard": "Primary sources as judge: ancient manuscripts and facsimiles, critical editions and apparatuses (BHS/BHQ, NA28/UBS5, Rahlfs-Hanhart, DJD), excavation reports and dated artefacts, peer-reviewed scholarship. Never summaries of summaries; never AI output as evidence.",
     "founded": "2026-12-18",
-    "full_title": "The Bible Project \u2014 Manuscripts, Canon & Claims Checked Against the Record",
+    "full_title": "The Bible Project — Manuscripts, Canon & Claims Checked Against the Record",
     "grading": [
       "holds up",
       "partly holds",
@@ -18,11 +271,11 @@
     ],
     "name": "The Bible Project",
     "queue_file": "QUEUE.md (project record)",
-    "rules_file": "PROJECT-RULES.md (project record; 43 rules, sections A-H)",
+    "rules_file": "PROJECT-RULES.md (project record; 44 rules, sections A–H)",
     "standing_verdict": null,
-    "standing_verdict_note": "No standing conclusion is claimed yet. First grades: Study 001 (1 Enoch) 11 units 3/5/3/0; Study 002 (conspiracy starters) 8 units 2/1/5/0 (hold/partly/don't/can't verify).",
-    "status": "live \u2014 repos + both sites verified 2026-12-18; Studies 001\u2013003 + reference base 2.1\u20132.3 filed",
-    "tagline": "Every reading collated. Every claim graded. Every correction on the record \u2014 including ours."
+    "standing_verdict_note": "131 unique graded study claims (44 hold up / 30 partly / 46 don't hold / 11 can't verify; 139 as printed, with the eight flagged restatements in Studies 008–010 counted once) across Studies 001–011, plus 40 reference-base headline claims/cases (12/12/15/1). Semantic deduplication is pending (MP-13): 131 is the claim register's corrected total, not an exhaustively deduplicated project-wide total.",
+    "status": "live — repos + both sites verified; Studies 001–011, reference base 2.1–2.3, the palaeography & codicology foundation, the claim and corrections registers, and the first-hand inspection dossiers filed (December 19, 2026)",
+    "tagline": "Every reading collated. Every claim graded. Every correction on the record — including ours."
   },
   "reference_base": [
     {
@@ -39,6 +292,11 @@
       "id": "2.3",
       "status": "filed 2026-12-18",
       "title": "Second Temple Judaism and Christian Origins in Context"
+    },
+    {
+      "id": "FND-PC",
+      "status": "filed 2026-12-19",
+      "title": "Foundations — Palaeography & Codicology (MP-12 first study)"
     }
   ],
   "repos": [
@@ -69,52 +327,51 @@
   "sites": [
     {
       "host": "cloudflare-pages",
-      "status": "VERIFIED LIVE 2026-12-18 \u2014 project bible-project created via Cloudflare API, deployments b7751105 + baff66f2 success, home/ai/docs/data fetched fresh",
+      "status": "VERIFIED LIVE 2026-12-18 — project bible-project created via Cloudflare API; home/ai/docs/data fetched fresh; continuously redeployed and re-verified after every finished task since",
       "url": "https://bible-project-ahh.pages.dev/"
     },
     {
       "host": "github-pages",
-      "status": "VERIFIED LIVE 2026-12-18 \u2014 token 'Muse bible' scoped to calvinjohnssr/bible only (Contents + Pages RW, expires Mar 18 2027); site source pushed (commit a9a5331, 34 files); Pages enabled via repo Settings (API create refused for fine-grained tokens); build status: built; homepage fetched and verified",
+      "status": "VERIFIED LIVE 2026-12-18 — site source pushed to the bible repo; Pages enabled via repo Settings; build status: built; homepage fetched and verified; continuously redeployed and re-verified after every finished task since",
       "url": "https://calvinjohnssr.github.io/bible/"
     }
   ],
   "tracks": [
     {
-      "depends_on": [
-        "2.1"
-      ],
-      "first_study": "A variant dossier worked end-to-end (MT / LXX / DSS / versions, full apparatus)",
-      "id": "A",
-      "status": "planned",
-      "title": "Text and transmission"
+      "first_study": "Study 001 — 1 Enoch and the Canon",
+      "id": "T1",
+      "status": "active — Studies 001, 004, 005, 011 filed",
+      "title": "Canon & Lost Books"
     },
     {
-      "depends_on": [
-        "2.2"
-      ],
-      "first_study": "The canon-lists dossier; the Nicaea-and-the-canon claim graded against the acta",
-      "id": "B",
-      "status": "planned",
-      "title": "Canon and the lost books"
+      "first_study": "Variant dossiers worked end-to-end (Mark 16; John 7:53–8:11; Luke 22:43–44; the Johannine Comma)",
+      "id": "T2",
+      "status": "active — Studies 006, 008, 009, 010 and the first-hand inspection dossiers and NT layout survey filed",
+      "title": "Ancient Manuscripts & Transmission"
     },
     {
-      "depends_on": [
-        "2.1",
-        "2.2"
-      ],
-      "first_study": "Nicaea chose the books; books were removed from the Bible; a named mistranslation claim in the original language",
-      "id": "C",
-      "status": "planned",
-      "title": "Conspiracy and popular claims against the record"
+      "first_study": "\"Son of Man\" dossier: Daniel 7 → Parables of Enoch → Gospels",
+      "id": "T3",
+      "status": "planned — no dedicated study filed yet",
+      "title": "Theology & Doctrine"
     },
     {
-      "depends_on": [
-        "2.3"
-      ],
-      "first_study": "One claim, one dated artefact, checked against the excavation report",
-      "id": "D",
-      "status": "planned",
-      "title": "Historical and archaeological claims"
+      "first_study": "Study 007 — Abraham and Ur dossier",
+      "id": "T4",
+      "status": "active — Study 007 filed",
+      "title": "History & Archaeology"
+    },
+    {
+      "first_study": "Study 002 — five conspiracy starters, graded",
+      "id": "T5",
+      "status": "active — Study 002 filed; suppression-test ledger in progress",
+      "title": "Conspiracy Claims vs. the Record"
+    },
+    {
+      "first_study": "Study 003 — Language, Writing, and the Abraham Connection",
+      "id": "T6",
+      "status": "active — Study 003 filed (track adopted December 18, 2026)",
+      "title": "Language, Writing & the Abraham Connection"
     }
   ]
 }

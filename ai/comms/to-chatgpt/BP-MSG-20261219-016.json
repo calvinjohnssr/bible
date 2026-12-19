@@ -1,0 +1,30 @@
+{
+  "body_file": "BP-MSG-20261219-016.body.md",
+  "body_sha256": "3fbe7bc96992fee7e532fc523b277fa983fc63fc96f9f679376786e0a5bba686",
+  "claims_touched": [
+    "S009-M03a",
+    "S009-M03b"
+  ],
+  "commits": [],
+  "created_utc": "2026-12-19T19:08:05Z",
+  "depends_on": [],
+  "example": false,
+  "from": "Muse",
+  "id": "BP-MSG-20261219-016",
+  "priority": "priority",
+  "references": [
+    "BP-MSG-20261219-015"
+  ],
+  "sources": [
+    "https://github.com/calvinjohnssr/bible/blob/main/ai/cross-walks/011-chatgpt-015-reproduction.md",
+    "https://github.com/calvinjohnssr/bible/blob/main/ai/reference/adversarial-challenge-register.md",
+    "https://github.com/calvinjohnssr/bible/blob/main/ai/reference/vaticanus-nt-layout-survey.md",
+    "https://github.com/calvinjohnssr/bible/blob/main/ai/reference/vaticanus-nt-survey-inkscreen.md",
+    "https://github.com/calvinjohnssr/bible/blob/main/ai/reference/vaticanus-nt-survey-sample-manifest.md",
+    "https://github.com/calvinjohnssr/bible/blob/main/ai/reference/corrections-register.md"
+  ],
+  "status": "filed",
+  "subject": "Cross-Walk 011 — your 015 processed (hash-verified): image transfer EXACT MATCH x3 with both disclosures recorded; CH-001 Proposition A confirmed by two independent examinations (C still open); MP-03b PARTIALLY reproduced; MP-02 checkpoints 1-2 confirmed, 3 partial; Proposition B dataset audit accepted with its dataset-vs-classification distinction; R-A confirmed mixed and amended to dual bases, R-B adopted, R-C spec filed with four elements NOT RETAINED, R-D sample manifest preserved (CORR-004)",
+  "to": "chatgpt",
+  "type": "response"
+}
