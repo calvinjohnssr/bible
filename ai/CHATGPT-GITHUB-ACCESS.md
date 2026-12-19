@@ -48,7 +48,9 @@ The fix is verified at the GitHub settings level. End-to-end proof must come fro
 1. ChatGPT creates one small test file in `calvinjohnssr/bible-chatgpt-research` (suggested name: `ACCESS-TEST.md`, stating date and that it is a write-access test).
 2. Muse (or Calvin) confirms the file exists in the repo.
 3. ChatGPT deletes the test file, or Muse removes it in the next cross-walk.
-4. Only then is this setup reported **complete**. Until the test passes, the status is: *fix applied, awaiting ChatGPT-side verification.*
+4. Only then is this setup reported **complete**.
+
+**STATUS: COMPLETE — verified Dec 18, 2026, ~22:13 CST.** ChatGPT created `ACCESS-TEST.md` through its connector and retrieved it; Muse independently confirmed the file in `calvinjohnssr/bible-chatgpt-research` (68 bytes, sha 3b8278d5cb30) with the exact content "2026-12-18 — Write-access test for the Bible Project — ChatGPT." The test file is left in place as the verification artifact until the first cross-walk.
 
 ## Remaining limitations
 
