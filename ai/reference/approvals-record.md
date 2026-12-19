@@ -53,6 +53,12 @@
 - **Scope:** public presentation only. Executed the same day in `ai/CHATGPT-INSTRUCTIONS.md`, `ai/CHATGPT-GITHUB-ACCESS.md`, and `ai/CHATGPT-PROMPT.md` (operative copies and their `site/ai/` mirrors, kept byte-identical), in APR-001's entry above, and in the audit file itself; the full detail was first preserved in the local operations record. **No credential was created, changed, rotated, or revoked** — access, scopes, and expiry are exactly as before; only their publication changed. **Stated plainly: the removed text remains in the public git history of `calvinjohnssr/bible`** (the trim removes it from current files and future publications; a history rewrite was not ordered and is out of scope).
 - **Source:** Calvin's options-tap decision in this project's chat, Dec 19, 2026, 13:28 CST.
 
+## APR-008 — Security disclosure contact: GitHub private vulnerability reporting (Dec 19, 2026)
+
+- **Decision:** Calvin approved the contact mechanism proposed as D-32 in ChatGPT's Design Review 004: readers report security, privacy, or integrity concerns **via GitHub's private vulnerability reporting (Security Advisories) on the operative repository, `calvinjohnssr/bible`** — not by any published email address, phone number, or other private detail of Calvin's, none of which is exposed for this purpose. He gave the decision by options tap in this project's chat on Dec 19, 2026 (13:38 CST).
+- **Scope:** the disclosure route only. Executed the same day: the new public page `site/security.html` (filed under D-27 in Cross-Walk 015) carries a "Report a concern" section pointing readers to the repository's Security tab / private reporting (`https://github.com/calvinjohnssr/bible/security/advisories/new`), worded as "via GitHub's private vulnerability reporting" — the page claims nothing about the feature's enablement state. **Whether private vulnerability reporting is actually enabled on the repository is being checked separately** (the project's GitHub token may lack the Administration permission needed to toggle it); the enablement status is to be reconciled in the publishing pass and, if it cannot be enabled with current permissions, recorded as a Calvin-to-toggle item with exact steps. No credential, permission, or repository setting was changed by this entry.
+- **Source:** Calvin's options-tap decision in this project's chat, Dec 19, 2026, 13:38 CST, responding to Design Review 004 proposal D-32 as dispositioned in Cross-Walk 015.
+
 ---
 
 ## Standing notes
@@ -61,4 +67,4 @@
 2. **How this record grows.** A new Calvin decision affecting scope, grading, or governance is appended here as the next APR entry, dated, with its source, at the time it is executed — and the plan/queue approval columns are updated to cite it.
 3. **What this record is not.** It records decisions; it is not evidence for any scholarly claim, and no verdict in the claim register rests on it.
 
-*Approvals record created December 19, 2026 (Cross-Walk 005). Seven entries: APR-001–APR-007.*
+*Approvals record created December 19, 2026 (Cross-Walk 005). Eight entries: APR-001–APR-008.*

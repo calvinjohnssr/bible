@@ -22,8 +22,17 @@ built site tree, so a previously corrected condition cannot silently return:
      generated data.json must carry no "token" reference). On a match this
      script prints the file, the pattern NAME, and the line number only —
      never the matched text.
-  7. Both hosts serve the intended revision — NOT RUN here: that check
-     belongs to the publishing pass (Rule 38) and is reported SKIP.
+  7. Public-file allowlist (Cross-Walk 015, S-05) — every file in the tree
+     must fall inside the allowlisted classes below. Fail-closed: a new
+     top-level file type, a disallowed extension, or a file under an
+     unexpected directory FAILS the run. The classes describe the current
+     published inventory's shape; extending them is a deliberate edit to
+     this list, made when a cross-walk adopts a new class of file.
+  8. Both hosts serve the intended revision, and the canonical host's
+     security headers arrive — NOT RUN here: that check belongs to the
+     publishing pass (Rule 38) and is reported SKIP. Its live variant is
+     specified in the check's detail line so the publishing pass runs
+     exactly it.
 
 Scope honesty (Cross-Walk 014, adopting Design Review 003 §2): these checks
 cover the arithmetic, schema, and publication-consistency layers of
@@ -38,6 +47,13 @@ import os
 import re
 import subprocess
 import sys
+
+# The allowlist check (7) treats a stray __pycache__/*.pyc in the tree as a
+# publication violation — correctly, since the tree is the docroot. This
+# script must therefore not create one itself when check 1 imports the
+# generator. A cache left behind by OTHER tooling still fails check 7,
+# with deletion before publication as the remedy (Cross-Walk 015).
+sys.dont_write_bytecode = True
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.dirname(os.path.dirname(HERE))       # sitebuild -> code -> site/
@@ -125,7 +141,7 @@ STALE_PHRASES = [
     '"claims": []',        # CW012: empty generated arrays
     '"corrections": []',
 ]
-SWEEP_FILES = ["index.html", "overview.html", "docs.html", "ai.html", "data.json"]
+SWEEP_FILES = ["index.html", "overview.html", "docs.html", "ai.html", "security.html", "data.json"]
 
 
 def check_terminology():
@@ -142,7 +158,7 @@ def check_terminology():
         report(name, "PASS", f"{len(STALE_PHRASES)} phrases x {len(SWEEP_FILES)} surfaces, none found")
 
 
-REQUIRED = ["index.html", "overview.html", "docs.html", "ai.html", "theme.css",
+REQUIRED = ["index.html", "overview.html", "docs.html", "ai.html", "security.html", "theme.css",
             "data.json", "recent.json", "ai/manifest.json", "ai/QUEUE.md",
             "ai/reference/claim-register.md", "ai/reference/corrections-register.md",
             "ai/reference/adversarial-challenge-register.md"]
@@ -205,6 +221,43 @@ def check_credentials():
                "data.json carries no 'token' reference")
 
 
+ALLOW_TOP_NAMES = {"_headers", ".nojekyll"}
+ALLOW_TOP_EXTS = {".html", ".css", ".js", ".json", ".md"}
+ALLOW_DIR_EXTS = {
+    "ai": {".md", ".json", ".csv", ".jpg", ".jpeg", ".png"},
+    "code": {".py", ".md", ".json"},
+    "docs": {".md"},
+}
+
+
+def check_allowlist():
+    name = "7. Public-file allowlist (fail-closed; Cross-Walk 015, S-05)"
+    violations = []
+    count = 0
+    for root, _, names in os.walk(SITE):
+        for n in names:
+            p = os.path.join(root, n)
+            rel = os.path.relpath(p, SITE)
+            count += 1
+            parts = rel.split(os.sep)
+            ext = os.path.splitext(n)[1].lower()
+            if len(parts) == 1:
+                if n not in ALLOW_TOP_NAMES and ext not in ALLOW_TOP_EXTS:
+                    violations.append(f"{rel} [top-level type not allowlisted]")
+            elif parts[0] in ALLOW_DIR_EXTS:
+                if ext not in ALLOW_DIR_EXTS[parts[0]]:
+                    violations.append(f"{rel} [extension not allowlisted under {parts[0]}/]")
+            else:
+                violations.append(f"{rel} [unexpected directory {parts[0]}/]")
+    if violations:
+        report(name, "FAIL", "; ".join(sorted(violations)))
+    else:
+        report(name, "PASS",
+               f"{count} files, all inside the allowlisted classes "
+               f"(top-level names {sorted(ALLOW_TOP_NAMES)}, top-level types "
+               f"{sorted(ALLOW_TOP_EXTS)}, directories {sorted(ALLOW_DIR_EXTS)})")
+
+
 def main():
     print("D-23 PRE-PUBLISH REGRESSION CHECKS — mechanically testable subset")
     print("(semantic accuracy is not machine-checkable; it stays with cross-walk review)\n")
@@ -214,8 +267,13 @@ def main():
     check_pages()
     check_links()
     check_credentials()
-    report("7. Both hosts serve the intended revision", "SKIP",
-           "publishing-pass check under Rule 38; not runnable from the source tree")
+    check_allowlist()
+    report("8. Both hosts serve the intended revision; canonical-host headers arrive", "SKIP",
+           "publishing-pass check under Rule 38; not runnable from the source tree. "
+           "Live variant (run by the publishing pass after deploy): fetch one ai/ file "
+           "from each host and compare its SHA-256 to ai/manifest.json; curl -sI the "
+           "canonical host and compare Content-Security-Policy, Strict-Transport-Security, "
+           "X-Frame-Options, X-Content-Type-Options and Referrer-Policy against site/_headers")
     failed = [n for n, s in RESULTS if s == "FAIL"]
     print(f"\nSummary: {sum(1 for _, s in RESULTS if s == 'PASS')} PASS, "
           f"{len(failed)} FAIL, {sum(1 for _, s in RESULTS if s == 'SKIP')} SKIP")

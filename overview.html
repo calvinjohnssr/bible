@@ -5,6 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Project at a Glance — The Bible Project</title>
 <meta name="description" content="The Bible Project on one page: verdict charts, how a claim moves through the record, the Comma at 1 John 5, the blank column at Mark 16 and the Vaticanus layout survey, the master-plan phase map, and a manuscript timeline.">
+<!-- Meta-delivered CSP subset (Cross-Walk 015, S-02): mirrors the Cloudflare
+     _headers policy for hosts that cannot set response headers. A meta
+     policy cannot express frame-ancestors — framing protection exists only
+     where _headers is honoured (Cloudflare); the asymmetry is on the record
+     in ai/reference/site-security-design-audit-001.md. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <link rel="stylesheet" href="theme.css">
 </head>
 <body>
@@ -17,6 +23,7 @@
 <a href="overview.html" class="current">Project at a glance</a>
 <a href="docs.html">Documents — full library</a>
 <a href="ai.html">For AI readers</a>
+<a href="security.html">Security &amp; integrity</a>
 </div></nav>
 <main>
 
@@ -63,6 +70,17 @@
 </svg>
 <figcaption>Source: the <a href="ai/reference/claim-register.md">Claim Register</a>, corrected total (December 19, 2026) — 139 claims as printed in the studies, 131 with restated claims counted once.</figcaption>
 </figure>
+<table>
+<caption class="small">The same tally as a table (text alternative to the chart above)</caption>
+<thead><tr><th>Verdict</th><th>Claims</th><th>Of 131</th></tr></thead>
+<tbody>
+<tr><td><span class="v-holds">Holds up</span></td><td>44</td><td>33.6%</td></tr>
+<tr><td><span class="v-partly">Partly holds</span></td><td>30</td><td>22.9%</td></tr>
+<tr><td><span class="v-fails">Doesn't hold</span></td><td>46</td><td>35.1%</td></tr>
+<tr><td><span class="v-cant">Can't verify</span></td><td>11</td><td>8.4%</td></tr>
+<tr><td><strong>Total</strong></td><td><strong>131</strong></td><td><strong>100%</strong></td></tr>
+</tbody>
+</table>
 
 <figure class="diagram">
 <h3>Reference base — 40 graded headline claims and cases</h3>
@@ -82,6 +100,17 @@
 </svg>
 <figcaption>Source: the <a href="ai/reference/claim-register.md">Claim Register</a>, reference-base headline sets — a register subtotal, kept separate from the study tally above.</figcaption>
 </figure>
+<table>
+<caption class="small">The same tally as a table (text alternative to the chart above)</caption>
+<thead><tr><th>Verdict</th><th>Claims and cases</th><th>Of 40</th></tr></thead>
+<tbody>
+<tr><td><span class="v-holds">Holds up</span></td><td>12</td><td>30.0%</td></tr>
+<tr><td><span class="v-partly">Partly holds</span></td><td>12</td><td>30.0%</td></tr>
+<tr><td><span class="v-fails">Doesn't hold</span></td><td>15</td><td>37.5%</td></tr>
+<tr><td><span class="v-cant">Can't verify</span></td><td>1</td><td>2.5%</td></tr>
+<tr><td><strong>Total</strong></td><td><strong>40</strong></td><td><strong>100%</strong></td></tr>
+</tbody>
+</table>
 
 <h2>How a claim moves</h2>
 <p>Nothing enters this record by assertion. A claim starts at a primary source — an ancient manuscript page, a critical edition, an excavation report — and travels a fixed road before it counts as a finding. If a correction is ever needed, the errata loop sends the claim back for re-checking, and the correction itself is filed permanently.</p>
@@ -236,6 +265,16 @@
 </svg>
 <figcaption>Every column of Codex Vaticanus's New Testament portion (pp. 1235–1536), classified under a protocol filed before counting. Split by corpus: the original hand (864 columns) — 849 not blank / 14 partially blank / 1 completely blank; the later Apocalypse supplement (42 columns) — 41 / 1 / 0. The single completely blank column is p. 1303, column 3 — the column after Mark's ending. Partial extents are reported on both measurement bases after CORR-004; the counts are unaffected. No inference about scribal intention is drawn from layout — that is Proposition C, and it is open. Source: <a href="ai/reference/vaticanus-nt-layout-survey.md">the survey report</a> and its <a href="ai/reference/vaticanus-nt-survey-data.csv">302-row data file</a>.</figcaption>
 </figure>
+<table>
+<caption class="small">The same classification as a table (text alternative to the chart above)</caption>
+<thead><tr><th>Corpus</th><th>Not blank</th><th>Partially blank</th><th>Completely blank</th><th>Columns</th></tr></thead>
+<tbody>
+<tr><td>Original hand</td><td>849</td><td>14</td><td>1</td><td>864</td></tr>
+<tr><td>Later Apocalypse supplement</td><td>41</td><td>1</td><td>0</td><td>42</td></tr>
+<tr><td><strong>Whole New Testament portion</strong></td><td><strong>890</strong></td><td><strong>15</strong></td><td><strong>1</strong></td><td><strong>906</strong></td></tr>
+</tbody>
+</table>
+<p class="small">All 302 pages of the portion were surveyed (302 of 302). The one completely blank column is p. 1303, column 3. No inference about scribal intention is drawn from this classification — that is Proposition C of challenge CH-001, and it is open.</p>
 
 <figure class="diagram">
 <h3>Two ways of measuring the same blank space</h3>

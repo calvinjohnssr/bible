@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Security &amp; Integrity — The Bible Project</title>
+<meta name="description" content="How the Bible Project keeps its public record intact: the registers, the hash manifest and its limits, what is verified before and after every publication, the two hosts and how they differ, and how to report a concern privately.">
+<!-- Meta-delivered CSP subset (Cross-Walk 015, S-02): mirrors the Cloudflare
+     _headers policy for hosts that cannot set response headers. A meta
+     policy cannot express frame-ancestors — framing protection exists only
+     where _headers is honoured (Cloudflare); the asymmetry is on the record
+     in ai/reference/site-security-design-audit-001.md. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="stylesheet" href="theme.css">
+</head>
+<body>
+<header class="site">
+<h1>Security &amp; Integrity — The Bible Project</h1>
+<p>How this record is kept intact, what is checked before it reaches you, and what the checks cannot do — stated as plainly as the findings themselves.</p>
+</header>
+<nav class="main"><div class="wrap">
+<a href="index.html">← Project home</a>
+<a href="overview.html">Project at a glance</a>
+<a href="docs.html">Documents — full library</a>
+<a href="ai.html">For AI readers</a>
+<a href="security.html" class="current">Security &amp; integrity</a>
+</div></nav>
+<main>
+
+<h2>What this page is</h2>
+<p>This site is a research record before it is a website: graded claims, corrections, and manuscript dossiers that other work will cite. Its security goal is therefore narrow and specific — that what you read here is what the record actually says, that changes to it are visible, and that nothing private rides along with the public files. This page describes the machinery, its verification scope, and its known limitations. It publishes no credentials, no operational detail, and nothing a reader would need to take on trust that they cannot check.</p>
+
+<h2>How the record's integrity is maintained</h2>
+<p><strong>One operative record.</strong> Every claim lives in the <a href="ai/reference/claim-register.md">Claim Register</a> with its verdict; every correction the project makes to its own work is filed permanently in the <a href="ai/reference/corrections-register.md">Corrections Register</a> to an erratum standard — original wording quoted, impact quantified, entries never deleted. Outside work enters only through a filed cross-walk. The structured file <a href="data.json">data.json</a> is <em>generated</em> from those registers by a script that refuses to write anything if the registers disagree with their own totals, and it is stamped at generation with the SHA-256 hash of each source it derives from.</p>
+<p><strong>A hash manifest for the library.</strong> <a href="ai/manifest.json">ai/manifest.json</a> lists the source library's files with byte counts and SHA-256 hashes, so a reader can verify that a file they fetched is the file the manifest describes. What that does and does not guarantee is stated in full in the project's <a href="ai/reference/site-security-design-audit-001.md">Security &amp; Design Audit 001</a> — in short: it detects corruption and any tampering that does not also rewrite the manifest, and cross-checking the two hosts against each other detects a one-host divergence. Four words this project keeps distinct, because they are often blurred: <em>hashing</em> (a fingerprint), <em>authentication</em> (proof of who produced something), <em>digital signature</em> (authentication bound to a key), and <em>independent verification</em> (someone else re-checking). The manifest provides the first and enables the fourth. It is <strong>not signed</strong>, and it is served from the same hosts as the files — it is not, by itself, an authenticated root of trust, and nothing here claims otherwise. Message hashes exchanged between the project's two researchers are relayed through the project owner, which gives those artefacts tamper-evidence against the independently held copies — again, evidence relative to a retained copy, not authentication.</p>
+<p><strong>Safe handling of generated content.</strong> Pages are static. The one script on this site builds the rolling 24-hour feed from data using DOM construction and <code>textContent</code> — feed text is inserted as text, never as markup — and the site's content policy forbids external scripts, inline scripts, and inline styles outright. If a real credential were ever found in a public file, the standing protocol is revocation or rotation <em>first</em>, then investigation of its scope and exposure; deleting the file alone is never treated as remediation.</p>
+
+<h2>What is verified, and when</h2>
+<p>Before every publication, a regression suite runs against the built site: the registers re-parse and the generated totals must reconcile; study tracks must match the record; previously corrected wording is swept for and must not return; required pages must exist; internal links must resolve; the whole tree is swept for credential-shaped strings (the sweep reports file and pattern name only, never a matched value); and a public-file allowlist check fails the build if any file appears that is not in the allowlisted classes — publication fails closed, and the last verified publication is never destroyed by a failed check. After publication, the publishing pass retrieves the new files from <strong>both</strong> live hosts and, on the canonical host, confirms the security headers actually arrive on the responses.</p>
+<p><strong>Verification scope — stated exactly.</strong> The checks above are source validation, link checking, allowlist and pattern sweeps, live-host retrieval, and header confirmation. They are <em>not</em> rendered-browser testing: no headless browser exists in the project's environment, so rendered and device verification stands <strong>outstanding</strong>, and nothing on this page should be read as a visual accessibility audit. The second researcher's independent security verification (its own host fetches, repository sweep, and policy review) was still in progress at its last filing and is recorded as such in the audit; no independent security certification exists, and none is claimed.</p>
+
+<h2>Revisions</h2>
+<p><strong>Source revision.</strong> The structured record's current generation stamp stands in <a href="data.json">data.json</a> itself (its <code>generated</code> block: the generator, the generation time, and the SHA-256 of each register it derives from). As of this page's filing on December 19, 2026, that stamp reads: generated 2026-12-19T19:09:33Z, from a claim register hashing to <code>f9871ef0…</code> and a corrections register hashing to <code>ac973650…</code> — the full values are in the file. <strong>Publication revision.</strong> The site is republished as a whole after every finished task and verified on both hosts before the work is reported; the security state described here was filed as Cross-Walk 015 on December 19, 2026, and the full audit it rests on is <a href="ai/reference/site-security-design-audit-001.md">Audit 001</a> in the library.</p>
+
+<h2>The two hosts — and how they differ</h2>
+<p>This site is served from two hosts. The <strong>canonical reader-facing host is Cloudflare Pages</strong> (<a href="https://bible-project-ahh.pages.dev/">bible-project-ahh.pages.dev</a>), because it can enforce the full browser-hardening set as response headers: a strict Content Security Policy (the site's own files only; no framing by other sites; no plugins; insecure requests upgraded), HSTS, <code>nosniff</code>, and a same-origin referrer policy. The <strong>GitHub Pages mirror</strong> (<a href="https://calvinjohnssr.github.io/bible/">calvinjohnssr.github.io/bible</a>) serves byte-identical content and is verified independently at every publication, but GitHub Pages offers no way to set response headers; the pages therefore also carry the subset of the policy that a page can declare for itself, which cannot include framing protection. That asymmetry is a platform fact, recorded rather than smoothed over. Neither host is removed without the project owner's decision; the mirror's independence is itself a check on the canonical host.</p>
+
+<h2>Known limitations</h2>
+<ul>
+<li>The library hash manifest is unsigned and same-origin (see above); signed release manifests and independently retained integrity anchors are under investigation, not yet in place.</li>
+<li>The manifest covers the <code>ai/</code> library; extending it to the human-facing pages and generated files is adopted work, not yet done.</li>
+<li>Rendered-browser and device testing is outstanding (see the verification scope above).</li>
+<li>Framing protection cannot be delivered on the GitHub Pages mirror (platform limitation).</li>
+<li>Material once removed from the current public files under a past decision remains in the repository's public history; no credential value has ever been published, and the public files are swept for credential-shaped strings before every publication.</li>
+</ul>
+
+<h2>Report a concern</h2>
+<p>If you find a security, privacy, or integrity problem with this site or its repositories, please report it privately via GitHub's private vulnerability reporting for the operative repository: <a href="https://github.com/calvinjohnssr/bible/security/advisories/new">github.com/calvinjohnssr/bible — Security tab → Report a vulnerability</a>. Private reporting keeps the details out of public view until they can be checked and, if needed, corrected on the record. Please do not post security details in a public issue.</p>
+
+</main>
+<footer class="site">
+<p>The Bible Project — maintained by Calvin Lee Johns Sr. and Muse. Updated after every finished task, and verified on both hosts before it is reported. Repositories verified live December 18, 2026: github.com/calvinjohnssr/bible and github.com/calvinjohnssr/bible-chatgpt-research (public), bible-ai-collaboration (private). This site is served from both Cloudflare Pages and GitHub Pages (calvinjohnssr.github.io/bible), each verified live December 18, 2026.</p>
+</footer>
+</body>
+</html>

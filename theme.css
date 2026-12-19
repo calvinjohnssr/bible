@@ -24,7 +24,7 @@
   --ink:#241a0d;
   --body:#372a15;
   --mut:#6d5b36;
-  --faint:#99865e;
+  --faint:#71603a;           /* darkened Dec 19, 2026 (CW015, F-1): ≥4.5:1 on every parchment surface */
   /* accents — antique gold & bronze */
   --acc:#6e5316;           /* deep bronze: links, markers */
   --acc-deep:#4f3a0e;
@@ -113,7 +113,7 @@ nav.main button,nav.main a{
   text-transform:uppercase;letter-spacing:.13em;
   background:transparent;color:var(--mut);
   border:none;border-right:1px solid var(--line-soft);border-radius:0;
-  padding:.5rem .8rem;cursor:pointer;text-decoration:none;
+  padding:.8rem .8rem;cursor:pointer;text-decoration:none;
   transition:background .15s ease,color .15s ease;
 }
 nav.main .wrap > :last-child{border-right:none}
@@ -353,11 +353,15 @@ nav.main a.current::before{content:"◆ ";color:var(--gold);font-size:.85em}
   header.site{padding:1.9rem 1rem 1.1rem}
   header.site p{max-width:var(--wrap)}
   nav.main{padding:.2rem .4rem}
-  nav.main button,nav.main a{font-size:.68rem;letter-spacing:.09em;padding:.45rem .55rem}
+  nav.main button,nav.main a{font-size:.68rem;letter-spacing:.09em;padding:.82rem .55rem}
   main{margin:.9rem .55rem 1.5rem;padding:1.35rem 1.05rem 2.3rem}
   main::before{inset:4px}
   section.view > h2:first-child + p::first-letter,
   main > h2:first-child + p::first-letter{font-size:2.55em}
   table{font-size:.9rem}
   th,td{padding:.45rem .5rem}
+  /* D-30 (CW015): wide diagrams scroll at a legible minimum width instead
+     of shrinking to the frame; true stacked re-layout remains D-26 work */
+  .diagram{overflow-x:auto}
+  .diagram svg{min-width:560px}
 }

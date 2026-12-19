@@ -5,6 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Document Library — The Bible Project</title>
 <meta name="description" content="The Bible Project document library: every study, collation, reference work, and ledger as a readable page, with a status label on each.">
+<!-- Meta-delivered CSP subset (Cross-Walk 015, S-02): mirrors the Cloudflare
+     _headers policy for hosts that cannot set response headers. A meta
+     policy cannot express frame-ancestors — framing protection exists only
+     where _headers is honoured (Cloudflare); the asymmetry is on the record
+     in ai/reference/site-security-design-audit-001.md. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <link rel="stylesheet" href="theme.css">
 </head>
 <body>
@@ -16,6 +22,7 @@
 <a href="index.html">← Project home</a>
 <a href="overview.html">Project at a glance</a>
 <a href="ai.html">For AI readers — single page</a>
+<a href="security.html">Security &amp; integrity</a>
 </div></nav>
 <main>
 <h2>How statuses work here</h2>

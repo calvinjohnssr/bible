@@ -8,6 +8,12 @@
 <meta property="og:title" content="The Bible Project — Manuscripts, Canon &amp; Claims Checked Against the Record">
 <meta property="og:description" content="Every reading collated. Every claim graded. Every correction on the record — including ours.">
 <meta property="og:type" content="website">
+<!-- Meta-delivered CSP subset (Cross-Walk 015, S-02): mirrors the Cloudflare
+     _headers policy for hosts that cannot set response headers. A meta
+     policy cannot express frame-ancestors — framing protection exists only
+     where _headers is honoured (Cloudflare); the asymmetry is on the record
+     in ai/reference/site-security-design-audit-001.md. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <link rel="stylesheet" href="theme.css">
 </head>
 <body>
@@ -15,19 +21,20 @@
 <h1>The Bible Project — Manuscripts, Canon &amp; Claims Checked Against the Record</h1>
 <p>Every reading collated. Every claim graded. Every correction on the record — including ours.</p>
 </header>
-<nav class="main"><div class="wrap">
-<button data-view="home" class="active">Home</button>
-<button data-view="recent">Last 24 hours</button>
-<button data-view="tracks">Study tracks</button>
-<button data-view="claims">Claim ledger</button>
-<button data-view="corrections">Corrections</button>
-<button data-view="ai">For AI readers</button>
+<nav class="main"><div class="wrap" role="tablist" aria-label="Homepage views">
+<button data-view="home" class="active" role="tab" id="tab-home" aria-controls="home" aria-selected="true">Home</button>
+<button data-view="recent" role="tab" id="tab-recent" aria-controls="recent" aria-selected="false" tabindex="-1">Last 24 hours</button>
+<button data-view="tracks" role="tab" id="tab-tracks" aria-controls="tracks" aria-selected="false" tabindex="-1">Study tracks</button>
+<button data-view="claims" role="tab" id="tab-claims" aria-controls="claims" aria-selected="false" tabindex="-1">Claim ledger</button>
+<button data-view="corrections" role="tab" id="tab-corrections" aria-controls="corrections" aria-selected="false" tabindex="-1">Corrections</button>
+<button data-view="ai" role="tab" id="tab-ai" aria-controls="ai" aria-selected="false" tabindex="-1">For AI readers</button>
 <a href="overview.html">Project at a glance</a>
 <a href="docs.html">Documents — full library</a>
+<a href="security.html">Security &amp; integrity</a>
 </div></nav>
 <main>
 
-<section class="view" id="home">
+<section class="view" role="tabpanel" id="home">
 <h2>What this project is</h2>
 <p>This site is the public reference for a standing study of the Bible in all its witnesses — the Hebrew Bible / Old Testament, the New Testament, the deuterocanonical books, and the wider ancient literature that surrounds, quotes, rewrites, and argues with them. Each text, claim, and question is checked at PhD depth against the primary record: the ancient manuscripts themselves, critical editions and their apparatuses (BHS/BHQ, NA28/UBS5, Rahlfs–Hanhart, the DJD volumes), excavation reports and dated artefacts, and peer-reviewed scholarship in theology, textual criticism, Second Temple Judaism, early Christianity, and Ancient Near Eastern studies. This site collects the whole record: every collation, every claim verdict, and every correction — including the project's own mistakes.</p>
 <h2>The plain verdict</h2>
@@ -39,15 +46,16 @@
 <p class="small">Plain-language guide to the scores: a claim can <b>hold up</b>, hold up <b>partly</b>, <b>not hold up</b>, or be something we <b>can't verify</b> from the record. "Can't verify" is a real verdict, not a failure — it is never upgraded without evidence. Where a text survives only in fragments, that fragmentary status is stated with the verdict. Where the scholarly record is genuinely unsettled, both sides are reported with numbers, and neither is quoted as settled.</p>
 </section>
 
-<section class="view" id="recent" hidden>
+<section class="view" role="tabpanel" id="recent">
 <h2>Last 24 hours</h2>
 <p><span class="badge">Window: past 24 hours</span> New posts only — studies filed, collations completed, ledger updates, corrections, site milestones — newest first. The window is enforced in your browser: anything older than 24 hours drops off on its own, so this section resets continuously and starts again as new work lands. <span id="recent-when" class="small"></span></p>
 <div id="recent-list"><p class="small">Loading the last 24 hours…</p></div>
+<noscript><p class="small">This window is assembled by JavaScript, which your browser has unavailable or blocked; the feed itself is plain data at <a href="recent.json">recent.json</a>, and everything in it also stands permanently in the views and library linked from this page. Nothing on this page requires JavaScript to be read.</p></noscript>
 <p class="small" id="recent-empty" hidden>Nothing in the last 24 hours — the window resets as new work lands.</p>
 <p class="small">Everything posted here also lands permanently in the Study tracks, the Claim ledger and the <a href="docs.html">Document Library</a> — this feed is only the rolling window. Feed data: <a href="recent.json">recent.json</a>.</p>
 </section>
 
-<section class="view" id="tracks" hidden>
+<section class="view" role="tabpanel" id="tracks">
 <h2>Study tracks</h2>
 <p>Six tracks organise the work. Each opens with a scoping study — what survives, in which witnesses, in which editions — then claim-by-claim work. Statuses below are the filed state of the record (December 19, 2026); the full track definitions are in the project record (<code>reference/study-tracks.md</code>).</p>
 <article class="version">
@@ -82,19 +90,19 @@
 </article>
 </section>
 
-<section class="view" id="claims" hidden>
+<section class="view" role="tabpanel" id="claims">
 <h2>Claim ledger</h2>
 <p>Every graded claim in the project, with its verdict, its witnesses, and the study that graded it. The structured form lives in <a href="data.json">data.json</a>.</p>
 <div class="pending"><strong>131 unique graded claims</strong> across Studies 001–011: 44 hold up, 30 partly hold, 46 don't hold, 11 can't verify. The studies as printed carry 139 claims; the eight claims Studies 008–010 restate from earlier work are flagged and counted once. The reference base adds 40 graded headline claims and cases (12 / 12 / 15 / 1), kept as a separate subtotal. Semantic deduplication is still pending (MP-13), so 131 is the register's corrected total — not an exhaustively deduplicated project-wide total, and arithmetic reconciliation verifies no verdict. The authoritative register is the <a href="ai/reference/claim-register.md">Claim Register</a>; the structured form is <a href="data.json">data.json</a>, generated from that register.</div>
 </section>
 
-<section class="view" id="corrections" hidden>
+<section class="view" role="tabpanel" id="corrections">
 <h2>Corrections</h2>
 <p>Corrections in this project are held to the standard of a published research erratum: the original claim quoted exactly, the full re-check shown, the scope swept, the impact quantified, and a permanent ledger entry. Entries are never deleted or quietly edited.</p>
 <div class="pending"><strong>Four entries stand in the corrections register</strong> — and the ledger opened exactly as promised, with the project's own errors. CORR-001: the Comma's transmission mechanism was overstated in Reference 2.1 §5.6 (certainty wording corrected; no grade changed). CORR-002: an inbox-side locator erratum (Ep. 2906 → Ep. 2905), recorded so the wrong locator is never imported. CORR-003: visible-light wording precision in the Vaticanus Mark 16 dossier. CORR-004: measurement-basis consistency and agreement labelling in the Vaticanus layout survey. Every entry quotes the original exactly and quantifies the impact; the full register is the <a href="ai/reference/corrections-register.md">Corrections Register</a>.</div>
 </section>
 
-<section class="view" id="ai" hidden>
+<section class="view" role="tabpanel" id="ai">
 <h2>For AI readers</h2>
 <p>The entire record as one clean page, built to be ingested in a single fetch, is at <a href="ai.html">ai.html</a>. The Markdown source library is under <code>ai/</code>, indexed by <code>ai/README.md</code> with byte counts and SHA-256 hashes in <code>ai/manifest.json</code>. The structured record is <a href="data.json">data.json</a>; the rolling 24-hour feed is <a href="recent.json">recent.json</a>.</p>
 <p><strong>Statuses are part of the record.</strong> A document labelled SUPERSEDED, DISREGARDED, FRAGMENTARY, or WITHDRAWN must never be quoted as operative. Outside work (including the companion ChatGPT research repo) is an inbox, not a second record: nothing from it enters this record except through a filed cross-walk.</p>
