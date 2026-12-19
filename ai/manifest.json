@@ -1,5 +1,5 @@
 {
-  "count": 23,
+  "count": 24,
   "files": [
     {
       "path": "CHATGPT-GITHUB-ACCESS.md",
@@ -73,8 +73,8 @@
     },
     {
       "path": "reference/2.1-textual-criticism.md",
-      "bytes": 34043,
-      "sha256": "9fb7a53fc40d0d54da078d500599ebf90ca751b01569c6d6f782a59b5206da19"
+      "bytes": 34352,
+      "sha256": "6183a6151c8fd76a6edad4c1983581dfa554fa7f144e2a0241feee62e7f06dd7"
     },
     {
       "path": "reference/2.2-canon-formation.md",
@@ -95,6 +95,11 @@
       "path": "reference/crosswalk-001-chatgpt-worker-infrastructure.md",
       "bytes": 5382,
       "sha256": "3f92f39ea1e0c490939ca367f361cabffc56aeec14273948ccfa62e0526f8924"
+    },
+    {
+      "path": "reference/crosswalk-002-chatgpt-johannine-comma.md",
+      "bytes": 14820,
+      "sha256": "7b9bb61cca58ea3cf1611f73f2b257a623894d33fd4cbe4f80ca2fc6a61c14e8"
     },
     {
       "path": "reference/source-corpus-inventory.md",
