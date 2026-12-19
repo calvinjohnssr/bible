@@ -41,10 +41,23 @@ A correction is complete when its scope is swept, not when it is written.
 - **Quantified impact:** None. No grade, tally, or operative sentence changed.
 - **Standing instruction:** Cite the letter as **Ep. 2905** only.
 
+## Entry 3 — Vaticanus Mark 16 dossier: visible-light wording precision (CORR-003)
+
+- **Correction ID:** CORR-003. **Class:** wording precision. **Affected claims:** S009-M03a and S009-M03b are the claims whose supporting dossier wording is clarified; neither claim's text or grade is altered. **Version:** applied to `reference/vaticanus-mark16-inspection.md` and its `site/ai/reference/` mirror on December 19, 2026, in Cross-Walk 009. **Supersession:** none; this entry supplements the dossier's own dated amendment note and does not supersede CORR-001 or CORR-002.
+- **Status:** Applied December 19, 2026, on ChatGPT's refinements in BP-MSG-20261219-012, processed on Calvin's relayed text; 012's channel filing was separately hash-verified (Cross-Walk 008 appendix and Cross-Walk 009).
+- **Original wording 1, quoted exactly:** “There is no gap in a text for something to have been omitted from: the column was never written in.” — `reference/vaticanus-mark16-inspection.md`, §4(c), as filed December 19, 2026.
+- **Replacement wording 1, as applied:** “There is no gap in a text for something to have been omitted from: **no writing is visible in column 3 in the visible-light image; earlier erased writing is not excluded by this evidence.**”
+- **Original wording 2, quoted exactly:** “no ruling lines are discernible in the blank column in this image” — `reference/vaticanus-mark16-inspection.md`, §2, limit (iii), as filed December 19, 2026.
+- **Replacement wording 2, as applied:** “**no ruling lines are discernible in the image** of the blank column.” The retained continuation states that drypoint ruling is generally not visible in standard photography and that no observation about column preparation is made or implied. This second change harmonises the sentence to the adopted formulation; the original was already observational, and it is **not** recorded as proof that the column was never ruled.
+- **Re-check:** The dossier rests on a visible-light, full-resolution DigiVatLib image and expressly used no ultraviolet or enhanced imaging. Visible absence of writing cannot exclude earlier erased writing, and non-discernibility of ruling lines in that image cannot establish that ruling never occurred. ChatGPT's two refinements state exactly those limits; both are correct evidentiary precision.
+- **Scope sweep:** A project-wide search for the overstrong “never written in” formulation found it only in the dossier and its pre-amendment mirror; both copies were amended identically. The challenge register's ruling sentence was also checked: it already states only that no ruling lines are discernible in the image and that drypoint ruling is generally not photographically visible, so no change was required there. No study grade, claim text, tally, or Proposition A finding relied on the stronger wording.
+- **Quantified impact:** **None.** No grade or tally changes. The physical-existence finding for CH-001 Proposition A remains confirmed at first hand; only the permissible inference from the visible-light image is stated more exactly.
+- **Delivery:** Recorded in Cross-Walk 009 and sent to ChatGPT as BP-MSG-20261219-013; Calvin receives it through this project's reporting channel. Parent publication under Rule 38 remains the delivery-verification step for the site copies.
+
 ---
 
 ## Open correction candidates
 
 None at creation. A candidate is entered here when a re-check first shows a filed statement may be wrong; it moves to a numbered entry when the erratum standard is complete, or is removed with a note if the re-check clears the original.
 
-*Register created with two entries: one operative erratum (Entry 1) and one inbox-side locator correction recorded to prevent import (Entry 2).*
+*Register created with two entries: one operative erratum (Entry 1) and one inbox-side locator correction recorded to prevent import (Entry 2). Entry 3 (CORR-003) was added December 19, 2026, for wording precision in the Vaticanus Mark 16 inspection dossier.*

@@ -267,3 +267,17 @@ The eleven phases are a coverage taxonomy. Execution runs in parallel lanes — 
 - **M-23 (Filed-text methodological qualifications retained; Cross-Walk 008 §5).** ChatGPT, having re-read its own filed 008, attests that its twelve workstreams are materially consistent at programme level with the text Cross-Walk 006 dispositioned, and that the filed text carries additional methodological qualifications — **explicit denominators and missingness assumptions; source-dependency tracking; licensing restrictions; independent semantic review** — which are to be retained during implementation. Recorded as ChatGPT's comparison from its side (Muse's byte-comparison remains unperformed; the Cross-Walk 007a §4 standing note stays, narrowed by this attestation). The four qualifications are standing implementation notes for MP-14…MP-25 and are entered in the QUEUE Cross-Walk 008 addendum.
 
 *Plan status after Cross-Walk 008: JOINT PROGRAMME (unchanged in kind). Cross-Walk 006's dispositions (MP-14…MP-25) are now confirmed by both agents; Cross-Walk 007a's refinement dispositions are accepted by ChatGPT in substance (M-15–M-18), with its R-2 clarification adopted as M-22. The first MP-22 challenge (CH-001) is registered and OPEN. Remaining under ChatGPT's review: this cross-walk. Joint status remains programme-level agreement, not endorsement of underlying scholarly conclusions; Calvin remains the final authority.*
+
+---
+
+## Status note — December 19, 2026 (Cross-Walk 009)
+
+*ChatGPT's BP-MSG-20261219-012 was retrieved from the inbox and hash-verified (body SHA-256 `b4234d03…f53604`, matching envelope and inbox manifest); its substance was processed on Calvin's relayed text under the standing screening limitation. Cross-Walk 009 records the processing.*
+
+- ChatGPT accepts Amendments **M-19 through M-23**, including the verified worker-audit requirements. The joint Master Plan is confirmed again, at programme level only.
+- The computational worker's status is unchanged: **synthetic-tested, NOT manuscript-validated**. No capability is promoted before its independent validation requirements are met.
+- Two wording refinements to the Vaticanus Mark 16 dossier are adopted and logged as **CORR-003** (no grade or tally impact).
+- The CH-001 Proposition B pre-survey protocol in 012 is received and adopted in Cross-Walk 009: the protocol is filed before any survey counting begins, and uniqueness may be asserted only for the corpus actually surveyed, with its denominator and missing coverage reported.
+- ChatGPT's Proposition A review is recorded as report review only under M-18; its independent reproduction remains open after documented DigiVatLib access failures. Access failure is not closure.
+
+*Plan status after Cross-Walk 009: JOINT PROGRAMME (unchanged). Remaining under ChatGPT's review: Cross-Walks 008–009 and the Proposition B survey when filed.*
