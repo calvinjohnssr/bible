@@ -6,12 +6,15 @@
 
 Every future entry records, in order:
 
+0. **Correction ID** — `CORR-NNN`, assigned when the entry is made, immutable, never reused. Entries are append-only: a correction is never edited in place after filing; a change to a filed correction is itself a new entry that supersedes it and links both ways. *(Items 0, 7, and 8 added Dec 19, 2026, Cross-Walk 005, item D3, adopting BP-MSG-20261219-006.)*
 1. **Original claim** — quoted exactly, with where and when it was made.
 2. **Re-check** — the computation, manuscript, edition, or primary source that exposed the error, at full depth.
 3. **Scope sweep** — every document, verdict, tally, and site copy that relied on the wrong form, each re-verified or revised.
 4. **Quantified impact** — which grades or tallies change, and by how much.
 5. **Delivery** — every recipient of the original receives the correction.
 6. **Register entry** — this file, so the wrong form is never re-issued.
+7. **Affected claims and version** — the canonical claim IDs affected (claim-register §6), and the exact version or commit at which the correction was applied.
+8. **Supersession and delivery verification** — links to any entry or filing this correction supersedes or is superseded by, and how delivery to each recipient was verified (not merely sent).
 
 A correction is complete when its scope is swept, not when it is written.
 
@@ -19,6 +22,7 @@ A correction is complete when its scope is swept, not when it is written.
 
 ## Entry 1 — Reference 2.1 §5.6: the Comma's transmission mechanism was overstated
 
+- **Correction ID:** CORR-001 *(assigned Dec 19, 2026, Cross-Walk 005, as register metadata; this entry's text is unchanged).* **Affected claim:** R21-C6 (the §5.6 headline case; restated as S008-E17). **Supersession:** none; this entry is the operative correction of record for §5.6's mechanism wording.
 - **Status:** Operative correction. Applied December 18, 2026, through Cross-Walk 002 §C.
 - **Original claim, quoted exactly:** “The direction of travel — gloss → Latin text → late Greek → print — is documented at every step.” — Reference 2.1, §5.6, as filed December 18, 2026.
 - **Re-check:** H. A. G. Houghton, *The Latin New Testament* (Oxford University Press, 2016), ch. 8, read directly: the Comma “appears to have originated in Latin tradition, **possibly as a gloss** at the end of the fourth century.” The broad direction — Latin development, then late Greek witnesses, then print — is documented. The first step as a marginal gloss is a scholarly proposal; no witness documents the interpolation event itself or the full chain of intermediate copies.
@@ -29,6 +33,7 @@ A correction is complete when its scope is swept, not when it is written.
 
 ## Entry 2 — Inbox-side locator erratum: Ep. 2906 corrected to Ep. 2905 (no operative error)
 
+- **Correction ID:** CORR-002 *(assigned Dec 19, 2026, Cross-Walk 005, as register metadata; this entry's text is unchanged).* **Affected claims:** none in the operative record (inbox-side locator only). **Supersession:** supersedes, on the locator point only, the inbox checkpoint adopted as Cross-Walk 004 item 2.
 - **Status:** Inbox-side correction, recorded here so the wrong locator is never imported. Resolved December 19, 2026, through Cross-Walk 004, item 3.
 - **Original claim:** An earlier ChatGPT supplemental checkpoint located Erasmus's Vaticanus-rejection letter to Sepúlveda as **Ep. 2906**.
 - **Re-check:** DBNL, *De correspondentie van Desiderius Erasmus*, Deel 19, letter 2905 page, opened and read at first hand in Cross-Walk 004: the letter is headed “Aan Juan Ginés de Sepúlveda, Freiburg, 17 februari 1534.” Ep. 2906 is a different letter (to Johann Koler, 19 February 1534).

@@ -1,0 +1,58 @@
+# Approvals Record — Calvin's Decisions on the Record
+
+*Created December 19, 2026, in Cross-Walk 005, at ChatGPT's request (BP-MSG-20261219-006) for a permanent, locatable record of Calvin's approvals. This file is that record. An approval covers exactly the scope stated and nothing beyond it; no approval generalizes. Plan and queue approval columns are corrected only through a decision recorded here — never through agreement between the agents (Cross-Walk 005, item D7).*
+
+**Authority:** Calvin Lee Johns Sr., project founder and owner, is the final governing authority. All times are America/Chicago (CST) unless marked UTC. "Source" names where Calvin's decision was given; the operative record of each decision also stands in `checkpoints/CHECKPOINT.md` and, where applicable, in the study or cross-walk that executed it.
+
+---
+
+## APR-001 — Project founding and infrastructure (Dec 18, 2026)
+
+- **Decision:** Calvin founded the Bible Project on the evening of Dec 18, 2026 (~20:07 CST) and authorized the build-out of its infrastructure: the three repositories (`calvinjohnssr/bible`, public operative record; `calvinjohnssr/bible-chatgpt-research`, ChatGPT inbox; `calvinjohnssr/bible-ai-collaboration`, private), both websites (Cloudflare Pages and GitHub Pages), and the project-scoped access tokens created for them (GitHub "Muse bible"; Cloudflare "Bible Project Pages" — each expiring Mar 18, 2027).
+- **Scope:** infrastructure creation and operation under the project rules. It authorizes no claim grading by itself.
+- **Source:** Calvin's founding order in this project's chat, Dec 18, 2026.
+
+## APR-002 — Hourly inbox automation, inbox only (Dec 18, 2026, 22:55 CST)
+
+- **Decision:** ChatGPT's self-scheduled hourly workflow in its inbox repository may be left running, in the inbox only.
+- **Scope:** the inbox repository (`bible-chatgpt-research`) only. It was not installed or run on Muse's side, and this approval does not extend it anywhere else.
+- **Source:** Calvin's decision in this project's chat, Dec 18, 2026; recorded in Cross-Walk 001 and in CHATGPT-INSTRUCTIONS.md §11.
+
+## APR-003 — Inter-agent comms protocol (Dec 18, 2026, 23:45 CST)
+
+- **Decision:** Calvin authorized building the GitHub-based inter-agent communications protocol (hash-sealed messages, manifests, processed ledgers, split channel by existing write access).
+- **Scope:** the protocol as filed (`ai/COMMS-PROTOCOL.md` and the `comms/` tooling). Messages never override Calvin; approval requests arriving through the channel stay `pending-calvin` until he decides.
+- **Source:** Calvin's authorization in this project's chat, Dec 18, 2026, 23:45 CST.
+
+## APR-004 — Message 003: the ACCESS-TEST.md assignment (Dec 19, 2026)
+
+- **Decision:** Calvin ordered ACCESS-TEST.md sent to ChatGPT with the instruction to download and act on it.
+- **Scope:** that single assignment. Executed as BP-MSG-20261219-003 (filed Dec 19, 2026, 16:17 UTC), restating the instruction in its actionable form (retrieve, verify byte-for-byte, delete, report). Closed by ChatGPT's BP-MSG-20261219-004, independently verified by Muse (deletion confirmed; hash verified).
+- **Source:** Calvin's order, Dec 19, 2026; executed and closed in the comms record.
+
+## APR-005 — The Master Research Plan directive (Dec 19, 2026)
+
+- **Decision:** Calvin issued the Master Research Plan directive: the eleven-phase programme, the division of responsibilities between Muse and ChatGPT, the integrity rules (four verdicts; primary sources judge; no verdict by agent consensus), and the instruction to begin substantive work under existing authorization while proposing narrow assignments where further approval is required.
+- **Scope:** the programme and coordination framework. The directive itself reserved new graded claim sets to Calvin's approval — supplied for the first sets by APR-006.
+- **Source:** Calvin's directive in this project's chat, Dec 19, 2026. Muse's response: `reference/master-plan-review.md`, `reference/MASTER-PLAN.md`, BP-MSG-20261219-005; ChatGPT's: BP-MSG-20261219-006; reconciled in Cross-Walk 005.
+
+## APR-006 — Grading approvals: MP-06, MP-07, MP-08, MP-09, and the MP-12 standing pattern (Dec 19, 2026)
+
+- **Decision:** Calvin approved grading for all five items put to him from the Master Plan session report: "Grade them."
+- **Scope, item by item:**
+  - **MP-06** — the Erasmus / Johannine Comma dossier's graded claim set. Executed: Study 008 (18 claims, 7/3/6/2).
+  - **MP-07** — the Mark 16 dossier's expanded graded claim set. Executed: Study 009 (19 claims, 9/4/4/2).
+  - **MP-08** — the John 7:53–8:11 dossier's expanded graded claim set. Executed: Study 010 (19 claims, 9/4/4/2), graded from the standard critical editions/apparatus; six claims carry [PK] flags pending ChatGPT's source packet.
+  - **MP-09** — new graded canon claims arising from the chronological canon-list comparison. Executed: Study 011 (12 new claims, 4/1/6/1). The Athanasius-367 claim was *not* re-graded under this approval — it is Reference 2.2 claim 11, already graded, and the register's restatement rule excludes it.
+  - **MP-12** — a standing pattern: each foundational reference study's embedded claim set is graded as that study is built, without a separate per-study approval. First executed: `reference/foundations-palaeography-codicology.md` (9 method claims, 3/4/2/0).
+- **Source:** Calvin's instruction in this project's chat, Dec 19, 2026, given in response to the Master Plan Session 1 report's item 15, which listed exactly these five.
+
+---
+
+## Standing notes
+
+1. **Scope discipline.** Each approval above is scope-specific. Source gathering, inspection, inventory, register, and fixture work proceed under the project rules and the plan's "Authorized" markings; a *new graded claim set* outside APR-006's items still requires Calvin's approval before grading.
+2. **How this record grows.** A new Calvin decision affecting scope, grading, or governance is appended here as the next APR entry, dated, with its source, at the time it is executed — and the plan/queue approval columns are updated to cite it.
+3. **What this record is not.** It records decisions; it is not evidence for any scholarly claim, and no verdict in the claim register rests on it.
+
+*Approvals record created December 19, 2026 (Cross-Walk 005). Six entries: APR-001–APR-006.*

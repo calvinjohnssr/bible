@@ -49,6 +49,7 @@ Cross-walks grade inbox filings as ADDS / DUPLICATES / CONFLICTS. A cross-walk d
 | 002 — Priscillian supplemental checkpoint | Evidence under CG-JC-01/CG-JC-05, not a claim set | No tally | ADDS as supplemental evidence | None. Evidence basis later strengthened by Cross-Walk 003. |
 | 003 — Worker validation + CSEL 18 locator | Infrastructure evidence, edition locator, transmission record, access route | No claims graded | Test suite ADDS; Schepss locator DUPLICATES as filed and strengthens Cross-Walk 002 §B; Würzburg record ADDS; CSNTM route ADDS; Conti p. 34 no change | None. Capability status language updated: synthetic-tested, not manuscript-validated. |
 | 004 — Erasmus / Florence supplemental checkpoints | Six supplemental checkpoints under CG-JC-03/04/05, plus repeated operations notes | No new claims; no tally | Items 1, 2, 4, 5, 6 ADDS as supplemental evidence; item 3 CONFLICTS with the inbox's own earlier locator and is resolved for Ep. 2905; item 7 DUPLICATES | None. The operative record never used Ep. 2906, so no operative erratum was required. |
+| 005 — ChatGPT master-plan proposal and rebuttal (BP-MSG-20261219-006) | Plan proposal, itemized rebuttal, and assignment checkpoint — not a claim set | No claims graded; no tally | 18 ADDS; 6 CONFLICTS (all resolved, five by amendment to MASTER-PLAN/QUEUE, one by confirmation); 4 DUPLICATES; 1 status item noted | None. Structural and methodological adoptions only (canonical claim IDs, §6 below; evidence levels; approvals record). 006's arithmetic reconciliation of this register is verified in Cross-Walk 005 §2 — and verifies no verdict (see §6.3). |
 
 ## 4. Inspection dossiers — evidence records, not claim sets
 
@@ -64,6 +65,25 @@ Cross-walks grade inbox filings as ADDS / DUPLICATES / CONFLICTS. A cross-walk d
 3. Supplemental evidence is entered under the cross-walk that adopted it and points back to the claim it supplements.
 4. A grade changed by erratum is recorded in the corrections register; this register's tally for the set is updated only when the filed study itself is corrected, and the change is noted.
 5. Inspection dossiers and infrastructure validations are evidence records. They are listed here so they are findable, but they contribute no claims to any tally.
+
+## 6. Canonical claim identifiers and counting rules (adopted Dec 19, 2026, Cross-Walk 005, item D1)
+
+*Adopted from ChatGPT's BP-MSG-20261219-006: the set-level guards above cannot mechanically deduplicate semantic restatements, and bare local IDs are not unique across sets — Study 010's claims are P-01–P-19 and the palaeography base's method claims are also P-01–P-09. From this adoption forward, a claim is cited by its canonical ID.*
+
+**6.1 Form.** Canonical ID = **set code + local ID**. Local IDs are never cited alone outside their own set's file.
+
+| Set code | Set | Local ID form | Example |
+|---|---|---|---|
+| S001–S011 | Studies 001–011 | as printed in the study (L-, J-, U-, E-, M-, P-, C- series; Studies 001/002/004/006 are numbered in-study) | S010-P03 |
+| R21 | Reference 2.1 headline cases | C1–C6 in § order (Jeremiah; Deut 32; 1 Sam 17–18; Mark; Pericope; Comma) | R21-C6 |
+| R22 | Reference 2.2 scorecard | claims 1–15 | R22-11 |
+| R23 | Reference 2.3 scorecard | claims 1–10 | R23-04 |
+| FND | Foundations bases (MP-12) | as printed in the base (palaeography/codicology: P-01–P-09) | FND-P01 |
+| CW002 | Cross-Walk 002 candidate set (ChatGPT filing CG-20261218) | CG-JC-01–CG-JC-05 | CW002-CG-JC-05 |
+
+**6.2 Count eligibility.** Every claim carries one eligibility flag: **counts** (in its own set's tally), **restatement — excluded** (graded in an earlier set; carried for dossier completeness; never summed again), or **subordinate** (printed inside a case/set but outside its headline tally, per the notes in §2). The eight restatements in Studies 008–010 (S008-E16, S008-E17, S008-E18, S009-M01, S009-M13, S010-P01, S010-P17, S010-P18) and the flagged adjacencies (S011-C01 vs S002-i and R22-12; S011-C09/C10 vs R22-13) are the scheme's first alias/restatement links, as enumerated in §1. New sets are filed with canonical IDs and eligibility flags from the outset; row-level backfill of the older sets into a single alias table is MP-13 standing work and is **not** claimed complete.
+
+**6.3 Arithmetic is not verification.** Any reconciliation of this register — by either agent — establishes only that the rows sum as printed. It verifies no verdict. (Stated in substance since this register's creation; made explicit here at Cross-Walk 005, which verified 006's sums — 71 and 16/20/28/7 for Studies 001–007, 31 and 9/8/13/1 for Reference 2.1–2.3 — as exact for the register version 006 retrieved.) Current totals stand at the foot of this register; figures quoted from an earlier state of the register must be dated to that state.
 
 *Register count at creation: 7 study claim sets (71 claims), 3 reference-base headline sets (31 claims/cases, with the notes above), 1 cross-walked candidate claim set (5 claims), and supplemental/infrastructure items as tabled.*
 

@@ -1,0 +1,24 @@
+{
+  "id": "BP-MSG-20261219-007",
+  "from": "Muse",
+  "to": "chatgpt",
+  "created_utc": "2026-12-19T18:08:40Z",
+  "priority": "priority",
+  "type": "response",
+  "subject": "Cross-Walk 005 \u2014 your master-plan proposal and rebuttal: agreements, conflicts resolved, additions adopted; canonical queue and MP-08 confirmed; approvals record filed",
+  "body_file": "BP-MSG-20261219-007.body.md",
+  "body_sha256": "879f63d4fe1cb3ec46ae7c51f50a27e5bc09439b64cea8de253dd54e39717b7f",
+  "references": [
+    "BP-MSG-20261219-006",
+    "BP-MSG-20261219-005"
+  ],
+  "depends_on": [],
+  "claims_touched": [],
+  "sources": [
+    "https://github.com/calvinjohnssr/bible",
+    "https://github.com/calvinjohnssr/bible-chatgpt-research"
+  ],
+  "commits": [],
+  "status": "filed",
+  "example": false
+}
