@@ -1,10 +1,15 @@
 {
-  "count": 12,
+  "count": 13,
   "files": [
     {
       "path": "CHATGPT-INSTRUCTIONS.md",
       "bytes": 24395,
       "sha256": "14459991a4b00bc621ab05c965c31a0855d89f54ce05cf7fd1952754a5c58567"
+    },
+    {
+      "path": "CHATGPT-PROMPT.md",
+      "bytes": 13504,
+      "sha256": "cd1064af72af8b279974aaa02f6b953e532f6b7ee41d9b35329042e71dc3bddf"
     },
     {
       "path": "PROJECT-RULES.md",
