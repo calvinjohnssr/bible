@@ -13,8 +13,8 @@
     },
     {
       "path": "CHATGPT-INSTRUCTIONS.md",
-      "bytes": 29833,
-      "sha256": "5a24dd1c5c6a2d3a3852d0189fb1b5a51960e2b0aa72ffb6e740cc90b6fcd7a8"
+      "bytes": 29955,
+      "sha256": "1aa73abfd8a7ed7294544a62cf4c5aca73d4d567accccf123ae994aa761d14b4"
     },
     {
       "path": "CHATGPT-PROMPT-v1-20261218.md",
@@ -98,8 +98,8 @@
     },
     {
       "path": "reference/crosswalk-001-chatgpt-worker-infrastructure.md",
-      "bytes": 5108,
-      "sha256": "430cdb92471d998d411453ed63bc809a79ac4328e7f0166b8ca2765b563b1d07"
+      "bytes": 5402,
+      "sha256": "2ee0de435e4371d64ddd9128af470c5b7fb75654fb86d122dcba46d82f428ef5"
     },
     {
       "path": "reference/source-corpus-inventory.md",
