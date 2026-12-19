@@ -1,6 +1,16 @@
 {
-  "count": 13,
+  "count": 15,
   "files": [
+    {
+      "path": "CHATGPT-GITHUB-ACCESS.md",
+      "bytes": 4487,
+      "sha256": "de1368adce75828c2ae18d02fbb148eb2a3791fe811ad3b1db61b850c8acdc50"
+    },
+    {
+      "path": "CHATGPT-GITHUB-PROMPT.md",
+      "bytes": 5439,
+      "sha256": "ce2ee24ae9b38742fb018afe28c37b6be1d5879edd2ef7643e35ee854dc397cf"
+    },
     {
       "path": "CHATGPT-INSTRUCTIONS.md",
       "bytes": 24395,
