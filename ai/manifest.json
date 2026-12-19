@@ -1,5 +1,5 @@
 {
-  "count": 80,
+  "count": 82,
   "files": [
     {
       "path": "CHATGPT-GITHUB-ACCESS.md",
@@ -33,8 +33,8 @@
     },
     {
       "path": "QUEUE.md",
-      "bytes": 51865,
-      "sha256": "b98789503e97e313bb80518c66bc788a904de51a8f52fab09b48ca630a3ac92b"
+      "bytes": 53134,
+      "sha256": "f0347163c91227ebe74a8e969e300601d8fe173cba9b7c5fb0f5fe74ef604df3"
     },
     {
       "path": "README.md",
@@ -128,8 +128,8 @@
     },
     {
       "path": "reference/adversarial-challenge-register.md",
-      "bytes": 9669,
-      "sha256": "51ad23632da9858ed0d8ca932aaccf529361288fc0d587aa44a365c98315e393"
+      "bytes": 10937,
+      "sha256": "5b3a7afa6713ee009bf018845a73ed47a8c4ff9d6fd7344e26a6796469b1718d"
     },
     {
       "path": "reference/approvals-record.md",
@@ -210,6 +210,16 @@
       "path": "reference/vaticanus-nt-layout-survey-protocol.md",
       "bytes": 9669,
       "sha256": "e1a25323ce69c75b4a69c771f415b89f531593a8fdf8fa77bd24abc91da800e2"
+    },
+    {
+      "path": "reference/vaticanus-nt-layout-survey.md",
+      "bytes": 10531,
+      "sha256": "474ddc9ddb06694eb70f7b679bfc35cde29e5b04e2d139c2ef63b39d97dd86a9"
+    },
+    {
+      "path": "reference/vaticanus-nt-survey-data.csv",
+      "bytes": 27589,
+      "sha256": "67f69528cea5837e1e36f961d27fcc1b68b122fe718884fe221d3a1e25522b9f"
     },
     {
       "path": "sources/README.md",
