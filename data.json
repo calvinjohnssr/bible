@@ -22,23 +22,23 @@
     "rules_file": "PROJECT-RULES.md (project record; 42 rules, sections A-H)",
     "standing_verdict": null,
     "standing_verdict_note": "No standing conclusion is claimed yet. First grades: Study 001 (1 Enoch) 11 units 3/5/3/0; Study 002 (conspiracy starters) 8 units 2/1/5/0 (hold/partly/don't/can't verify).",
-    "status": "live \u2014 repos + both sites verified 2026-12-18; Studies 001\u2013003 filed",
+    "status": "live \u2014 repos + both sites verified 2026-12-18; Studies 001\u2013003 + reference base 2.1\u20132.3 filed",
     "tagline": "Every reading collated. Every claim graded. Every correction on the record \u2014 including ours."
   },
   "reference_base": [
     {
       "id": "2.1",
-      "status": "planned",
+      "status": "filed 2026-12-18",
       "title": "Textual Criticism of the Hebrew Bible and the New Testament"
     },
     {
       "id": "2.2",
-      "status": "planned",
+      "status": "filed 2026-12-18",
       "title": "Canon Formation"
     },
     {
       "id": "2.3",
-      "status": "planned",
+      "status": "filed 2026-12-18",
       "title": "Second Temple Judaism and Christian Origins in Context"
     }
   ],

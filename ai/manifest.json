@@ -1,10 +1,10 @@
 {
-  "count": 15,
+  "count": 18,
   "files": [
     {
       "path": "CHATGPT-GITHUB-ACCESS.md",
-      "bytes": 4487,
-      "sha256": "de1368adce75828c2ae18d02fbb148eb2a3791fe811ad3b1db61b850c8acdc50"
+      "bytes": 4822,
+      "sha256": "6a9883c7a001060d3c56532af0f51573ab0880a803d545a30b77ceddac0cc16b"
     },
     {
       "path": "CHATGPT-GITHUB-PROMPT.md",
@@ -23,8 +23,8 @@
     },
     {
       "path": "PROJECT-RULES.md",
-      "bytes": 20237,
-      "sha256": "f914184bf81e55a3a7665876572914e399f9547bed9cb3575ba67004c52d4535"
+      "bytes": 20280,
+      "sha256": "7ad909a03e634d62b0676fdf3c797b43c61b7e1c8f027f6c10462f403cf6b143"
     },
     {
       "path": "README.md",
@@ -50,6 +50,21 @@
       "path": "studies/README.md",
       "bytes": 315,
       "sha256": "158f5bca353e481d8dbc6a770fc2544d85f421f28ebd284f0a75de0e91faf152"
+    },
+    {
+      "path": "reference/2.1-textual-criticism.md",
+      "bytes": 34043,
+      "sha256": "9fb7a53fc40d0d54da078d500599ebf90ca751b01569c6d6f782a59b5206da19"
+    },
+    {
+      "path": "reference/2.2-canon-formation.md",
+      "bytes": 47277,
+      "sha256": "88b17dbafe2025ad01681d5e7276dbd6682b526fe6e33ee21676432bf98c950b"
+    },
+    {
+      "path": "reference/2.3-second-temple-context.md",
+      "bytes": 41648,
+      "sha256": "603a7daf45613ac0ec049c00cec7dda31d3251805e4a2645d27c11c73b9c8146"
     },
     {
       "path": "reference/README.md",
