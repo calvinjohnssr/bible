@@ -4,7 +4,7 @@
 
 **Tally order everywhere below:** holds up / partly holds / doesn't hold / can't verify.
 
-## 1. Studies 001–007 — 71 graded claims
+## 1. Studies — 83 graded claims filed (001–007, 011; 008–010 pending from the parallel Dec 19 run)
 
 | Study | Claim set | Claims | Tally | Filed location |
 |---|---|---:|---:|---|
@@ -15,7 +15,12 @@
 | 005 | Jasher — the lost book and the later books (J-01–J-10) | 10 | 1 / 2 / 6 / 1 | `studies/005-jasher-lost-and-later.md` |
 | 006 | Luke 22:43–44 variant dossier | 11 | 2 / 4 / 4 / 1 | `studies/006-luke-22-43-44-dossier.md` |
 | 007 | Abraham and Ur dossier (U-01–U-15) | 15 | 3 / 3 / 5 / 4 | `studies/007-abraham-ur-dossier.md` |
-| **Total** | **Studies only** | **71** | **16 / 20 / 28 / 7** | — |
+| 011 | Canon lists in chronological order (C-01–C-12, MP-09 grading — approved Dec 19, 2026) | 12 | 4 / 1 / 6 / 1 | `studies/011-canon-list-comparison.md` |
+| **Total** | **Studies only** | **83** | **20 / 21 / 34 / 8** | — |
+
+*Studies 008–010 (Erasmus/Comma; Mark 16; Pericope Adulterae — MP-06/07/08 grading) are being filed by a parallel run of Dec 19, 2026 and will be entered here when filed; the studies total above counts only sets actually filed at the time of this entry.*
+
+**Study 011 boundary flags (restatement discipline).** (i) The claim "Athanasius's Festal Letter 39 (367) is the first surviving exact list of the 27 NT books" was proposed for Study 011 but is **Reference 2.2 claim 11, already graded holds up** — it is *not* re-graded in Study 011 and contributes nothing to the C-series tally; the study's table states the fact with the cross-reference. (ii) C-01 ("a single council closed the canon in antiquity") is adjacent to Study 002 claim i (Nicaea) and Reference 2.2 claim 12 (Hippo/Carthage scope): it grades the general form of the claim against the comparison table and is flagged here so it is never summed with those verdicts as independent evidence. (iii) C-09 and C-10 are consistent with, and narrower than, Reference 2.2 claim 13; they grade the direction-of-change and single-book-reception questions 2.2 did not grade as such.
 
 ## 2. Reference-base claim sets
 
@@ -25,7 +30,9 @@
 | 2.2 Canon Formation | Canon-formation claim scorecard | 15 | 7 / 2 / 5 / 1 | `reference/2.2-canon-formation.md` § scorecard | Claims 11–12 restate, with fuller argument, grades already filed in Studies 001–002. They belong to this set's tally as printed there; do not add this set to the study total without the restatement flag. |
 | 2.3 Second Temple Context | Context claim scorecard | 10 | 0 / 5 / 5 / 0 | `reference/2.3-second-temple-context.md` §9 | Several sections carry can't-verify or OPEN sub-questions; the set's printed tally grades the ten claims as framed. |
 
-**Reference-base headline sets:** 31 graded headline claims/cases — 9 / 8 / 13 / 1 — subject to the restatement and subordinate-grade notes above. This subtotal is a register convenience, not a project verdict total.
+| Foundations — Palaeography & Codicology (MP-12 first study) | Method claims about palaeographic dating, codicology, retracing, and radiocarbon (P-01–P-09) | 9 | 3 / 4 / 2 / 0 | `reference/foundations-palaeography-codicology.md` §4 | First MP-12 foundational base, graded under Calvin's standing pattern for MP-12 (claim sets graded as each study is built, approved Dec 19, 2026). Worked examples are the two 1 John 5 inspection dossiers, which remain zero-claim evidence records (§4 below). |
+
+**Reference-base headline sets:** 40 graded headline claims/cases — 12 / 12 / 15 / 1 — subject to the restatement and subordinate-grade notes above. This subtotal is a register convenience, not a project verdict total.
 
 ## 3. Cross-walk claim sets and supplemental items
 
@@ -55,3 +62,5 @@ Cross-walks grade inbox filings as ADDS / DUPLICATES / CONFLICTS. A cross-walk d
 5. Inspection dossiers and infrastructure validations are evidence records. They are listed here so they are findable, but they contribute no claims to any tally.
 
 *Register count at creation: 7 study claim sets (71 claims), 3 reference-base headline sets (31 claims/cases, with the notes above), 1 cross-walked candidate claim set (5 claims), and supplemental/infrastructure items as tabled.*
+
+*Updated Dec 19, 2026 (MP-09 + MP-12 run): 8 study claim sets filed (83 claims — Studies 001–007 and 011; Studies 008–010 pending entry when the parallel run files them), 4 reference-base headline sets (40 claims/cases, with the notes above), 1 cross-walked candidate claim set (5 claims), and supplemental/infrastructure items as tabled. Project-wide filed total across study and reference-base headline sets: 123 graded claims/cases, subject to every restatement and subordinate-grade flag in this register.*

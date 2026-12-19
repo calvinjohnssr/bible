@@ -1,5 +1,5 @@
 {
-  "count": 46,
+  "count": 48,
   "files": [
     {
       "path": "CHATGPT-GITHUB-ACCESS.md",
@@ -72,6 +72,11 @@
       "sha256": "a1d83d9389e8354892a0dd87c454af75abe13eaf498bccd11d2d134da1534c6c"
     },
     {
+      "path": "studies/011-canon-list-comparison.md",
+      "bytes": 28931,
+      "sha256": "e9535bdb2f94830a461eecfefb176e005922fc5b1714822a4adb85c1ac50b560"
+    },
+    {
       "path": "studies/README.md",
       "bytes": 315,
       "sha256": "158f5bca353e481d8dbc6a770fc2544d85f421f28ebd284f0a75de0e91faf152"
@@ -103,8 +108,8 @@
     },
     {
       "path": "reference/claim-register.md",
-      "bytes": 6799,
-      "sha256": "1ce9a7f23d999cc3fbccf4ac039199b3b6283881fdd7c73636c09d716d72aaad"
+      "bytes": 9189,
+      "sha256": "cfcf2269f996c3c841f161fd91d8d79775320d3dab694bc357de7224c9504e82"
     },
     {
       "path": "reference/corrections-register.md",
@@ -130,6 +135,11 @@
       "path": "reference/crosswalk-004-chatgpt-erasmus-florence.md",
       "bytes": 7550,
       "sha256": "b6786bbd6cdcc82204856884c523d4c8237f47e032544231b438b03cb66fe1ce"
+    },
+    {
+      "path": "reference/foundations-palaeography-codicology.md",
+      "bytes": 25815,
+      "sha256": "708bda515525e4c0d01cb44a469b3bb724a2389e784dd56f5534bfeb1e19d53e"
     },
     {
       "path": "reference/master-plan-review.md",
