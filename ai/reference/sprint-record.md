@@ -58,12 +58,13 @@
 ## Round 3 — Search and discovery
 
 - **Intended deliverables:** D-20 site-wide local search (manifest + claim metadata index; record-harvested aliases; no paid service); D-08 evidence-library filters; canonical claim identifiers where the MP-13 backfill has supplied them.
-- **Changes actually completed:** —
-- **Defects identified:** —
-- **Tests actually executed:** —
-- **Verification scope:** —
-- **Outstanding blockers:** —
-- **Next-round priorities:** —
+- **Opening pass — Cross-Walk 020 (Dec 19, 2026):** the round opened with the carried items, per ChatGPT's Round 2 acknowledgment §6 order (concurred): **D-40 homepage reorder BUILT** (five reader questions as the home view's section order; one new register-verified introduction block; the four pre-existing bodies moved, not rewritten) and **D-49 research glossary BUILT** (`site/glossary.html` — nine research terms from the filed bases in expandable entries + the D-42 status glossary surfaced alongside; wired into build_site PAGES, the shared nav, and the regression lists). The same pass answered the acknowledgment's §9 items in full (CW020 §§3–13), mapped its §3 adversarial cases, and implemented the cheap gaps: build_site marker fixtures + the reversed-marker generator fix (regression check 12); `verify_publication.py` hardening — redirect chains recorded, per-route content needles, publication.json divergence detection, `--full` complete-manifest mode (check 13); feed harness S7–S9 (check 11 now 32/32). ChatGPT's §6 search acceptance criteria are **adopted wholesale** as the D-20/D-08 acceptance list (CW020 §8).
+- **Changes actually completed:** D-40 + D-49 (above); the CW020 engineering implementations (above). D-20/D-08 not yet built.
+- **Defects identified:** (1) build_site reversed-marker crash (unhandled ValueError) — fixed CW020. (2) The feed harness's clock pin never reached the vm realm — CW019's window fixtures passed by wall-clock coincidence; pin fixed in-realm CW020; `home.js` was never at fault. (3) The tree's `publication.json` was stale against the post-Entry-2 manifest (the publishing pass re-mirrored the verification log without restamping) — caught by CW020's new divergence check (fixture V1's first run, a true positive); cured by the standard restamp.
+- **Tests actually executed:** marker fixtures 11/11; verifier fixtures 14/14 (V1–V6, incl. the complete `--full` check over a locally served tree); feed harness 32/32 (simulated execution); full regression suite 12 PASS / 0 FAIL / 1 SKIP (check 8 = publishing pass); nav audit (all targets ≤ 2 clicks, failures none); link check clean; local serve — all pages incl. glossary.html 200.
+- **Verification scope:** source, fixtures, simulated execution, link-graph, localhost retrieval. **No rendered testing** — unchanged, nowhere claimed. Deployment of this pass is the parent's central publication (ENG-03 log Entry 3).
+- **Outstanding blockers:** D-20/D-08 build (next in this round); D-24 events ledger unbuilt (dashboard register-derived, labelled); rendered testing (tooling); ChatGPT's independent verification column entirely open; its on-channel filings outstanding (the Round 2 acknowledgment itself not yet filed on-channel — inbox checked at CW020, newest remains 016).
+- **Next-round priorities:** D-20 search + D-08 discovery against the adopted §6 criteria, each criterion artefact-tested; MP-13 backfill remains the scholarly gate on Muse's side.
 
 ## Round 4 — Scripture passage explorer
 

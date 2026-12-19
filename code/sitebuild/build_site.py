@@ -71,6 +71,9 @@ PAGES = [
     ("progress.html", "", "progress",
      [("Project home", "index.html"), ("Project Progress", None),
       ("Project progress", None)]),
+    ("glossary.html", "", "glossary",
+     [("Project home", "index.html"), ("Research Library", None),
+      ("Glossary", None)]),
     ("investigations/ch-001.html", "../", "ch001",
      [("Project home", "index.html"), ("Claims & Investigations", "index.html#claims"),
       ("Investigation CH-001", None)]),
@@ -106,11 +109,20 @@ def marked(markers, body):
 
 
 def replace_block(text, markers, body, page, what):
-    """Replace the content between an existing marker pair."""
+    """Replace the content between an existing marker pair.
+
+    Marker discipline (Cross-Walk 020, adversarial case set): the pair
+    must occur exactly once each, in BEGIN-before-END order. Any other
+    shape — missing, duplicated, or reversed markers — is a hard failure
+    BEFORE anything is written, never a silent overwrite of page content.
+    """
     start, end = markers
     if text.count(start) != 1 or text.count(end) != 1:
         raise SystemExit(f"build_site: {page}: expected exactly one {what} "
                          f"marker pair, found {text.count(start)}/{text.count(end)}")
+    if text.index(end) < text.index(start):
+        raise SystemExit(f"build_site: {page}: {what} markers are REVERSED "
+                         f"(END before BEGIN) — refusing to generate")
     head, rest = text.split(start, 1)
     _, tail = rest.split(end, 1)
     return head + marked(markers, body) + tail

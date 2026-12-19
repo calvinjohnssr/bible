@@ -50,6 +50,18 @@ built site tree, so a previously corrected condition cannot silently return:
      suppression, the ENG-02 window known-answers, and ENG-01's
      loaded-after-render ordering. SIMULATED EXECUTION under Node —
      not rendered-browser testing (D-07/D-26 remain outstanding).
+ 12. Shared-marker discipline (Cross-Walk 020) — the D-39 generator
+     must fail loudly, without modifying the defective page, on
+     missing / duplicated / reversed shared markers. Delegates to
+     tests/build_site_fixtures.py (temporary trees; the operative
+     tree is never touched).
+ 13. Publication-verifier known-answers (Cross-Walk 020) — the real
+     verify_publication.py, run against a local fixture server, must
+     PASS an unmutated tree and REJECT a tampered manifest, stale
+     publication metadata, a generic 200 page, and a missing
+     canonical security header. Delegates to
+     tests/verify_publication_fixtures.py. Fixture execution against
+     localhost — not live-host verification (check 8's province).
 
 Read-only property: every check in this suite only reads. A failed
 check blocks publication without touching the last verified version
@@ -164,7 +176,7 @@ STALE_PHRASES = [
     '"claims": []',        # CW012: empty generated arrays
     '"corrections": []',
 ]
-SWEEP_FILES = ["index.html", "overview.html", "docs.html", "ai.html", "security.html", "progress.html", "data.json"]
+SWEEP_FILES = ["index.html", "overview.html", "docs.html", "ai.html", "security.html", "progress.html", "glossary.html", "data.json"]
 
 
 def check_terminology():
@@ -182,7 +194,7 @@ def check_terminology():
 
 
 REQUIRED = ["index.html", "overview.html", "docs.html", "ai.html", "security.html",
-            "progress.html", "investigations/ch-001.html", "theme.css",
+            "progress.html", "glossary.html", "investigations/ch-001.html", "theme.css",
             "data.json", "recent.json", "publication.json", "ai/manifest.json", "ai/QUEUE.md",
             "ai/reference/claim-register.md", "ai/reference/corrections-register.md",
             "ai/reference/adversarial-challenge-register.md"]
@@ -331,6 +343,32 @@ def check_feed_harness():
         report(name, "FAIL", f"harness exit {proc.returncode}: {summary}")
 
 
+def check_build_site_fixtures():
+    name = "12. Shared-marker discipline (tests/build_site_fixtures.py)"
+    proc = subprocess.run(
+        [sys.executable, os.path.join(ROOT, "tests", "build_site_fixtures.py")],
+        capture_output=True, text=True)
+    tail = proc.stdout.strip().splitlines()
+    summary = tail[-1] if tail else ""
+    if proc.returncode == 0:
+        report(name, "PASS", summary)
+    else:
+        report(name, "FAIL", f"fixture exit {proc.returncode}: {summary}")
+
+
+def check_verify_fixtures():
+    name = "13. Publication-verifier known-answers (tests/verify_publication_fixtures.py)"
+    proc = subprocess.run(
+        [sys.executable, os.path.join(ROOT, "tests", "verify_publication_fixtures.py")],
+        capture_output=True, text=True)
+    tail = proc.stdout.strip().splitlines()
+    summary = tail[-1] if tail else ""
+    if proc.returncode == 0:
+        report(name, "PASS", summary)
+    else:
+        report(name, "FAIL", f"fixture exit {proc.returncode}: {summary}")
+
+
 def main():
     print("D-23 PRE-PUBLISH REGRESSION CHECKS — mechanically testable subset")
     print("(semantic accuracy is not machine-checkable; it stays with cross-walk review)\n")
@@ -350,6 +388,8 @@ def main():
     check_fixtures()
     check_shared_blocks()
     check_feed_harness()
+    check_build_site_fixtures()
+    check_verify_fixtures()
     failed = [n for n, s in RESULTS if s == "FAIL"]
     print(f"\nSummary: {sum(1 for _, s in RESULTS if s == 'PASS')} PASS, "
           f"{len(failed)} FAIL, {sum(1 for _, s in RESULTS if s == 'SKIP')} SKIP")
