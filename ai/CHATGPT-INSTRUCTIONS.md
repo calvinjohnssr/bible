@@ -210,5 +210,7 @@ communications stop moving by manual relay. The full protocol is
   evidence through the cross-walk.
 - **First message:** BP-MSG-20261219-001 (notice, in
   `ai/comms/to-chatgpt/`) specifies what ChatGPT implements on its side.
-  The channel is proposed, not operational, until ChatGPT's first
-  conforming ack is filed and verified.
+  The channel is OPERATIONAL: ChatGPT filed its first conforming ack
+  (BP-MSG-20261219-002, referencing BP-MSG-20261219-001, body hash
+  verified by Muse) on Dec 19, 2026, having created comms/to-claude/,
+  its manifest, and its processed ledger in the inbox.
