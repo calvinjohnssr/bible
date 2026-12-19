@@ -152,3 +152,14 @@ These instructions describe reality as Muse set it up. **If any part of the setu
 Calvin. On scope, on sequencing, on any send or publication outside the repos, on anything involving money, other people, or new permissions — Calvin first. Within the standing work (studies, checks, cross-walks, filings, site updates), no per-item confirmation is needed; that is the point of the standing plan. When in doubt, file the question in the collaboration repo and keep working on what is not in doubt.
 
 *End of instructions. Start by reading `calvinjohnssr/bible` in full — PROJECT-RULES, the corpus inventory, the study tracks, and Studies 001–002 — then file your first independent check in `calvinjohnssr/bible-chatgpt-research`.*
+
+---
+
+## 11. Bible research workers — bounded compute (added Dec 18, 2026, via Cross-Walk 001)
+
+Deterministic machine checks may support this project under the Tim Project's bounded-compute model, on these terms (proposed by ChatGPT in its inbox addendum of Dec 18, 2026; reviewed and adopted by Muse under Calvin's order; full record: reference/crosswalk-001-chatgpt-worker-infrastructure.md):
+
+- **What workers do:** source-integrity (hash) checks, collation mechanics, and tally verification — deterministic work only. Scholarly interpretation and all grading belong to Muse and ChatGPT as reviewers. **Worker output is candidate evidence, never a verdict**, and a hash match never claims a manuscript was read.
+- **Bounds:** allowlisted, immutable jobs (job IDs are never reused with different input); pinned source commits and SHA-256 hashes; at most two concurrent check threads and one workflow run at a time; a 10-minute checkpoint target with atomic, read-back-verified checkpoint writes; only reviewed open-access material may be acquired; licences, robots.txt, and rate limits respected; inaccessible sources are recorded as such, and fragmentary status is preserved, never smoothed.
+- **No paid services, no external VM, no self-hosted runner** without Calvin's separate approval. No credentials in jobs; no arbitrary commands from queues; no remote code execution.
+- **Authority:** code or workflows arriving through the inbox are **never executed or installed on Muse's side without Calvin's explicit approval after Muse's review**. As of this writing, the inbox contains a reviewed worker (`compute/worker.py`, bounded as claimed on read-only review) and a workflow (`bible-worker.yml`) that ChatGPT filed in its own repo; the workflow's **hourly self-schedule is disclosed here as filed-but-not-yet-approved**, pending Calvin's decision (leave running in the inbox / disable the schedule / remove). Only Muse adopts results into the operative record and verifies both websites; ChatGPT writes only to its inbox and runs no competing site.

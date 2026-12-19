@@ -1,5 +1,5 @@
 {
-  "count": 23,
+  "count": 24,
   "files": [
     {
       "path": "CHATGPT-GITHUB-ACCESS.md",
@@ -13,8 +13,8 @@
     },
     {
       "path": "CHATGPT-INSTRUCTIONS.md",
-      "bytes": 27774,
-      "sha256": "c22ef78c225168e60f1c33b2c6a22ee698271c524f70accc61eba2a3e862d958"
+      "bytes": 29833,
+      "sha256": "5a24dd1c5c6a2d3a3852d0189fb1b5a51960e2b0aa72ffb6e740cc90b6fcd7a8"
     },
     {
       "path": "CHATGPT-PROMPT-v1-20261218.md",
@@ -95,6 +95,11 @@
       "path": "reference/README.md",
       "bytes": 194,
       "sha256": "75135ec69d927d083b60265386ec136a236f4b628b7344018ace34125e028219"
+    },
+    {
+      "path": "reference/crosswalk-001-chatgpt-worker-infrastructure.md",
+      "bytes": 5108,
+      "sha256": "430cdb92471d998d411453ed63bc809a79ac4328e7f0166b8ca2765b563b1d07"
     },
     {
       "path": "reference/source-corpus-inventory.md",
