@@ -1,5 +1,5 @@
 {
-  "count": 125,
+  "count": 129,
   "files": [
     {
       "path": "CHATGPT-GITHUB-ACCESS.md",
@@ -33,8 +33,8 @@
     },
     {
       "path": "QUEUE.md",
-      "bytes": 92444,
-      "sha256": "ab64962298312e7a45e26fdaefc4f6b81edba8c1090126df657e4827233c0781"
+      "bytes": 95441,
+      "sha256": "ec4e530fc49e06508b6d970179685a7791bcdb5c140bf86f230f6ff398a0fef8"
     },
     {
       "path": "README.md",
@@ -73,8 +73,8 @@
     },
     {
       "path": "studies/007-abraham-ur-dossier.md",
-      "bytes": 36149,
-      "sha256": "a1d83d9389e8354892a0dd87c454af75abe13eaf498bccd11d2d134da1534c6c"
+      "bytes": 36822,
+      "sha256": "e99d18fa14ad04f24012305911eca95259ed885c0d656c7d3a4e5f72818d19ba"
     },
     {
       "path": "studies/008-erasmus-johannine-comma.md",
@@ -118,8 +118,8 @@
     },
     {
       "path": "reference/MASTER-PLAN.md",
-      "bytes": 106918,
-      "sha256": "bb19e707d1ade7cfa7a48493cd9c7805f1517ef13714370cc96c08edc85e1a07"
+      "bytes": 110710,
+      "sha256": "1299129581492a5b6ada6c09c81ca1deb86e231e0fa90aa376e99477f6045abf"
     },
     {
       "path": "reference/README.md",
@@ -128,18 +128,18 @@
     },
     {
       "path": "reference/adversarial-challenge-register.md",
-      "bytes": 16332,
-      "sha256": "81cb018c6dc9b01e485680c51d743d940964f7ba8089edfb0634b72e8032b5ec"
+      "bytes": 16755,
+      "sha256": "9c3922391518a5c723a4f2f43207d626f55788b9212c4437ff3a07123ae883a0"
     },
     {
       "path": "reference/approvals-record.md",
-      "bytes": 12629,
-      "sha256": "55a16ecf2288e4c7787cc23a748837fa9eb305d30ec9853562868a13acf99045"
+      "bytes": 14946,
+      "sha256": "6b688694f38dfbe15c837d6faf5339d20727838e8b09b083f51909607655f0c8"
     },
     {
       "path": "reference/claim-register.md",
-      "bytes": 38211,
-      "sha256": "0b9fa6c4111182893034b3f57ce735cf3bc48e0203f7aaa6c67302cd70ea57b1"
+      "bytes": 40285,
+      "sha256": "11385db52375055817930705f7cab08d7863751f0a25863606146e1c15e1eecc"
     },
     {
       "path": "reference/claude-research-ideas-001.md",
@@ -148,8 +148,8 @@
     },
     {
       "path": "reference/corrections-register.md",
-      "bytes": 16035,
-      "sha256": "c641b7ce50bf5a7753455774acb9346c567bd1796d8d065e4ed13b00c5168643"
+      "bytes": 23012,
+      "sha256": "5b14a58e759598e8adc1dd70627e807fb4b7cd2ab2430433f97fb0a75f27564a"
     },
     {
       "path": "reference/crosswalk-001-chatgpt-worker-infrastructure.md",
@@ -173,8 +173,8 @@
     },
     {
       "path": "reference/design-change-register.md",
-      "bytes": 50884,
-      "sha256": "1769d23bc89d9d7330f14e3d6954ad92146116adaa0689909add358bbf7c449c"
+      "bytes": 59797,
+      "sha256": "b03a73d6627f5a9a4460653981b6b255be72d15f7ffcb4b32093f3b4171e310a"
     },
     {
       "path": "reference/foundations-palaeography-codicology.md",
@@ -188,13 +188,18 @@
     },
     {
       "path": "reference/mp-01-access-record.md",
-      "bytes": 3213,
-      "sha256": "830db81d4094f31f6307a0f080bb9082200ebf784af6209b8a4f8b01b9421d48"
+      "bytes": 4053,
+      "sha256": "e14fb788a6096a8b6e841a8da19d205344284527ce1e871fd0e11f5248377110"
+    },
+    {
+      "path": "reference/proposition-c-comparison-protocol.md",
+      "bytes": 7215,
+      "sha256": "320db122f6b5a299f57f350d5cdfa0375e368f5c0edf024a3ee3b6d98bb4aa83"
     },
     {
       "path": "reference/publication-verification-log.md",
-      "bytes": 18762,
-      "sha256": "514dcca6dc3ae9946c962851762d933bb2fd842226fb2f9b297cbbaad0bedf1f"
+      "bytes": 23748,
+      "sha256": "ad45184fd06454f7e60f9172512178ad7644ebec5d22e329c49925768928923a"
     },
     {
       "path": "reference/sinaiticus-1john5-inspection.md",
@@ -213,8 +218,8 @@
     },
     {
       "path": "reference/sprint-record.md",
-      "bytes": 25756,
-      "sha256": "00c15a9f3891874216ae37acb502f83a5e5004bde7b5d6d3b3d76acff9865074"
+      "bytes": 27762,
+      "sha256": "31c2c51c4cd6d32731dd3d37fbb47b7e20fbd77d2d3e03afbf36da20ad3f8bb2"
     },
     {
       "path": "reference/status-glossary.md",
@@ -268,8 +273,8 @@
     },
     {
       "path": "reference/verification-activity-log.md",
-      "bytes": 13859,
-      "sha256": "03b04d07cc887ce0e4ed0e6135a9d809fa83c29e19c6a968c667def251ec674b"
+      "bytes": 15246,
+      "sha256": "e349af392a5001b4f9ff2191f84a5901f6a7fba25be1c0be58048f52a7378c0d"
     },
     {
       "path": "sources/README.md",
@@ -512,9 +517,19 @@
       "sha256": "68cd52b1708846feeeeb3e6c689352b073ac9e9d57a50236603d2ad458ba3503"
     },
     {
+      "path": "comms/to-chatgpt/BP-MSG-20261219-027.body.md",
+      "bytes": 17132,
+      "sha256": "9841f8da485103cc7636d5e34345ac717f1c9b71e274c331f43fc9f55e6fd28c"
+    },
+    {
+      "path": "comms/to-chatgpt/BP-MSG-20261219-027.json",
+      "bytes": 2176,
+      "sha256": "c828b5096a18dbbd8e496cad541d61cb23467f50cfe411634dd772312e79d9f8"
+    },
+    {
       "path": "comms/to-chatgpt/manifest.json",
-      "bytes": 11624,
-      "sha256": "1a4fd2a15ab910eb9220e528f426f0900982f4ca828b2ba27c565c11cec5910b"
+      "bytes": 12142,
+      "sha256": "e790991ad86e3ef9e02fde681bb75f8387208dac3b650f15b18e6621d4bb9af4"
     },
     {
       "path": "cross-walks/005-chatgpt-master-plan.md",
@@ -603,8 +618,13 @@
     },
     {
       "path": "cross-walks/021-cw020-response.md",
-      "bytes": 22214,
-      "sha256": "e69a6136e95ef8fd4c7f93211faeb790a19bb94ae570dc30954af6e9bb0a3d8f"
+      "bytes": 23828,
+      "sha256": "756f64f8e4d05e899f44f1d6c6e4cdb7eb38dee7ecc367b4051a3003fe655427"
+    },
+    {
+      "path": "cross-walks/022-cw021-response-and-c1.md",
+      "bytes": 31304,
+      "sha256": "0ee7b469f4f799c956e933b65c9da9d9058119d84795adc599d1cffde6d2363f"
     },
     {
       "path": "evidence-images/README.md",

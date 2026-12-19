@@ -14,19 +14,19 @@
     "studies_corrected": {
       "claims": 131,
       "tally": {
-        "cant_verify": 11,
-        "doesnt_hold": 46,
+        "cant_verify": 10,
+        "doesnt_hold": 48,
         "holds_up": 44,
-        "partly_holds": 30
+        "partly_holds": 29
       }
     },
     "studies_printed": {
       "claims": 139,
       "tally": {
-        "cant_verify": 14,
-        "doesnt_hold": 48,
+        "cant_verify": 13,
+        "doesnt_hold": 50,
         "holds_up": 45,
-        "partly_holds": 32
+        "partly_holds": 31
       }
     }
   },
@@ -115,10 +115,10 @@
       "kind": "study",
       "set": "S007",
       "tally": {
-        "cant_verify": 4,
-        "doesnt_hold": 5,
+        "cant_verify": 3,
+        "doesnt_hold": 7,
         "holds_up": 3,
-        "partly_holds": 3
+        "partly_holds": 2
       },
       "title": "Abraham and Ur dossier (U-01–U-15)"
     },
@@ -243,15 +243,19 @@
     {
       "id": "CORR-004",
       "title": "Vaticanus NT layout survey: mixed extent bases and agreement labelling (CORR-004)"
+    },
+    {
+      "id": "CORR-005",
+      "title": "Study 007's tally line corrected to its own claim table (CORR-005)"
     }
   ],
   "generated": {
     "by": "site/code/sitebuild/build_data_json.py",
-    "generated_utc": "2026-12-19T19:09:33Z",
+    "generated_utc": "2026-12-19T22:55:27Z",
     "sources": {
-      "reference/claim-register.md": "f9871ef0cd9746354458c8a4d96a769bc295bd001f482a0b2fe9192e61018b5b",
-      "reference/corrections-register.md": "ac973650b6c9e045d04c2848bc287b60f9ce0c6b3767f60655fc963dd21e11b7",
-      "site/code/sitebuild/data_snapshot.json": "a83fea423135fe99ec21808d467967e8bfc85ffba28e46e053d917d76953bb02"
+      "reference/claim-register.md": "11385db52375055817930705f7cab08d7863751f0a25863606146e1c15e1eecc",
+      "reference/corrections-register.md": "5b14a58e759598e8adc1dd70627e807fb4b7cd2ab2430433f97fb0a75f27564a",
+      "site/code/sitebuild/data_snapshot.json": "c0ac0c5ecb9c8728e62b11093943e5838937d4659b4d78e4692e94454f47e64a"
     }
   },
   "predictions": [],
@@ -273,7 +277,7 @@
     "queue_file": "QUEUE.md (project record)",
     "rules_file": "PROJECT-RULES.md (project record; 44 rules, sections A–H)",
     "standing_verdict": null,
-    "standing_verdict_note": "131 unique graded study claims (44 hold up / 30 partly / 46 don't hold / 11 can't verify; 139 as printed, with the eight flagged restatements in Studies 008–010 counted once) across Studies 001–011, plus 40 reference-base headline claims/cases (12/12/15/1). Semantic deduplication is pending (MP-13): 131 is the claim register's corrected total, not an exhaustively deduplicated project-wide total.",
+    "standing_verdict_note": "131 unique graded study claims (44 hold up / 29 partly / 48 don't hold / 10 can't verify; 139 as printed, with the eight flagged restatements in Studies 008–010 counted once) across Studies 001–011, plus 40 reference-base headline claims/cases (12/12/15/1). Semantic deduplication is pending (MP-13): 131 is the claim register's corrected total, not an exhaustively deduplicated project-wide total.",
     "status": "live — repos + both sites verified; Studies 001–011, reference base 2.1–2.3, the palaeography & codicology foundation, the claim and corrections registers, and the first-hand inspection dossiers filed (December 19, 2026)",
     "tagline": "Every reading collated. Every claim graded. Every correction on the record — including ours."
   },

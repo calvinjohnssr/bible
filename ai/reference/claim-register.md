@@ -14,15 +14,17 @@
 | 004 | Jubilees and the Canon | 8 | 3 / 1 / 3 / 1 | `studies/004-jubilees-and-the-canon.md` |
 | 005 | Jasher — the lost book and the later books (J-01–J-10) | 10 | 1 / 2 / 6 / 1 | `studies/005-jasher-lost-and-later.md` |
 | 006 | Luke 22:43–44 variant dossier | 11 | 2 / 4 / 4 / 1 | `studies/006-luke-22-43-44-dossier.md` |
-| 007 | Abraham and Ur dossier (U-01–U-15) | 15 | 3 / 3 / 5 / 4 | `studies/007-abraham-ur-dossier.md` |
+| 007 | Abraham and Ur dossier (U-01–U-15) | 15 | 3 / 2 / 7 / 3 | `studies/007-abraham-ur-dossier.md` |
 | 008 | Erasmus and the Johannine Comma dossier (E-01–E-18; MP-06 grading — approved Dec 19, 2026) | 18 | 7 / 3 / 6 / 2 | `studies/008-erasmus-johannine-comma.md` |
 | 009 | The Ending of Mark dossier (M-01–M-18, with M-03 split a/b; MP-07 grading — approved Dec 19, 2026) | 19 | 9 / 4 / 4 / 2 | `studies/009-ending-of-mark.md` |
 | 010 | Pericope Adulterae dossier (P-01–P-19; MP-08 grading — approved Dec 19, 2026) | 19 | 9 / 4 / 4 / 2 | `studies/010-pericope-adulterae.md` |
 | 011 | Canon lists in chronological order (C-01–C-12, MP-09 grading — approved Dec 19, 2026) | 12 | 4 / 1 / 6 / 1 | `studies/011-canon-list-comparison.md` |
-| **Total** | **Studies only, each set's tally as printed** | **139** | **45 / 32 / 48 / 14** | — |
-| **Corrected total** | **Studies only, with the eight [R] restatements in Studies 008–010 counted once only (supersession note below)** | **131** | **44 / 30 / 46 / 11** | — |
+| **Total** | **Studies only, each set's tally as printed** | **139** | **45 / 31 / 50 / 13** | — |
+| **Corrected total** | **Studies only, with the eight [R] restatements in Studies 008–010 counted once only (supersession note below)** | **131** | **44 / 29 / 48 / 10** | — |
 
 **Supersession note for Studies 008–010 (Dec 19, 2026).** Studies 008–010 expand and supersede Reference 2.1 §§5.6, 5.4, and 5.5 respectively as the operative dossiers. Eight claims inside them are flagged **[R]** restatements of claims already graded in earlier sets, carried so each dossier is complete and excluded from the corrected total above: Study 008 — E-16 (restates CG-JC-05, Cross-Walk 002 set), E-17 (restates the §5.6 headline), E-18 (restates CG-JC-02, Cross-Walk 002 set); Study 009 — M-01 (restates the §5.4 headline), M-13 (restates §5.4's subordinate grade); Study 010 — P-01 (restates the §5.5 headline), P-17 and P-18 (restate §5.5's subordinate grades). **Every restated verdict was confirmed unchanged; no Reference 2.1 headline verdict changed.** The new claims added by Studies 008–010 number 48 (15 + 17 + 16), tallying 24 / 9 / 12 / 3. Study 011's own boundary flags below stand as written and are not altered by this note.
+
+**CORR-005 note (December 19, 2026, Cross-Walk 022; Calvin's approval APR-011).** Study 007's tally in the table above was corrected from its originally printed 3/3/5/4 to **3/2/7/3** — the sum of its own §9 rows — and both total lines were recomputed from the governing sources: the Total line from the studies' own printed tally lines (45/32/48/14 → **45/31/50/13**), and the Corrected total from the printed total minus the eight [R] restatement grades (1/2/2/3, verified claim-by-claim), because the corrected total was tally-derived and had inherited the error (44/30/46/11 → **44/29/48/10**). Counts unchanged (139 / 131); no verdict changed. Full record: corrections register Entry 5 (CORR-005), including the fifteen source rows.
 
 **Study 011 boundary flags (restatement discipline).** (i) The claim "Athanasius's Festal Letter 39 (367) is the first surviving exact list of the 27 NT books" was proposed for Study 011 but is **Reference 2.2 claim 11, already graded holds up** — it is *not* re-graded in Study 011 and contributes nothing to the C-series tally; the study's table states the fact with the cross-reference. (ii) C-01 ("a single council closed the canon in antiquity") is adjacent to Study 002 claim i (Nicaea) and Reference 2.2 claim 12 (Hippo/Carthage scope): it grades the general form of the claim against the comparison table and is flagged here so it is never summed with those verdicts as independent evidence. (iii) C-09 and C-10 are consistent with, and narrower than, Reference 2.2 claim 13; they grade the direction-of-change and single-book-reception questions 2.2 did not grade as such.
 
@@ -120,6 +122,8 @@ Cross-walks grade inbox filings as ADDS / DUPLICATES / CONFLICTS. A cross-walk d
 **ID-form notes.** (a) Where a study prints roman-numeral or bare-number local IDs (S002 i–x; S005 J-01–J-10 as printed; S006 §6 scorecard numbers), the canonical form prefixes the set code (S002-01…). (b) **Subordinate suffix:** a subordinate grade inside a headline claim's case takes the headline's canonical ID + `-SUB` (numbered `-SUB1`, `-SUB2` where a claim carries more than one). This extends the §6.1 forms to subordinate rows only; it changes no existing ID. (c) Reference 2.1's headline set uses the §6.1-mandated `R21-C1…C6` forms (its §5 cases in order); its subordinates take the `-SUB` suffix. (d) S007 carries two grades printed in prose (§6.3) outside its §9 table; they are backfilled as subordinates of the set, `S007-U-SUB1/SUB2`.
 
 **Reconciliation.** Row-level tallies were recomputed from the filed tables during extraction. Nine of the ten sets reconcile exactly with the tallies printed in §1 above. **Study 007 does not** — see the flag at its table; the discrepancy is filed as a correction candidate (CORR candidate, Cross-Walk 021 §8) and **no tally in §1 is changed by this backfill** (register rule: a set's tally is updated only when the filed study itself is corrected through the corrections register).
+
+*Dated note (December 19, 2026, Cross-Walk 022 — the paragraph above is retained unrewritten and is corrected here).* The "nine of the ten sets reconcile exactly" sentence is **not sustained** as a row-sum statement. Recomputed as flagged at Cross-Walk 022: §7.5 (S005), §7.6 (S006), §7.8 (R21), §7.9 (R22), and §7.10 (R23) reconcile; §7.7 (S007) reconciles against the tally as corrected by CORR-005; **§7.1–§7.4 (Studies 001–004) do not** — their rows are per-section prose-grade extractions whose counts/subordinate flags do not reproduce those studies' counted units (the studies count section-level and sub-claim units per their own tally lines), so the "reconciles with §1" lines under §7.1–§7.4 restate §1 rather than derive from the rows. Filed as corrections **Candidate C-2**; §1's totals are sums of the studies' own printed tally lines and are unaffected. The repair (re-extraction against the counted units, or re-scoping §7.1–§7.4 as a non-tally-bearing prose-grade index) is MP-13 remainder work.
 
 ### 7.1 Study 001 — Enoch (13 rows: 11 count, 2 subordinate)
 
@@ -230,7 +234,7 @@ Tally 1/2/6/1 — reconciles with §1.
 
 Tally 2/4/4/1 — reconciles with §1. (Local IDs are the study's §6 scorecard numbering.)
 
-### 7.7 Study 007 — Abraham and Ur (17 rows: 15 count, 2 subordinate) — ⚠ TALLY ERRATUM FLAGGED
+### 7.7 Study 007 — Abraham and Ur (17 rows: 15 count, 2 subordinate) — TALLY ERRATUM CORRECTED (CORR-005)
 
 | ID | § | Claim (one line) | Verdict | Eligibility |
 |---|---|---|---|---|
@@ -253,6 +257,8 @@ Tally 2/4/4/1 — reconciles with §1. (Local IDs are the study's §6 scorecard 
 | S007-U-SUB2 | §6.3 | Arameans as a pressure point against the earliest datings | P | subordinate (prose grade, outside the §9 table) |
 
 **⚠ Erratum flag (filed Cross-Walk 021 §8; correction candidate in the corrections register).** The §9 rows above, taken at their printed verdicts, sum to **3 H / 2 P / 7 D / 3 CV**. The tally line printed beneath the same table — and repeated in §1 of this register and in every total built on it — reads **3 / 3 / 5 / 4**. No reallocation of the printed rows produces the printed tally; the two §6.3 prose grades do not repair it either (they would give 3/3/7/4). The rows above carry the **per-row printed verdicts**. Per this register's own rule, the §1 tally for Study 007 stands **unchanged** until the filed study is itself corrected through the corrections register; if the rows govern, the corrected distribution (study totals and unique totals alike) shifts by −1 P, +2 D, −1 CV with the claim count unchanged. **No verdict changes under either reading.**
+
+*Resolution (December 19, 2026, Cross-Walk 022): the rows governed. Calvin approved the correction (APR-011); the study's tally line and §1 above now carry 3/2/7/3, applied as corrections-register Entry 5 (CORR-005). This flag text is retained as the pre-correction record.*
 
 ### 7.8 Reference 2.1 — Textual Criticism headline cases (9 rows: 6 count, 3 subordinate)
 

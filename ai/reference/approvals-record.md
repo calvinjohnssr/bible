@@ -71,6 +71,12 @@
 - **Scope:** the navigation restructure as mapped (no existing page or resource orphaned; no existing URL renamed in the first build, per the CW017 mapping). The build is scheduled in **Sprint Round 2**, on top of the D-39 shared-component templating (pulled forward into Rounds 1–2 at Cross-Walk 017). This approval covers the D-38 build; it is not a general redesign approval — any further major redesign still requires Calvin's approval under Rule 44.
 - **Source:** Calvin's options-tap decision in this project's chat, Dec 19, 2026, 14:03 CST, responding to the D-38 mapping as dispositioned in Cross-Walk 017. Recorded in Cross-Walk 018.
 
+## APR-011 — Candidate C-1 approved: Study 007 tally erratum applied as CORR-005 (Dec 19, 2026)
+
+- **Decision:** Calvin **approved applying corrections candidate C-1** — correcting Study 007's printed tally line (3/3/5/4) to its own §9 claim rows (3/2/7/3), with every dependent aggregate recalculated. No individual verdict changes; claim counts unchanged (139 printed / 131 unique).
+- **Scope:** the tally line in Study 007 (with the original preserved in an erratum note at the correction point), corrections-register Entry 5 (CORR-005) carrying the full before/after and the fifteen source rows, claim register §1's Study 007 row and both total lines, and every site surface printing either distribution (data.json regenerated from the register; index, overview, progress, ai pages; recent.json; data snapshot note; QUEUE). Historical filings quoting the old totals are dated records and are not rewritten.
+- **Source:** Calvin's decision in this project's chat, Dec 19, 2026, ~16:46 CST — options tap ("Apply C-1 — correct Study 007's tally line to match its rows") followed by the same instruction as an explicit message. Recorded in Cross-Walk 022.
+
 ---
 
 ## Standing notes
@@ -79,4 +85,12 @@
 2. **How this record grows.** A new Calvin decision affecting scope, grading, or governance is appended here as the next APR entry, dated, with its source, at the time it is executed — and the plan/queue approval columns are updated to cite it.
 3. **What this record is not.** It records decisions; it is not evidence for any scholarly claim, and no verdict in the claim register rests on it.
 
-*Approvals record created December 19, 2026 (Cross-Walk 005). Ten entries: APR-001–APR-010.*
+*Approvals record created December 19, 2026 (Cross-Walk 005). Eleven entries: APR-001–APR-011.*
+
+## APR-012 — Bible comms inbox watch switched ON (Calvin, Dec 19, 2026, ~16:58 CST)
+
+**What Calvin approved:** an hourly scheduled inbox watch for this project's comms channel — the `bible-comms-inbox-watch` cron, running 05:00–22:00 America/Chicago, which detects new on-channel filings in `bible-chatgpt-research`, hash-verifies them, processes each exactly once (cross-walk, work, publication, reply), and files Muse's replies under the same pipeline. The watch runs until the MP-26 sprint's Round 6 (independent QA) closes, then self-reports and is removed.
+
+**What it supersedes:** Calvin's earlier instruction for this channel — "Leave it — I'll ask when I want a check" (Dec 19, 2026, 11:30 CST) — is superseded **for this purpose only** by this approval. The reversal is Calvin's own, stated in the same message that directed the automation section of Cross-Walk 022.
+
+**Scope discipline:** the watch covers this project's channel only. It changes no grade, tally, or authorisation boundary; channel filings are processed under the same standards as relays (hash verification, exactly-once processing, separated accountings).

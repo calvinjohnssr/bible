@@ -191,7 +191,9 @@ Study 003's L-02 evidence-in-brief says Abraham's origin is placed at Ur of the 
 | U-14 | Abraham the individual is attested outside the Bible | **Doesn't hold** | No inscription, list, contract, or seal names him; none is claimed by any party with a checkable provenance (§7) |
 | U-15 | Abraham the individual existed as the tradition describes | **Can't verify** | The record's silence is what it would be whether he lived or not; §7 states in advance what evidence would move this grade |
 
-**Tally: 15 claims — 3 hold up, 3 partly hold, 5 don't hold, 4 can't verify.**
+**Tally: 15 claims — 3 hold up, 2 partly hold, 7 don't hold, 3 can't verify.**
+
+*Erratum note (December 19, 2026, CORR-005, applied under Calvin's approval APR-011): the tally line as originally printed beneath this table read "15 claims — 3 hold up, 3 partly hold, 5 don't hold, 4 can't verify." That line did not match the table's own fifteen rows, whose verdicts as printed sum to 3 / 2 / 7 / 3 (holds: U-01, U-08, U-13; partly: U-03, U-07; doesn't: U-02, U-05, U-06, U-09, U-11, U-12, U-14; can't: U-04, U-10, U-15). The line above is corrected to the rows. **No individual verdict changed.** The original line is preserved verbatim in this note and in corrections-register Entry 5 (CORR-005), where the dependent aggregates are also corrected.*
 
 ## 10. What would change these verdicts
 

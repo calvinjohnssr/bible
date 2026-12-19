@@ -13,6 +13,7 @@
 |---|---|---|
 | Google Books (preview) | Cross-Walk 003 §C | No readable preview of the page obtained |
 | Web search (for the passage / page text) | Cross-Walk 003 §C | No first-hand page text obtained; one secondary assertion located (below) |
+| Internet Archive (catalogue/metadata search) | Cross-Walk 022 (December 19, 2026) | **Attempted — no IA item for the book exists.** Advanced-search by ISBN 9780199567379 returned 0 results; by title (*Priscillian*) returned 6 items, none of them Conti's book (Tillemont's *Mémoires*, 1732, ×4; Schepss, *Priscillian*, 1886; Chadwick, *Priscillian of Avila*, 1976 — a different book under a near-identical title); by creator (Marco Conti) / ISBN-in-description returned 0. The barrier is therefore not lending restriction: **the book is absent from the Internet Archive catalogue entirely**, so no IA copy — open or borrow-only — exists from which p. 34 could be examined. Route closed as attempted-with-documented-barrier; it reopens only if an IA item appears |
 
 ## Secondary corroboration held (NOT the page itself)
 
@@ -26,7 +27,6 @@
 ## Routes NOT attempted (absent from the record — stated, not implied)
 
 - Publisher route (Oxford University Press preview / inspection copy)
-- Internet Archive
 - HathiTrust
 - Library / interlibrary-loan routes
 - Purchase (an expenditure; requires Calvin's approval under Master Plan §6 in any case)
@@ -38,6 +38,6 @@
 
 ## Status
 
-**MP-01 remains OPEN.** The p. 34 pinpoint is not first-hand; the claims that rest on the Priscillian material stand on the CSEL 18 first-hand reading plus the labelled secondary corroboration above, and no grade in the operative record depends on Conti p. 34 having been opened. Next routes, in order, when Calvin directs or a free route opens: publisher preview → Internet Archive / HathiTrust check → library route.
+**MP-01 remains OPEN.** The p. 34 pinpoint is not first-hand; the claims that rest on the Priscillian material stand on the CSEL 18 first-hand reading plus the labelled secondary corroboration above, and no grade in the operative record depends on Conti p. 34 having been opened. Next routes, in order, when Calvin directs or a free route opens: publisher preview → HathiTrust check → library route. (Internet Archive moved from this list to attempted routes at Cross-Walk 022 — see the table above.)
 
 *End of record.*

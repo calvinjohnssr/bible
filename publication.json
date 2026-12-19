@@ -1,18 +1,18 @@
 {
   "record": "Bible Project publication record \u2014 one record for the structured data and every displayed revision stamp (S-09/D-35, Cross-Walk 016).",
-  "research_data_generated_utc": "2026-12-19T19:09:33Z",
+  "research_data_generated_utc": "2026-12-19T22:55:27Z",
   "research_data_sources": {
-    "reference/claim-register.md": "f9871ef0cd9746354458c8a4d96a769bc295bd001f482a0b2fe9192e61018b5b",
-    "reference/corrections-register.md": "ac973650b6c9e045d04c2848bc287b60f9ce0c6b3767f60655fc963dd21e11b7",
-    "site/code/sitebuild/data_snapshot.json": "a83fea423135fe99ec21808d467967e8bfc85ffba28e46e053d917d76953bb02"
+    "reference/claim-register.md": "11385db52375055817930705f7cab08d7863751f0a25863606146e1c15e1eecc",
+    "reference/corrections-register.md": "5b14a58e759598e8adc1dd70627e807fb4b7cd2ab2430433f97fb0a75f27564a",
+    "site/code/sitebuild/data_snapshot.json": "c0ac0c5ecb9c8728e62b11093943e5838937d4659b4d78e4692e94454f47e64a"
   },
   "source_revision": {
     "kind": "ai-library manifest digest (SHA-256 of ai/manifest.json; a consistency fingerprint, not authentication \u2014 Audit 001 \u00a78.2)",
     "manifest_file": "ai/manifest.json",
-    "manifest_sha256": "6acdc33817a1689598d75d8256a666d26639ebac112846bd1de1e7f5c5bda449",
-    "manifest_file_count": 125
+    "manifest_sha256": "06b9dccc0d04f0663d0e67fb00d3b77bf16346445c54a0cfd8e4f5a7166f4821",
+    "manifest_file_count": 129
   },
-  "publication_built_utc": "2026-12-19T22:39:52Z",
+  "publication_built_utc": "2026-12-19T23:03:17Z",
   "deployment_verified_utc": null,
   "deployment_verification_note": "Recorded by the publishing pass at publication (Rule 38; check_regression check 8 live variant). Not a build-time value; never stamped by this script."
 }
