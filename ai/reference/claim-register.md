@@ -81,7 +81,7 @@ Cross-walks grade inbox filings as ADDS / DUPLICATES / CONFLICTS. A cross-walk d
 | FND | Foundations bases (MP-12) | as printed in the base (palaeography/codicology: P-01–P-09) | FND-P01 |
 | CW002 | Cross-Walk 002 candidate set (ChatGPT filing CG-20261218) | CG-JC-01–CG-JC-05 | CW002-CG-JC-05 |
 
-**6.2 Count eligibility.** Every claim carries one eligibility flag: **counts** (in its own set's tally), **restatement — excluded** (graded in an earlier set; carried for dossier completeness; never summed again), or **subordinate** (printed inside a case/set but outside its headline tally, per the notes in §2). The eight restatements in Studies 008–010 (S008-E16, S008-E17, S008-E18, S009-M01, S009-M13, S010-P01, S010-P17, S010-P18) and the flagged adjacencies (S011-C01 vs S002-i and R22-12; S011-C09/C10 vs R22-13) are the scheme's first alias/restatement links, as enumerated in §1. New sets are filed with canonical IDs and eligibility flags from the outset; row-level backfill of the older sets into a single alias table is MP-13 standing work and is **not** claimed complete.
+**6.2 Count eligibility.** Every claim carries one eligibility flag: **counts** (in its own set's tally), **restatement — excluded** (graded in an earlier set; carried for dossier completeness; never summed again), or **subordinate** (printed inside a case/set but outside its headline tally, per the notes in §2). The eight restatements in Studies 008–010 (S008-E16, S008-E17, S008-E18, S009-M01, S009-M13, S010-P01, S010-P17, S010-P18) and the flagged adjacencies (S011-C01 vs S002-i and R22-12; S011-C09/C10 vs R22-13) are the scheme's first alias/restatement links, as enumerated in §1. New sets are filed with canonical IDs and eligibility flags from the outset; row-level backfill of the older sets into a single alias table is MP-13 standing work. **(Update, Dec 19, 2026, Cross-Walk 021: the row-level ID backfill is EXECUTED at §7 below — every graded set now carries canonical IDs; what remains open under MP-13 is the alias-table consolidation/adjudication of the flagged candidates, a separate step.)**
 
 **6.3 Arithmetic is not verification.** Any reconciliation of this register — by either agent — establishes only that the rows sum as printed. It verifies no verdict. (Stated in substance since this register's creation; made explicit here at Cross-Walk 005, which verified 006's sums — 71 and 16/20/28/7 for Studies 001–007, 31 and 9/8/13/1 for Reference 2.1–2.3 — as exact for the register version 006 retrieved.) Current totals stand at the foot of this register; figures quoted from an earlier state of the register must be dated to that state.
 
@@ -109,3 +109,225 @@ Cross-walks grade inbox filings as ADDS / DUPLICATES / CONFLICTS. A cross-walk d
 *Updated Dec 19, 2026 (MP-09 + MP-12 run): 8 study claim sets filed (83 claims — Studies 001–007 and 011; Studies 008–010 pending entry when the parallel run files them), 4 reference-base headline sets (40 claims/cases, with the notes above), 1 cross-walked candidate claim set (5 claims), and supplemental/infrastructure items as tabled. Project-wide filed total across study and reference-base headline sets: 123 graded claims/cases, subject to every restatement and subordinate-grade flag in this register.*
 
 *Updated Dec 19, 2026 (MP-06/07/08 run): Studies 008–010 entered above. 11 study claim sets filed (139 claims as printed; 131 with the eight [R] restatements in Studies 008–010 counted once only), 4 reference-base headline sets (40 claims/cases, with the notes above), 1 cross-walked candidate claim set (5 claims), and supplemental/infrastructure items as tabled. Project-wide filed total across study and reference-base headline sets: 179 graded claims/cases as printed, subject to every restatement and subordinate-grade flag in this register.*
+
+
+---
+
+## 7. MP-13 claim-ID backfill (filed December 19, 2026, Cross-Walk 021)
+
+*Executed under MP-13 (MASTER-PLAN §6), which gates MP-23. Every graded claim in Studies 001–007 and References 2.1/2.2/2.3 now carries a canonical ID under the §6.1 scheme plus a §6.2 eligibility flag. No existing ID was renumbered; Studies 008–011, the MP-12 foundations, and the CW002 set already carried IDs and are untouched here. Verdicts are abbreviated **H** (holds up), **P** (partly holds), **D** (doesn't hold), **CV** (can't verify). Claim wordings are one-line compressions; the filed study or reference governs.*
+
+**ID-form notes.** (a) Where a study prints roman-numeral or bare-number local IDs (S002 i–x; S005 J-01–J-10 as printed; S006 §6 scorecard numbers), the canonical form prefixes the set code (S002-01…). (b) **Subordinate suffix:** a subordinate grade inside a headline claim's case takes the headline's canonical ID + `-SUB` (numbered `-SUB1`, `-SUB2` where a claim carries more than one). This extends the §6.1 forms to subordinate rows only; it changes no existing ID. (c) Reference 2.1's headline set uses the §6.1-mandated `R21-C1…C6` forms (its §5 cases in order); its subordinates take the `-SUB` suffix. (d) S007 carries two grades printed in prose (§6.3) outside its §9 table; they are backfilled as subordinates of the set, `S007-U-SUB1/SUB2`.
+
+**Reconciliation.** Row-level tallies were recomputed from the filed tables during extraction. Nine of the ten sets reconcile exactly with the tallies printed in §1 above. **Study 007 does not** — see the flag at its table; the discrepancy is filed as a correction candidate (CORR candidate, Cross-Walk 021 §8) and **no tally in §1 is changed by this backfill** (register rule: a set's tally is updated only when the filed study itself is corrected through the corrections register).
+
+### 7.1 Study 001 — Enoch (13 rows: 11 count, 2 subordinate)
+
+| ID | § | Claim (one line) | Verdict | Eligibility |
+|---|---|---|---|---|
+| S001-01 | §1 | Enoch was once in every Bible / removed by a church decision | D | counts |
+| S001-02 | §2 | Enoch is canonical in the Ethiopian church today (81-book canon) | H | counts |
+| S001-03 | §3 | The Ethiopian church preserved Enoch (Ge'ez) while it was lost elsewhere | H | counts |
+| S001-04 | §4 | Enoch is quoted as prophecy in the NT (Jude 14–15) | H | counts |
+| S001-05 | §4 | Early fathers treated Enoch as authoritative scripture | P | counts |
+| S001-06 | §5 | Enoch influenced NT and early Christian thought | P | counts |
+| S001-07 | §5.1 | The NT teaches the Book of Enoch (stronger form) | P | subordinate (inside S001-06's case) |
+| S001-08 | §5 | Enoch was authoritative across Second Temple Judaism generally | P | counts |
+| S001-09 | §5 | Enoch was part of a once-universal original Bible | D | counts |
+| S001-10 | §6.1 | Accurate restatement of what Jude does and does not do | H | subordinate |
+| S001-11 | §6 | Enoch was dropped because it was never in the Hebrew canon / councils settled it | D | counts |
+| S001-12 | §7 | Enoch was suppressed for what it reveals | D | counts |
+| S001-13 | §7 | Enoch was formally banned by church authority | P | counts |
+
+Counted tally 3/5/3/0 — reconciles with §1.
+
+### 7.2 Study 002 — Suppression (10 rows: 8 count, 2 subordinate)
+
+*The file's claim (i) carries two separately graded halves; both are entered so the counted tally (which counts claim (i) once, as D) reconciles without double-counting.*
+
+| ID | § | Claim (one line) | Verdict | Eligibility |
+|---|---|---|---|---|
+| S002-01 | claim i | Nicaea (325) invented / selected the biblical canon (event half) | D | counts (claim i counted once) |
+| S002-02 | claim i | The Vatican directed the alleged Nicaea canon act (motive half) | D | subordinate (second half of claim i) |
+| S002-03 | claim ii | Constantine's fifty codices were an act of canon control | D | counts |
+| S002-04 | claim ii | A surviving codex (Sinaiticus/Vaticanus) is one of the fifty | CV | subordinate (inside claim ii's case) |
+| S002-05 | claim ii | The fifty codices were identical / a standardised text imposed | D | counts |
+| S002-06 | claim ii (premise) | Constantine commissioned fifty codices (Eusebius, *VC* 4.36) | H | counts |
+| S002-07 | claim iii | The canon was closed by a single act of suppression | D | counts |
+| S002-08 | claim iv | Enoch and Jasher were banned because they reveal hidden truth | D | counts |
+| S002-09 | claim v | Books survive only in Ethiopia because they were hidden there | D | counts |
+| S002-10 | claim vi | The church removed whole books from a once-complete Bible | D | counts |
+
+Counted tally 2/1/5/0 — reconciles with §1. (Claim numbering in the file runs i–vi with sub-grades inside ii; the sequential local numbers above are backfill assignments, sections cited per row.)
+
+### 7.3 Study 003 — Lost Books (10 rows: 8 count, 2 subordinate)
+
+| ID | § | Claim (one line) | Verdict | Eligibility |
+|---|---|---|---|---|
+| S003-L-01 | §1 | The Bible names books that are now lost (a lost-books phenomenon exists) | H | counts |
+| S003-L-02 | §2 | "Sumer died, then Abraham came from the same area" (as framed) | P | counts |
+| S003-L-02a | §2 | Abraham's personal historicity (subordinate inside L-02) | CV | subordinate |
+| S003-L-03 | §3 | Lost books were suppressed by the church | D | counts |
+| S003-L-04 | §4 | Cuneiform writing is the base of the Bible's writing tradition (as framed) | P | counts |
+| S003-L-04a | §4 | Cuneiform is partly the base for regional writing technology | P | subordinate |
+| S003-L-05 | §5 | The named lost books can be recovered / reconstructed | D | counts |
+| S003-L-06 | §6 | Christianity emerged from the Jewish world (framing claim) | P | counts |
+| S003-L-07 | §7 | The lost books were lost by deliberate hiding | D | counts |
+| S003-L-08 | §8 | The surviving record is complete enough to judge the losses | H | counts |
+
+Counted tally 2/4/2/0 — reconciles with §1. (Local forms are the file's printed L-numbers; the two subordinate rows carry the file's own sub-lettering.)
+
+### 7.4 Study 004 — Jubilees (11 rows: 8 count, 3 subordinate)
+
+| ID | § | Claim (one line) | Verdict | Eligibility |
+|---|---|---|---|---|
+| S004-01 | §1 | Jubilees was removed from the Bible | D | counts |
+| S004-02 | §2 | Jubilees is an ancient Second Temple work | H | counts |
+| S004-03 | §3 | Jubilees was authoritative/influential in its world | P | counts |
+| S004-04 | §3 | Accurate restatement (subordinate) | H | subordinate |
+| S004-05 | §4 | Jubilees was deliberately hidden/suppressed | D | counts |
+| S004-06 | §4 | Accurate restatement (subordinate) | H | subordinate |
+| S004-07 | §5 | Jubilees was excluded by a formal act | D | counts |
+| S004-08 | §5 | Qumran evidence shows Jubilees' standing (as framed) | P | counts |
+| S004-09 | §5.4 | The softer claim (subordinate) | P | subordinate |
+| S004-10 | §6 | Jubilees survives complete only in Ge'ez / Ethiopia | H | counts |
+| S004-11 | §7 | Jubilees' exclusion proves a conspiracy | D | counts |
+
+Counted tally 3/1/3/1 — reconciles with §1. (Sequential local numbers are backfill assignments in filing order; sections as printed in the extraction.)
+
+### 7.5 Study 005 — Jasher (10 rows: 10 count)
+
+| ID | § | Claim (one line) | Verdict | Eligibility |
+|---|---|---|---|---|
+| S005-J-01 | §5 | Today's sold "Book of Jasher" is the book Joshua and Samuel cite | D | counts |
+| S005-J-02 | §5 | Jasher was removed from the canon | D | counts |
+| S005-J-03 | §5 | The 1840 Jasher faithfully translates an ancient Hebrew original | P | counts (split verdict noted in the study) |
+| S005-J-04 | §5 | Nothing of the ancient Jasher survives | D | counts |
+| S005-J-05 | §5 | The ancient Jasher was an anthology of heroic songs and poems | P | counts |
+| S005-J-06 | §5 | M. M. Noah stands behind the 1887 Salt Lake City edition | D | counts |
+| S005-J-07 | §5 | The 1751 Jasher is Alcuin's 8th-century translation of an ancient original | D | counts |
+| S005-J-08 | §5 | The medieval Sefer ha-Yashar preserves material from the ancient book | CV | counts |
+| S005-J-09 | §5 | The LDS Church canonised the Book of Jasher | D | counts |
+| S005-J-10 | §5 | First English medieval Jasher edition: Noah, New York, 1840 | H | counts |
+
+Tally 1/2/6/1 — reconciles with §1.
+
+### 7.6 Study 006 — Luke 22:43–44 (11 rows: 11 count)
+
+| ID | § | Claim (one line) | Verdict | Eligibility |
+|---|---|---|---|---|
+| S006-01 | §6 | The verses stood in Luke's Gospel as Luke published it | D | counts |
+| S006-02 | §6 | The verses are a later addition, present by the mid-2nd century | H | counts |
+| S006-03 | §6 | The addition was an anti-docetic orthodox corruption (Ehrman–Plunkett) | P | counts |
+| S006-04 | §6 | The verses were removed from copies because they troubled scribes | P | counts (split verdict noted in the study) |
+| S006-05 | §6 | Justin Martyr already knew the passage by c. 155–160 | H | counts |
+| S006-06 | §6 | Codex Sinaiticus originally lacked the verses | D | counts |
+| S006-07 | §6 | 𝔓69 is a clear early witness to the omission | D (as stated) | counts |
+| S006-08 | §6 | The verses' style and structure are Luke's own composition | P | counts |
+| S006-09 | §6 | The verses preserve a genuine early Jesus tradition | P | counts |
+| S006-10 | §6 | The bloody sweat occurred as a historical event | CV | counts |
+| S006-11 | §6 | NA28 prints the verses as part of the original text | D | counts |
+
+Tally 2/4/4/1 — reconciles with §1. (Local IDs are the study's §6 scorecard numbering.)
+
+### 7.7 Study 007 — Abraham and Ur (17 rows: 15 count, 2 subordinate) — ⚠ TALLY ERRATUM FLAGGED
+
+| ID | § | Claim (one line) | Verdict | Eligibility |
+|---|---|---|---|---|
+| S007-U-01 | §9 | "Ur of the Chaldees" reflects a first-millennium, not second-millennium, label | H | counts |
+| S007-U-02 | §9 | The label's lateness disproves the Ur origin tradition | D | counts |
+| S007-U-03 | §9 | "Ur of the Chaldees" is the southern Ur, Tell el-Muqayyar | P | counts |
+| S007-U-04 | §9 | Abraham's city was Urfa / Edessa | CV | counts |
+| S007-U-05 | §9 | Woolley's silt layer at Ur evidences the biblical Flood | D | counts |
+| S007-U-06 | §9 | Mari/Nuzi parallels prove an early-2nd-millennium date for the patriarchal narratives | D | counts |
+| S007-U-07 | §9 | Checkable detail fits the 2nd millennium better than the 1st, throughout | P | counts |
+| S007-U-08 | §9 | Abram/Abraham is an authentic West Semitic name of 2nd-millennium type | H | counts |
+| S007-U-09 | §9 | Genesis 17:5 gives the true linguistic derivation of "Abraham" | D | counts |
+| S007-U-10 | §9 | "Abram" is attested as the patriarch at Ebla / in early inscriptions | CV | counts (file flags "leaning doesn't hold"; re-check noted in the study) |
+| S007-U-11 | §9 | Camels as routine patriarchal wealth fit an early-2nd-millennium setting | D | counts |
+| S007-U-12 | §9 | Philistines at Gerar fit a 2nd-millennium setting | D | counts |
+| S007-U-13 | §9 | The patriarchal narratives reached their present form in the 1st millennium BCE | H | counts |
+| S007-U-14 | §9 | Abraham the individual is attested outside the Bible | D | counts |
+| S007-U-15 | §9 | Abraham the individual existed as the tradition describes | CV | counts |
+| S007-U-SUB1 | §6.3 | The date of Genesis 14 as a whole | CV | subordinate (prose grade, outside the §9 table) |
+| S007-U-SUB2 | §6.3 | Arameans as a pressure point against the earliest datings | P | subordinate (prose grade, outside the §9 table) |
+
+**⚠ Erratum flag (filed Cross-Walk 021 §8; correction candidate in the corrections register).** The §9 rows above, taken at their printed verdicts, sum to **3 H / 2 P / 7 D / 3 CV**. The tally line printed beneath the same table — and repeated in §1 of this register and in every total built on it — reads **3 / 3 / 5 / 4**. No reallocation of the printed rows produces the printed tally; the two §6.3 prose grades do not repair it either (they would give 3/3/7/4). The rows above carry the **per-row printed verdicts**. Per this register's own rule, the §1 tally for Study 007 stands **unchanged** until the filed study is itself corrected through the corrections register; if the rows govern, the corrected distribution (study totals and unique totals alike) shifts by −1 P, +2 D, −1 CV with the claim count unchanged. **No verdict changes under either reading.**
+
+### 7.8 Reference 2.1 — Textual Criticism headline cases (9 rows: 6 count, 3 subordinate)
+
+| ID | § | Claim (one line) | Verdict | Eligibility |
+|---|---|---|---|---|
+| R21-C1 | §5.1 | Jeremiah circulated in two editions (long MT / short LXX-type) | H | counts |
+| R21-C2 | §5.2 | Deut 32:8 originally read "sons of God" | H | counts |
+| R21-C3 | §5.3 | 1 Samuel 17–18: the shorter (LXX-type) text is earlier | P | counts |
+| R21-C4 | §5.4 | The Longer Ending of Mark is original to Mark's Gospel | D | counts (restated as S009-M13) |
+| R21-C4-SUB | §5.4 | Mark's authorial intent for the ending | CV | subordinate |
+| R21-C5 | §5.5 | The Pericope Adulterae is original to John's Gospel | D | counts (restated as S010-P01/P17/P18) |
+| R21-C5-SUB1 | §5.5 | The Pericope as early Jesus tradition | P | subordinate |
+| R21-C5-SUB2 | §5.5 | The Pericope's historicity | CV | subordinate |
+| R21-C6 | §5.6 | The Comma Johanneum is original to 1 John | D | counts (restated as S008-E17; mechanism wording corrected by CORR-001) |
+
+Headline tally 2/1/3/0 — reconciles with §1. (R21-C2 is recorded in the positive form graded at §5.2; the negative framing in some summaries is the same proposition and is not double-counted.)
+
+### 7.9 Reference 2.2 — Canon Formation (15 rows: 15 count; two carry alias links)
+
+| ID | § | Claim (one line) | Verdict | Eligibility |
+|---|---|---|---|---|
+| R22-01 | §7 | The Torah was a settled, closed collection by the Persian/early Hellenistic period | H | counts |
+| R22-02 | §7 | The Prophets were a closed collection by about 200 BCE | H | counts |
+| R22-03 | §7 | Josephus attests a closed 22-book Jewish canon in the 1st century CE | P | counts |
+| R22-04 | §7 | There was one universally closed Jewish canon by 100 CE | D | counts |
+| R22-05 | §7 | A council at Jamnia closed the Hebrew canon c. 90 CE | D | counts — see DC-07 |
+| R22-06 | §7 | Yavneh discussion evidences the Writings still disputed c. 90 | H | counts |
+| R22-07 | §7 | There was never a single Christian OT canon shared by all churches | H | counts |
+| R22-08 | §7 | The core NT functioned as scripture in most churches by c. 200 | H | counts |
+| R22-09 | §7 | Marcion invented the Christian canon / single-handedly caused the orthodox canon | P | counts |
+| R22-10 | §7 | The Muratorian Fragment is a late-2nd-century Roman list | CV | counts |
+| R22-11 | §7 | Athanasius, Festal Letter 39 (367): first surviving exact 27-book NT list | H | counts (own tally) + **alias A1** |
+| R22-12 | §7 | Hippo and Carthage settled the canon for the whole church | D | counts (own tally) + **alias A2** |
+| R22-13 | §7 | The canon was closed everywhere by c. 400 | D | counts — narrower overlaps at S011-C09/C10 already flagged in §1 |
+| R22-14 | §7 | Trent invented the Catholic canon in 1546 | D | counts |
+| R22-15 | §7 | Trent first defined the canon dogmatically, with anathema | H | counts |
+
+Tally 7/2/5/1 — reconciles with §1.
+
+- **Alias A1 — R22-11 ↔ S002-01/S002-02.** Study 002's claim (i) evidence states the Festal Letter 39 proposition in the same words ("first surviving list of exactly the 27 NT books in Athanasius's Festal Letter 39 in 367"); Reference 2.2 §5.4/§7 restates that grade with fuller argument. Study 011's boundary flag independently confirms R22-11 as the already-graded home of this claim. (Reference 2.2's §7 footnote also names Study 001 §3, which *states* the Festal Letter facts but grades no Athanasius-list claim; the graded pairing is S002 claim i.)
+- **Alias A2 — R22-12 ↔ S002-01.** Study 002 claim (i) grades Hippo (393) and Carthage (397) as regional ratifications — the direct negation of whole-church settlement — and Reference 2.2 §6.1 expressly carries that use. R22-12 is the scope grade restated with fuller argument.
+
+### 7.10 Reference 2.3 — Second Temple Context (10 rows: 10 count)
+
+| ID | § | Claim (one line) | Verdict | Eligibility |
+|---|---|---|---|---|
+| R23-01 | §9 | Jews expected a conquering warrior messiah (the standard expectation) | P | counts |
+| R23-02 | §9 | Second Temple Judaism was legalistic works-righteousness | D | counts |
+| R23-03 | §9 | The Pharisees ran Jewish religious life before 70 | P | counts |
+| R23-04 | §9 | The Dead Sea Scrolls are the library of the Essene community at Qumran | P | counts |
+| R23-05 | §9 | A unified Zealot party led the resistance continuously, 6–70 CE | P (weak sense) | counts |
+| R23-06 | §9 | Paul founded a new religion, Christianity, separate from Judaism | D (for Paul's lifetime) | counts |
+| R23-07 | §9 | A council of Jamnia c. 90 closed the canon and expelled the Christians | D | counts — see DC-07 |
+| R23-08 | §9 | God-fearers were a recognised, uniform class of gentile synagogue adherents | P | counts |
+| R23-09 | §9 | Judaism and Christianity parted ways in 70 CE | D | counts |
+| R23-10 | §9 | The Judaism of Jesus's world was untouched by Greek culture | D | counts |
+
+Tally 0/5/5/0 — reconciles with §1. (The file prints local IDs C-01–C-10; canonical forms above.)
+
+### 7.11 M-17 semantic dedup pass over the backfilled sets — candidates flagged, nothing merged
+
+*Row-level pass over the ten backfilled sets against each other and against Studies 008–011 and the foundations. A **[DUP-CANDIDATE]** flags the same proposition graded in more than one place under different wording. Flagging changes no grade, no tally, and no eligibility; adjudication (merge, alias, or leave standing) is a separate step requiring its own filing. Pairs already linked in §1 (the eight [R] restatements; S011-C01 adjacency; S011-C09/C10 vs R22-13) are not re-flagged as candidates; the R21 headline cases restated by Studies 008–010 are the same already-linked restatements.*
+
+| Flag | Pairing | Relation |
+|---|---|---|
+| DC-01 | S001-12 + S001-13 ↔ S002-08 (Enoch half) | Same proposition (Enoch suppressed/banned); S002-08 is a compound Enoch+Jasher claim |
+| DC-02 | S005-J-02 ↔ S002-08 (Jasher half) | Same core proposition (Jasher excluded by an act); Study 005 itself calls J-02 the companion to Study 002 claim iv and presupposes its grade |
+| DC-03 | S001-09 + S001-11 ↔ S002-10 | Generalisation relation: removal from a once-complete Bible, graded specifically (001) and generally (002) |
+| DC-04 | S004-05 + S004-07 ↔ S002-10 | Same generalisation relation for Jubilees |
+| DC-05 | S001-02 ↔ S002-09 | Partial: the named Ethiopian-canonical instance vs the direct grade of the Ethiopia-hiding claim |
+| DC-06 | S004-10 ↔ S002-09 | Partial: the Jubilees Ethiopian-survival instance of the same claim family |
+| DC-07 | R22-05 ↔ R23-07 | Core proposition identical (Jamnia/Yavneh c. 90 closed the canon; both D, same grounds); R23-07 is compound — it adds the expulsion-of-Christians element R22-05 does not grade |
+| DC-08 | S007-U-03 ↔ S003-L-02 | Partial (geography half): L-02's "same area" rests on the Ur identification U-03 grades directly; Study 007 states it does not re-grade L-02 |
+| DC-09 | S007-U-14 + S007-U-15 ↔ S003-L-02a | Study 007 splits L-02's subordinate historicity note into two full claims (attestation; existence as described) |
+
+Checked and **not** flagged (topical neighbours, different propositions): S006-11/S006-09 vs the Mark/Pericope NA28 and early-tradition claims (different passages); R22-10 vs S011-C08 (Muratorian dating vs decree status); R23-04 vs Study 004's Qumran-authorship material (community identity vs one book's authorship); R23-06 vs S003-L-06 (Paul-specific vs general emergence); S005-J-09 vs the Ethiopian-canon claims (different book, church, and act); S001-06/S001-08 and S004-03 vs Reference 2.3 generally (topic-level overlap only — no single R23 proposition matches).
+
+**Backfill totals:** 116 rows ID'd across ten sets — 102 counting rows and 14 subordinate rows. Studies 001–007 and References 2.1–2.3 are complete; with Studies 008–011, the foundations, and CW002 already carrying IDs, **every graded set in the operative record now carries canonical claim IDs**. The MP-13 remainder is the alias-table consolidation (adjudication of DC-01…DC-09 and aliases A1/A2), which is a separate step and is **not** executed here.

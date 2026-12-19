@@ -49,6 +49,16 @@
 
 **NONE EXECUTED.** No headless browser exists in the project's environment; no rendered, device, or visual-accessibility verification has been performed by either agent, and none is claimed anywhere in the record (D-07/D-11/D-26 — outstanding, blocked on tooling; Calvin-supplied screenshots are an interim option for Calvin). Any future rendered test enters this log as its own entry, under its own method.
 
+*Dated note (December 19, 2026): a RENDERED INSPECTION — a distinct method, entered separately as V-15 below — was performed on the live site by the parent's cloud Chromium after this section was written. It is not rendered testing: no device matrix, no accessibility audit, and the D-07/D-11/D-26 state above is unchanged.*
+
+## Rendered inspection
+
+*A method distinct from every method above and from rendered testing: a human-directed look at the site as a real browser actually paints it, at stated viewports, recording what is seen. It establishes rendered appearance at those viewports only — nothing about devices not used, assistive technology, or viewports not inspected.*
+
+| # | Investigator | Artefact examined | Method | Result | Scope | Limitations | Source |
+|---|---|---|---|---|---|---|---|
+| V-15 | Muse (parent session) | The live site, five pages: `/`, `/overview`, `/progress`, `/investigations/ch-001`, `/glossary` | RENDERED INSPECTION — real browser rendering in Muse's cloud Chromium, 2026-12-19 22:00–22:02 UTC; `/` at desktop width (also seen clean at 1920px); the other four pages at a 500×834 viewport | Positive: all five pages load and are legible; the shared nav is identical everywhere with the current page marked; charts draw; a glossary disclosure was expanded live and read fully. Findings: **F-R1** — on `/overview` at 500px the SVG bar charts and the timeline overflow horizontally (right-hand values cut off, the timeline's last label truncated), with an inner horizontal scrollbar on chart boxes AND a page-level horizontal scrollbar; **F-R2** — two labels in the `/overview` measurement diagram render WITHOUT their spaces ("From the final line ofbiblical text"; "From the finalvisible writing") — a space at an SVG text/tspan chunk join is not painted; **F-R3** — on all pages at 500px the sticky header nav wraps to ~7 rows (~40% of viewport height) and clips content tops on scroll/anchor jumps (a card top on `/progress`; "Competing explanations" on ch-001; "Anchors in time" on `/overview`) | The five named pages at the stated viewports, on the live hosts as published at that hour | Rendered INSPECTION only — NOT device testing, NOT an accessibility audit, NOT a viewport matrix; one browser engine; the fixes made in response (design register F-R1…F-R3) are verified at source level only, and rendered RE-inspection of the fixed pages is outstanding | Parent's inspection report, relayed to the fix pass December 19, 2026; design-change register rows F-R1…F-R3 |
+
 ---
 
 *Log filed December 19, 2026. New verification activities are appended as entries through the cross-walk or checkpoint that performs them.*
