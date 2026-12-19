@@ -1,5 +1,5 @@
 {
-  "count": 68,
+  "count": 69,
   "files": [
     {
       "path": "CHATGPT-GITHUB-ACCESS.md",
@@ -128,8 +128,8 @@
     },
     {
       "path": "reference/adversarial-challenge-register.md",
-      "bytes": 6661,
-      "sha256": "ca4e457cfdf2059ff6655c58907cd9eaaff04aaedf6a4e82de827fd78c19b4eb"
+      "bytes": 7714,
+      "sha256": "8593e16c43b16bccb611e5afc969b8b4dcbb5b542e2f6a08cc69b54f1f03c955"
     },
     {
       "path": "reference/approvals-record.md",
@@ -200,6 +200,11 @@
       "path": "reference/vaticanus-1john5-inspection.md",
       "bytes": 17425,
       "sha256": "b691eb3270665885917cce9fd95a5ae1ab9733a431e1ff49860fbbd7aa9b486e"
+    },
+    {
+      "path": "reference/vaticanus-mark16-inspection.md",
+      "bytes": 14425,
+      "sha256": "61378e377f6ba6fc34ddcc672cfad083cf86a252db674235b6ae4f8bf95990d4"
     },
     {
       "path": "sources/README.md",

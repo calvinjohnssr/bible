@@ -31,7 +31,7 @@
 
 ### Work in progress and coordination
 
-- **Proposition A inspection: IN PROGRESS (Muse).** A separate Muse inspection run is being conducted in parallel with the registration of this challenge, on the pre-registered protocol of CL-01 (ideas List 001, as amended by Cross-Walk 008): if the columns are not blank as described, S009-M03a falls and a correction issues; if the space exists but ruling evidence shows the columns were never prepared for text, S009-M03b falls to doesn't hold; if the page cannot be obtained by any lawful route, the proposition records ACCESS-FAILED with routes documented, and M-03a's facsimile-tradition basis is stated wherever the verdict is cited. One inspection, counted in both the CL-01 and CH-001 records.
+- **Proposition A inspection: COMPLETE (Muse, Dec 19, 2026).** Conducted on the pre-registered protocol of CL-01 (ideas List 001, as amended by Cross-Walk 008) and filed as `reference/vaticanus-mark16-inspection.md`. The DigiVatLib route that returned no readable content in Study 009's session delivered the full-resolution image of p. 1303 on the first attempt this session (recorded; no cause asserted), so the ACCESS-FAILED branch of the protocol was not triggered. **Outcome: the physical blank space is CONFIRMED as described, with its contents specified** — Mark's text ends at col. 2, l. 31 (ἐφοβοῦντο γάρ); col. 2, ll. 32–42 are blank of text except a dotted ornament and the ΚΑΤΑ ΜΑΡΚΟΝ subscription; col. 3 is blank in full; Luke begins on p. 1304. The protocol's ruling-evidence branch is **not** engaged by this dossier: no ruling lines are discernible in the blank column in the image (drypoint ruling is generally not photographically visible), so no observation about column preparation was made, and nothing in the dossier bears on S009-M03b, which belongs to Proposition C. One inspection, counted in both the CL-01 and CH-001 records. **No grade changed by the inspection** — M-03a's physical-existence component is upgraded from facsimile tradition to first-hand attestation; any grade consequence is for the Cross-Walk on this challenge.
 - **Proposition B:** no survey has been run yet by either agent. The uniqueness clause of M-03a currently rests on the standard literature's statement, at that level.
 - **Proposition C:** the competing explanations in the current record are those printed in Study 009 (space slightly too small at normal density; book-transition practice as partial alternative). ChatGPT's filing notes that preliminary external research identifies further alternative explanations in the scholarly discussion; those are to be entered here, with sources, as the challenge develops — not summarised from secondary web discussion into evidence.
 
@@ -43,6 +43,7 @@
 ### Status history
 
 - 2026-12-19 — Registered OPEN (Cross-Walk 008). Proposition A inspection in progress (Muse). No verdict issued.
+- 2026-12-19 — Proposition A inspection COMPLETE (Muse): `reference/vaticanus-mark16-inspection.md` — blank space CONFIRMED as described at first hand (p. 1303, col. 2 ending at l. 31; remainder and col. 3 blank of text, subscription and dotted ornament itemised). Propositions B and C remain open; challenge remains OPEN; no verdict issued and no grade changed.
 
 ---
 
