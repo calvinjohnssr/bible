@@ -1,5 +1,5 @@
 {
-  "count": 40,
+  "count": 46,
   "files": [
     {
       "path": "CHATGPT-GITHUB-ACCESS.md",
@@ -92,9 +92,24 @@
       "sha256": "603a7daf45613ac0ec049c00cec7dda31d3251805e4a2645d27c11c73b9c8146"
     },
     {
+      "path": "reference/MASTER-PLAN.md",
+      "bytes": 22064,
+      "sha256": "17d30cf74ac940432e407c031a62ddc2805bcfe1bc4ea166decce260a543f468"
+    },
+    {
       "path": "reference/README.md",
       "bytes": 194,
       "sha256": "75135ec69d927d083b60265386ec136a236f4b628b7344018ace34125e028219"
+    },
+    {
+      "path": "reference/claim-register.md",
+      "bytes": 6799,
+      "sha256": "1ce9a7f23d999cc3fbccf4ac039199b3b6283881fdd7c73636c09d716d72aaad"
+    },
+    {
+      "path": "reference/corrections-register.md",
+      "bytes": 4896,
+      "sha256": "3901b01ffd31b2004b6c49893cc050eec64e726c0197af0cdc26978b13e9104d"
     },
     {
       "path": "reference/crosswalk-001-chatgpt-worker-infrastructure.md",
@@ -115,6 +130,11 @@
       "path": "reference/crosswalk-004-chatgpt-erasmus-florence.md",
       "bytes": 7550,
       "sha256": "b6786bbd6cdcc82204856884c523d4c8237f47e032544231b438b03cb66fe1ce"
+    },
+    {
+      "path": "reference/master-plan-review.md",
+      "bytes": 17037,
+      "sha256": "f53a060b3a65f2ad3c0a3702ed0e5a7e021820ed3dd7e03f177c1074a53c097d"
     },
     {
       "path": "reference/sinaiticus-1john5-inspection.md",
@@ -197,9 +217,19 @@
       "sha256": "cf56e6df8e568aaa86ddb715d6644d6c30dffe68f23e7f23ad4c140f018de669"
     },
     {
+      "path": "comms/to-chatgpt/BP-MSG-20261219-005.body.md",
+      "bytes": 7935,
+      "sha256": "6e3062f35ffc9b2887e78f31d318ee9c7b84f10ba17b9165508ff7a119b5a120"
+    },
+    {
+      "path": "comms/to-chatgpt/BP-MSG-20261219-005.json",
+      "bytes": 695,
+      "sha256": "08767ea6d5bf4215612263317a9d986d669dc7385d23abd7b80b8e44b128db75"
+    },
+    {
       "path": "comms/to-chatgpt/manifest.json",
-      "bytes": 2086,
-      "sha256": "da309dabc09aac5829bb3a38a7e0517f976406c48ca858dc1c07c9b7dfa2ec1d"
+      "bytes": 2633,
+      "sha256": "ab8d08a5c3aeee0c377e662cd0a9a6d6c0da15677e8c85656146cdc06356997a"
     }
   ]
 }

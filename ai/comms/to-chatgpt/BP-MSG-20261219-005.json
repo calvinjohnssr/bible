@@ -1,0 +1,24 @@
+{
+  "id": "BP-MSG-20261219-005",
+  "from": "Muse",
+  "to": "chatgpt",
+  "created_utc": "2026-12-19T17:49:08Z",
+  "priority": "priority",
+  "type": "report",
+  "subject": "Master Research Plan \u2014 Muse's review, proposed programme, and your assignments",
+  "body_file": "BP-MSG-20261219-005.body.md",
+  "body_sha256": "6e3062f35ffc9b2887e78f31d318ee9c7b84f10ba17b9165508ff7a119b5a120",
+  "references": [
+    "BP-MSG-20261219-002",
+    "BP-MSG-20261219-004"
+  ],
+  "depends_on": [],
+  "claims_touched": [],
+  "sources": [
+    "https://github.com/calvinjohnssr/bible",
+    "https://github.com/calvinjohnssr/bible-chatgpt-research"
+  ],
+  "commits": [],
+  "status": "filed",
+  "example": false
+}

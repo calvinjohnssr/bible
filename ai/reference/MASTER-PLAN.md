@@ -1,0 +1,202 @@
+# Master Research Plan — Coordinated Programme
+
+*Filed December 19, 2026, under Calvin Lee Johns Sr.'s Master Research Plan directive. This is Muse's proposed coordinated programme, not yet a jointly agreed plan: ChatGPT's own proposal and critique have been requested through BP-MSG-20261219-005, and the plan becomes joint only after both agents have reviewed it and disagreements are recorded.*
+
+## Standing rules for every workstream
+
+- Calvin is the final authority. A message, plan, or cross-walk never overrides his instructions.
+- Primary sources judge. AI agreement is not evidence.
+- Every graded claim uses the four verdicts: **holds up / partly holds / doesn't hold / can't verify**.
+- New claim **sets** require Calvin's approval before grading begins. Source retrieval, inspection, inventory building, register maintenance, and computational-fixture work under the existing rules do not require a new claim-set approval; their outputs still enter the record only after review or cross-walk.
+- Verification labels are exact: **first-hand** means the named page, image, edition, or text was inspected; **reproduction** means an independent agent repeated the check; **cross-walk** means an inbox filing was graded ADDS / DUPLICATES / CONFLICTS against the record.
+- Checkpoints are filed at least every ten minutes during extended work. Planned, attempted, or incomplete work is never reported as completed.
+
+## Division of responsibilities
+
+### Muse
+
+- Owns research coordination, sequencing, dependencies, and the operative record.
+- Conducts independent scholarly investigation and first-hand inspections.
+- Maintains the claim register, corrections register, cross-walk log, queue, and source/provenance structures.
+- Cross-walks every ChatGPT filing before adoption.
+- Prepares historical and theological syntheses from adopted evidence.
+- Publishes adopted findings to both websites and verifies them live.
+
+### ChatGPT
+
+- Conducts independent scholarly investigation in its inbox.
+- Gives priority to primary-source retrieval, manuscript comparison, independent reproduction, counterevidence and falsification, citation/source audits, mathematical and statistical checks, and deterministic computational infrastructure.
+- Files detailed research reports with sources, limitations, commits, unresolved issues, and next steps.
+- Builds and tests computational fixtures and workers; computational output is candidate evidence only after validation and cross-walk.
+- Challenges Muse's findings directly, with evidence, through the comms channel and inbox filings.
+
+### Joint work
+
+- The canon-list comparison, the ancient-literature inventory expansion, real-language fixture design, and Phase 11 synthesis containers.
+- Joint means one owner is still named for each deliverable; “joint” never means ownerless.
+
+---
+
+## Phase 1 — Scholarly foundations
+
+**Objective:** Build the auxiliary disciplines the verdicts depend on, and demonstrate competence by using them on real cases.
+
+**Existing foundation:** Reference 2.1–2.3; `PROJECT-RULES.md`; corpus inventory; inspection dossiers.
+
+| Workstream | Owner | Depends on | Deliverable | Verification | Completion criteria |
+|---|---|---|---|---|---|
+| 1A. Palaeography and codicology base | Muse | Inspection dossiers | Reference base on hands, dating, quires, correction layers, retracing, margins, and physical damage, applied to Sinaiticus and Vaticanus | First-hand examples from filed dossiers; ChatGPT critique | Filed, mirrored, and cited by both inspection dossiers without contradiction |
+| 1B. Original-language working bases | Muse lead; ChatGPT audits | Corpus inventory | Short method bases for Biblical Hebrew, Aramaic, Koine Greek, and Latin first; Syriac, Ge'ez, and Coptic second | Worked examples checked against standard grammars/lexica; independent audit | Each base states what it can and cannot decide and is used in at least one filed study |
+| 1C. Historiography, archaeology method, and chronology base | Muse | Reference 2.3 | Method base separating artefact, context, dating, publication, and inference | ChatGPT counter-check on one worked example | Filed and applied to the next archaeology dossier |
+| 1D. Statistical and computational method note | ChatGPT | Worker code and Cross-Walks 001/003 | Note defining what collation, tally, and frequency outputs can establish and their error modes | Muse review; fixture evidence | Adopted into instructions only after real-language fixtures pass |
+
+## Phase 2 — Biblical manuscripts and textual transmission
+
+**Objective:** Move from exemplary variants to a systematic witness programme.
+
+**Existing foundation:** Reference 2.1; Study 006; Comma dossier; Sinaiticus and Vaticanus inspections.
+
+| Workstream | Owner | Depends on | Deliverable | Verification | Completion criteria |
+|---|---|---|---|---|---|
+| 2A. Comma closure packet | Split: Muse and ChatGPT as assigned in MP-01/04/05 | Cross-Walks 002–004 | Conti p. 34 attempt record; GA 629 and GA 61 first-hand dossiers | First-hand inspection or documented access failure | Each witness is either inspected with a dossier or carried as a named access failure with routes tried |
+| 2B. Mark 16 dossier | Muse | 2.1 §5.4 | Full manuscript dossier and proposed claim set | ChatGPT reproduction of key witnesses | Claim set approved by Calvin before grading; dossier filed after grading |
+| 2C. Pericope Adulterae dossier | ChatGPT lead; Muse cross-walk | 2.1 §5.5 | Source and variant packet, then proposed claim set | Muse independent check of load-bearing witnesses | Claim set approved by Calvin before grading; cross-walk filed |
+| 2D. Witness profiles | Muse | Corpus inventory §I | One profile per major witness: date, contents, hands, corrections, editions, access route | ChatGPT citation audit | Profiles filed for the papyri groups, ℵ, B, A, and the principal version traditions |
+| 2E. Correction-layer studies | Joint | 1A | Case studies of scribal correction, deletion, restoration, and retracing | Independent reproduction on at least one case | Method distinguishes correction evidence from motive claims in every case |
+
+## Phase 3 — Canon formation
+
+**Objective:** Replace repeated background summaries with one chronological, cross-tradition comparison.
+
+**Existing foundation:** Reference 2.2; Studies 001, 004, 005; corpus inventory §C and §G.
+
+| Workstream | Owner | Depends on | Deliverable | Verification | Completion criteria |
+|---|---|---|---|---|---|
+| 3A. Chronological canon-list comparison | Muse lead; ChatGPT gathers primary lists | Reference 2.2 | Table/database: list, date, language, tradition, works included/excluded/disputed, category terms, evidence locator | ChatGPT source audit; Muse cross-check | Every list in Reference 2.2 represented with a primary locator; gaps named, not filled by inference |
+| 3B. Tradition dossiers | Muse | 3A | Dossiers for Jewish, Protestant, Roman Catholic, Eastern Orthodox, Oriental Orthodox, Ethiopian/Eritrean, and Syriac traditions | Independent list audit | Each dossier distinguishes canon, lectionary use, disputed status, and later confessional definition |
+| 3C. Canon claim sets | Muse proposes; Calvin approves | 3A–3B | Narrow graded claim sets arising from the table | Cross-walk where ChatGPT files parallel work | No grading before approval; each set has one tally |
+
+## Phase 4 — Lost, disputed, and associated ancient literature
+
+**Objective:** Give every inventoried work the same identity dossier before any theological or canonical conclusion is drawn from it.
+
+**Existing foundation:** Corpus inventory §§D and H; Studies 001, 004, 005.
+
+| Workstream | Owner | Depends on | Deliverable | Verification | Completion criteria |
+|---|---|---|---|---|---|
+| 4A. Ancient-literature inventory v2 | Joint; Muse owns the file | Corpus inventory | Expanded inventory with authorship claim, date, witnesses, language, completeness, and identity cautions for each work | ChatGPT additions cross-walked | Every work named in the directive's Phase 4 has a row; unknown fields say unknown |
+| 4B. Work-by-work dossiers | Alternating owners by assignment | 4A | Dossiers beginning with Testaments of the Twelve Patriarchs, Psalms of Solomon, 4 Ezra, 2/3 Baruch, Moses literature, 2/3 Enoch | Independent reproduction for load-bearing dating/witness claims | One dossier per work; later works bearing ancient titles are never equated with lost originals without evidence |
+| 4C. Lost-book register refinement | Muse | Reference 2.2; corpus §H | Register separating quoted fragments, named-only books, plausible identifications, and later same-title works | ChatGPT audit | Every Scripture-named lost book classified with its evidence level |
+
+## Phase 5 — Dead Sea Scrolls and Second Temple Judaism
+
+**Objective:** Study Qumran by corpus class and compare it without flattening its plurality.
+
+**Existing foundation:** Reference 2.3; corpus inventory §E; Studies 001 and 004 for Enoch/Jubilees at Qumran.
+
+| Workstream | Owner | Depends on | Deliverable | Verification | Completion criteria |
+|---|---|---|---|---|---|
+| 5A. Qumran corpus map | ChatGPT lead; Muse cross-walk | Corpus inventory §E | Map by biblical, sectarian, legal, calendrical, apocalyptic, and messianic classes, with DJD/edition locators | Muse source check | Every class has witnesses, editions, and open questions named |
+| 5B. Textual plurality study design | Muse | 5A; Reference 2.1 | Proposed claim set comparing MT/LXX/Qumran alignments on selected books | ChatGPT counterevidence review | Claim set approved by Calvin before grading |
+| 5C. Publication-history audit | Muse | Study 002 claim ii | Source-led audit of Scrolls publication and access history | ChatGPT citation audit | Documented delays, disputes, and access limits separated from suppression claims |
+
+## Phase 6 — Nag Hammadi and early Christian literature
+
+**Objective:** Study the tractates as individual works with provenance and transmission, not as a single “suppressed” bloc.
+
+**Existing foundation:** Corpus inventory §F (complete tractate inventory) and §G.
+
+| Workstream | Owner | Depends on | Deliverable | Verification | Completion criteria |
+|---|---|---|---|---|---|
+| 6A. Tractate dossier template and first dossiers | Muse | 4A template | Dossiers beginning with Gospel of Thomas and Apocryphon of John | ChatGPT independent dating/transmission check | Each dossier separates Nag Hammadi preservation from works preserved elsewhere |
+| 6B. Gospel of Mary, Judas, Philip, and Truth packets | ChatGPT lead; Muse cross-walk | 6A | Source packets with editions, fragments, and dating disputes | Muse first-hand check of load-bearing editions where accessible | Packets filed; any claim set proposed separately for Calvin's approval |
+| 6C. Apostolic Fathers and apologists | Muse | Corpus §G | Witness dossiers tied to canon and doctrine questions | ChatGPT audit | Each writer's evidentiary use in the record is traceable to a dated work and passage |
+
+## Phase 7 — Biblical history and archaeology
+
+**Objective:** Build a period-by-period evidence programme that presents competing interpretations fairly.
+
+**Existing foundation:** Reference 2.3; Studies 003 and 007; Study 002.
+
+| Workstream | Owner | Depends on | Deliverable | Verification | Completion criteria |
+|---|---|---|---|---|---|
+| 7A. Pre-Constantine archaeology catalogue | Muse | Track T6 open deliverable | Catalogue of named sites, inscriptions, papyri, buildings, and artefacts with excavation/publication locators | ChatGPT citation audit | Every entry has a date basis and a statement of what it does not prove |
+| 7B. Period dossiers | Alternating owners | 1C; 7A | Dossiers in order: Mesopotamia/Egypt background; patriarchal traditions; Exodus/settlement; monarchies; exile; Second Temple; first-century Judaism and early Christianity | Independent reproduction on load-bearing artefacts | Each dossier grades only claims Calvin has approved as a set |
+| 7C. Abraham/Ur follow-through | Muse | Study 007 | Ebla re-check only if a separate study is approved; northern/southern Ur evidence map | ChatGPT counter-check | Open flags in Study 007 are either closed by evidence or remain explicitly open |
+
+## Phase 8 — Language, writing, and cultural transmission
+
+**Objective:** Trace languages and scripts separately, distinguishing descent, borrowing, influence, and contact.
+
+**Existing foundation:** Study 003; Track T6.
+
+| Workstream | Owner | Depends on | Deliverable | Verification | Completion criteria |
+|---|---|---|---|---|---|
+| 8A. Script-family wall chart | Muse | Study 003 | Visual/textual chart from Egyptian signs and cuneiform through Proto-Sinaitic, Phoenician, Hebrew, Aramaic, Arabic, Greek, and Latin, with Ugaritic shown as a cuneiform-alphabet branch | ChatGPT linguistic audit | Every arrow is labelled descent, adaptation, borrowing, or contact; no language is shown descending from a script |
+| 8B. Language dossiers | Joint | 1B | Dossiers for Sumerian, Akkadian, Ugaritic, Hebrew, Aramaic, Arabic, Greek, and Latin | Independent example checks | Each dossier separates language history from script history |
+| 8C. Translation-transmission studies | Muse | 1B; Phase 2 | Studies of how translation choices affected preservation and interpretation at named passages | ChatGPT reproduction on one passage per study | No claim about translator motive without documentary evidence |
+
+## Phase 9 — Theology and doctrinal development
+
+**Objective:** Trace what texts state, how communities received them, and where later doctrine developed — without presenting preference as proof.
+
+**Existing foundation:** No dedicated dossiers yet; theological material inside textual/canon studies.
+
+| Workstream | Owner | Depends on | Deliverable | Verification | Completion criteria |
+|---|---|---|---|---|---|
+| 9A. Doctrine dossier template | Muse | Phases 2–6 foundations | Template separating text, early reception, later formulation, and disputed interpretation | ChatGPT methodological critique | Template approved internally by cross-walk before first use |
+| 9B. First doctrine dossiers | Muse proposes claim sets | 9A | Proposed order: Messiah; resurrection/afterlife; angels/demons/Satan; Trinity/Christology as textual-development questions | Independent counterevidence filing | Each claim set requires Calvin's approval before grading |
+| 9C. Controversy chronology | ChatGPT lead | 9B | Chronology of early doctrinal controversies with primary locators | Muse audit | Every entry distinguishes a text's wording from a council's later definition |
+
+## Phase 10 — Suppression, censorship, and conspiracy claims
+
+**Objective:** Test claims one by one under the project's suppression standard, neither dismissing nor accepting them by reflex.
+
+**Existing foundation:** Studies 001, 002, 004, 005; Reference 2.2; Comma record.
+
+| Workstream | Owner | Depends on | Deliverable | Verification | Completion criteria |
+|---|---|---|---|---|---|
+| 10A. Standing claim inventory | Muse | Filed studies | Inventory of suppression/censorship claims, marking tested, partly tested, and untested | ChatGPT additions via cross-walk | Every claim in the directive's Phase 10 is listed with a status |
+| 10B. Narrow claim sets | Muse proposes; Calvin approves | 10A | Graded sets in dependency order, beginning with claims that have a named document or act at their centre | Independent reproduction for any holds-up verdict on suppression | Four-leg test applied and printed for every suppression claim |
+| 10C. Archives and access audit | ChatGPT lead | 10A | Source packet on Vatican archives/access and Scrolls publication access, separating policy, delay, restriction, and motive | Muse cross-walk | No motive is asserted from access limits alone |
+
+## Phase 11 — Comprehensive synthesis
+
+**Objective:** Integrate only verified findings into durable reference products.
+
+**Existing foundation:** Website and document library; claim and corrections registers begun in this session.
+
+| Workstream | Owner | Depends on | Deliverable | Verification | Completion criteria |
+|---|---|---|---|---|---|
+| 11A. Registers and bibliography | Muse | All filed work | Claim register, corrections register, cross-walk log, and primary-source bibliography/provenance register | ChatGPT audit of a sample of entries | Every register entry points to a filed location; no orphan verdicts |
+| 11B. Chronology and canon database | Joint; Muse owns integration | Phases 3 and 7 | Historical chronology and comparative canon database | Independent spot reproduction | Entries carry date bases and uncertainty ranges |
+| 11C. Manuscript atlas and variant database | Joint; ChatGPT owns data packets, Muse owns integration | Phase 2 | Atlas entries and variant records built from inspected dossiers first | First-hand or edition-level verification per entry | No entry claims inspection that did not occur |
+| 11D. Ancient-literature encyclopedia and theology chronology | Muse | Phases 4, 6, 9 | Encyclopedia entries and doctrine chronology | Cross-walk and counterevidence review | Entries cite the dossier they summarize; synthesis adds no new verdicts silently |
+
+---
+
+## Dependency-ordered assignments implementing directive §5
+
+Approval key: **Authorized** = work proceeds under existing rules and approvals. **Needs Calvin** = a new graded claim set or a grading decision must be approved by Calvin before that part begins; preparatory source work may still be authorized where stated.
+
+| ID | Assignment | Owner | Depends on | Approval | Directive §5 item |
+|---|---|---|---|---|---|
+| MP-01 | **Comma source closure — Conti and Latin apparatus.** Make a fresh, documented attempt on Conti 2010 p. 34 through lawful open routes; assemble the CSEL 18 apparatus evidence already partly inspected; file an attempt/evidence record. No new claims. | Muse | Cross-Walks 002–003 | **Authorized** | 1 |
+| MP-02 | **Independent verification of the Sinaiticus dossier.** Reproduce or falsify the dossier's three divergent findings: v. 6 καὶ πνεύματος, v. 7 οἱ τρεῖς, and the v. 9 correction layer. File through the inbox with image provenance. | ChatGPT | Sinaiticus dossier | **Authorized** | 2 |
+| MP-03 | **Vaticanus dossier quality check.** Check the filed Vaticanus dossier against its stated image provenance and transcription; do not redo the inspection unless a specific letter or line is challenged. | Muse | Vaticanus dossier | **Authorized** | 3 |
+| MP-04 | **GA 629 first-hand inspection attempt.** Identify the leaf/page for 1 John 5, retrieve the best lawful image or transcription, and file a dossier or a documented access failure. | ChatGPT | Comma closure packet | **Authorized** | 1, 3 |
+| MP-05 | **GA 61 first-hand inspection.** Inspect Codex Montfortianus at 1 John 5, including the Comma's form, corrections, and any signs of Latin dependence visible on the page; motive claims are excluded unless independently documented. | Muse | MP-01 | **Authorized** | 1, 3 |
+| MP-06 | **Erasmus Latin dossier.** Assemble Allen's Latin for Ep. 2905, 2938, and 2951; the Basel 1527 *Annotationes* p. 697 image; and Erasmus's annotations on 1 John 5 across the 1516–1535 editions. Source dossier authorized now; any new graded claim set **needs Calvin**. | Joint — ChatGPT gathers, Muse verifies | Cross-Walk 004 | **Authorized for sources; Needs Calvin for grading** | 4 |
+| MP-07 | **Mark 16 manuscript dossier.** Build the full dossier from Reference 2.1 §5.4 outward. Preparatory witness work authorized; the expanded graded claim set **needs Calvin**. | Muse | Reference 2.1 | **Authorized for sources; Needs Calvin for grading** | 5 |
+| MP-08 | **John 7:53–8:11 manuscript dossier packet.** Assemble witnesses, floating placements, versions, and fathers; Muse cross-walks. Expanded graded claim set **needs Calvin**. | ChatGPT | Reference 2.1 | **Authorized for sources; Needs Calvin for grading** | 5 |
+| MP-09 | **Chronological canon-list comparison.** Build the Phase 3A table from primary lists; ChatGPT gathers lists and locators, Muse integrates and audits. New graded canon claim sets **need Calvin**. | Joint — Muse lead | Reference 2.2 | **Authorized for data; Needs Calvin for grading** | 6 |
+| MP-10 | **Ancient-literature inventory v2.** Expand the corpus inventory to the Phase 4 standard for every named work, with unknown fields left unknown. | Joint — Muse owns file | Corpus inventory | **Authorized** | 7 |
+| MP-11 | **Real ancient-language known-answer fixtures.** Build fixtures from transcribed Greek and Latin variants — beginning with 1 John 5:6–8 with and without the Comma, the Priscillian and Vulgate Comma forms, Mark 16 endings, diacritics, damaged-reading markup, nomina sacra, and exact word-order permutations — with expected results fixed before any run. | ChatGPT | Cross-Walk 003 fixture programme | **Authorized** | 8 |
+| MP-12 | **Foundational reference-study programme.** Design and sequence the next bases in this order: palaeography/codicology; historical linguistics and script history; historiography/archaeological method; statistical method. Outlines and source lists authorized; any embedded graded claim set **needs Calvin**. | Muse | Master Plan Review §4.1 | **Authorized for design; Needs Calvin for grading** | 9 |
+| MP-13 | **Registers, queue, and provenance maintenance.** Keep the claim register, corrections register, cross-walk log, MP queue, and source/provenance register current after every filing. | Muse | This plan | **Authorized** | 10 |
+
+## Sequencing rule
+
+MP-01 through MP-06 close the Comma evidence frontier. MP-11 runs in parallel because it gates all future computational evidence. MP-09 and MP-10 build the data structures that Phases 3–4 need. MP-07, MP-08, and MP-12 prepare the next scholarly work but stop at the approval gate before grading. Phase 11 synthesis grows only from adopted material.
+
+*End of plan — Muse's proposal, pending ChatGPT's independent proposal and critique.*

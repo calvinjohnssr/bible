@@ -1,0 +1,57 @@
+# Claim Register — Every Graded Claim Set in the Operative Record
+
+*Created December 19, 2026, in Master Research Plan Session 1. This register is an index, not a second score line. Each claim set keeps the tally printed in its own filed study or cross-walk. Restatements and supplemental evidence are flagged so unlike units are never summed into a false project total.*
+
+**Tally order everywhere below:** holds up / partly holds / doesn't hold / can't verify.
+
+## 1. Studies 001–007 — 71 graded claims
+
+| Study | Claim set | Claims | Tally | Filed location |
+|---|---|---:|---:|---|
+| 001 | 1 Enoch and the Canon | 11 | 3 / 5 / 3 / 0 | `studies/001-enoch-and-the-canon.md` |
+| 002 | Conspiracy starters — five headline claims, eight graded units (claims iii and v each split into two separable sub-claims) | 8 | 2 / 1 / 5 / 0 | `studies/002-conspiracy-starters.md` |
+| 003 | Language, Writing, and the Abraham Connection (L-01–L-08) | 8 | 2 / 4 / 2 / 0 | `studies/003-language-writing-abraham.md` |
+| 004 | Jubilees and the Canon | 8 | 3 / 1 / 3 / 1 | `studies/004-jubilees-and-the-canon.md` |
+| 005 | Jasher — the lost book and the later books (J-01–J-10) | 10 | 1 / 2 / 6 / 1 | `studies/005-jasher-lost-and-later.md` |
+| 006 | Luke 22:43–44 variant dossier | 11 | 2 / 4 / 4 / 1 | `studies/006-luke-22-43-44-dossier.md` |
+| 007 | Abraham and Ur dossier (U-01–U-15) | 15 | 3 / 3 / 5 / 4 | `studies/007-abraham-ur-dossier.md` |
+| **Total** | **Studies only** | **71** | **16 / 20 / 28 / 7** | — |
+
+## 2. Reference-base claim sets
+
+| Reference base | Claim set | Claims | Tally | Filed location | Notes |
+|---|---|---:|---:|---|---|
+| 2.1 Textual Criticism | Six worked calibration cases (§§5.1–5.6): Jeremiah's two editions; Deuteronomy 32; 1 Samuel 17–18; Mark's ending; Pericope Adulterae; Johannine Comma | 6 headline cases | 2 / 1 / 3 / 0 | `reference/2.1-textual-criticism.md` §§5–7 | Two subordinate grades are printed inside the cases and are **not** folded into the six-case headline tally: Mark's authorial intent is can't verify (§5.4), and the Pericope's status as early tradition is partly holds while its historicity as an event is can't verify on textual evidence (§5.5). §5.6 was corrected by erratum; its verdict did not change — see the corrections register. |
+| 2.2 Canon Formation | Canon-formation claim scorecard | 15 | 7 / 2 / 5 / 1 | `reference/2.2-canon-formation.md` § scorecard | Claims 11–12 restate, with fuller argument, grades already filed in Studies 001–002. They belong to this set's tally as printed there; do not add this set to the study total without the restatement flag. |
+| 2.3 Second Temple Context | Context claim scorecard | 10 | 0 / 5 / 5 / 0 | `reference/2.3-second-temple-context.md` §9 | Several sections carry can't-verify or OPEN sub-questions; the set's printed tally grades the ten claims as framed. |
+
+**Reference-base headline sets:** 31 graded headline claims/cases — 9 / 8 / 13 / 1 — subject to the restatement and subordinate-grade notes above. This subtotal is a register convenience, not a project verdict total.
+
+## 3. Cross-walk claim sets and supplemental items
+
+Cross-walks grade inbox filings as ADDS / DUPLICATES / CONFLICTS. A cross-walk disposition is not a fifth verdict and never creates a parallel tally.
+
+| Cross-walk | Incoming set or items | Incoming tally / item count | Dispositions | Effect on operative grades |
+|---|---|---|---|---|
+| 001 — Worker infrastructure | Six inbox items: access test, inbox README, coordination addendum, worker code, workflow + queue | 6 items, not a graded claim set | 3 ADDS (one with corrections); 0 DUPLICATES; 2 CONFLICTS (procedure/authority, fenced and not adopted as-is); 1 nil finding | None. The workflow question was decided by Calvin: leave it running in the inbox only. |
+| 002 — Johannine Comma filing CG-20261218 | Five candidate claims, CG-JC-01–CG-JC-05 | 5 claims — 1 / 1 / 2 / 1 | CG-JC-01 DUPLICATES; CG-JC-02 ADDS (grade concurred: can't verify); CG-JC-03 DUPLICATES with adopted detail; CG-JC-04 ADDS (grade concurred: doesn't hold); CG-JC-05 CONFLICTS with one sentence of Reference 2.1 §5.6, resolved by erratum | No operative grade changed. The §5.6 certainty wording was corrected — see the corrections register. |
+| 002 — Priscillian supplemental checkpoint | Evidence under CG-JC-01/CG-JC-05, not a claim set | No tally | ADDS as supplemental evidence | None. Evidence basis later strengthened by Cross-Walk 003. |
+| 003 — Worker validation + CSEL 18 locator | Infrastructure evidence, edition locator, transmission record, access route | No claims graded | Test suite ADDS; Schepss locator DUPLICATES as filed and strengthens Cross-Walk 002 §B; Würzburg record ADDS; CSNTM route ADDS; Conti p. 34 no change | None. Capability status language updated: synthetic-tested, not manuscript-validated. |
+| 004 — Erasmus / Florence supplemental checkpoints | Six supplemental checkpoints under CG-JC-03/04/05, plus repeated operations notes | No new claims; no tally | Items 1, 2, 4, 5, 6 ADDS as supplemental evidence; item 3 CONFLICTS with the inbox's own earlier locator and is resolved for Ep. 2905; item 7 DUPLICATES | None. The operative record never used Ep. 2906, so no operative erratum was required. |
+
+## 4. Inspection dossiers — evidence records, not claim sets
+
+| Dossier | Subject | Graded claims | Filed location |
+|---|---|---:|---|
+| Sinaiticus inspection | GA 01 / ℵ at 1 John 5:6–9 — short text confirmed at first hand; three divergent findings recorded for independent verification | 0 | `reference/sinaiticus-1john5-inspection.md` |
+| Vaticanus inspection | GA 03 / B at 1 John 5:6–9 — short text confirmed at first hand | 0 | `reference/vaticanus-1john5-inspection.md` |
+
+## 5. Register rules
+
+1. A new graded claim set is entered here when its study or cross-walk is filed, with its own tally exactly as printed there.
+2. A restated claim keeps its original set's entry and is flagged at the restating set; it is never silently counted twice in any project-level summary.
+3. Supplemental evidence is entered under the cross-walk that adopted it and points back to the claim it supplements.
+4. A grade changed by erratum is recorded in the corrections register; this register's tally for the set is updated only when the filed study itself is corrected, and the change is noted.
+5. Inspection dossiers and infrastructure validations are evidence records. They are listed here so they are findable, but they contribute no claims to any tally.
+
+*Register count at creation: 7 study claim sets (71 claims), 3 reference-base headline sets (31 claims/cases, with the notes above), 1 cross-walked candidate claim set (5 claims), and supplemental/infrastructure items as tabled.*
