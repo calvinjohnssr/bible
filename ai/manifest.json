@@ -1,5 +1,5 @@
 {
-  "count": 38,
+  "count": 39,
   "files": [
     {
       "path": "CHATGPT-GITHUB-ACCESS.md",
@@ -115,6 +115,11 @@
       "path": "reference/crosswalk-004-chatgpt-erasmus-florence.md",
       "bytes": 7550,
       "sha256": "b6786bbd6cdcc82204856884c523d4c8237f47e032544231b438b03cb66fe1ce"
+    },
+    {
+      "path": "reference/sinaiticus-1john5-inspection.md",
+      "bytes": 14794,
+      "sha256": "f1ec94bab63969c5f6dfdcafe9f16b3575e8d1d3a25cac92e041e6e1da5781c0"
     },
     {
       "path": "reference/source-corpus-inventory.md",
