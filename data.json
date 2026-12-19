@@ -81,7 +81,7 @@
       "host": "github-pages",
       "mirrors": "https://calvinjohnssr.github.io/tim-project/",
       "status": "VERIFIED LIVE 2026-12-18 \u2014 token 'Muse bible' scoped to calvinjohnssr/bible only (Contents + Pages RW, expires Mar 18 2027); site source pushed (commit a9a5331, 34 files); Pages enabled via repo Settings (API create refused for fine-grained tokens, same as Tim); build status: built; homepage fetched and verified",
-      "url": null
+      "url": "https://calvinjohnssr.github.io/bible/"
     }
   ],
   "tracks": [
