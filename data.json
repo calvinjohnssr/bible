@@ -22,7 +22,7 @@
     "rules_file": "PROJECT-RULES.md (project record; 42 rules, sections A-H)",
     "standing_verdict": null,
     "standing_verdict_note": "No standing conclusion is claimed yet. First grades: Study 001 (1 Enoch) 11 units 3/5/3/0; Study 002 (conspiracy starters) 8 units 2/1/5/0 (hold/partly/don't/can't verify).",
-    "status": "live \u2014 repos + Cloudflare site verified 2026-12-18; Studies 001-002 filed; GitHub Pages outstanding",
+    "status": "live \u2014 repos + both sites verified 2026-12-18; Studies 001\u2013003 filed",
     "tagline": "Every reading collated. Every claim graded. Every correction on the record \u2014 including ours."
   },
   "reference_base": [
@@ -80,7 +80,7 @@
     {
       "host": "github-pages",
       "mirrors": "https://calvinjohnssr.github.io/tim-project/",
-      "status": "NOT YET ENABLED \u2014 Muse's GitHub token is scoped only to tim-project and cannot push to calvinjohnssr/bible or enable Pages; needs a repo-scoped token (Calvin) or browser upload. Not claimed.",
+      "status": "VERIFIED LIVE 2026-12-18 \u2014 token 'Muse bible' scoped to calvinjohnssr/bible only (Contents + Pages RW, expires Mar 18 2027); site source pushed (commit a9a5331, 34 files); Pages enabled via repo Settings (API create refused for fine-grained tokens, same as Tim); build status: built; homepage fetched and verified",
       "url": null
     }
   ],
