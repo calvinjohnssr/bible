@@ -28,32 +28,89 @@
     });
   });
   show('home');
-  var loaded=false;
-  function loadRecent(){
-    if(loaded) return; loaded=true;
-    fetch('recent.json').then(function(r){return r.json();}).then(function(items){
-      /* S-01 standing rule (Cross-Walk 015): generated content is built
-         with DOM construction and textContent — never interpolated into
-         innerHTML. The feed is data, not markup. */
-      var now=Date.now(), day=24*60*60*1000, list=document.getElementById('recent-list'), empty=document.getElementById('recent-empty');
-      var fresh=items.filter(function(it){return now-new Date(it.timestamp).getTime()<day;});
-      document.getElementById('recent-when').textContent='As of '+new Date(now).toLocaleString()+'.';
-      while(list.firstChild){list.removeChild(list.firstChild);}
-      if(!fresh.length){empty.hidden=false;return;}
-      fresh.forEach(function(it){
-        var art=document.createElement('article'); art.className='version';
-        var h=document.createElement('h3'); h.textContent=it.title;
-        var meta=document.createElement('p'); meta.className='vmeta';
-        meta.textContent=new Date(it.timestamp).toLocaleString()+' · '+it.kind;
-        var sum=document.createElement('p'); sum.textContent=it.summary;
-        art.appendChild(h); art.appendChild(meta); art.appendChild(sum);
-        list.appendChild(art);
-      });
-    }).catch(function(){
-      var list=document.getElementById('recent-list');
-      while(list.firstChild){list.removeChild(list.firstChild);}
-      var p=document.createElement('p'); p.className='small'; p.textContent='The feed could not be loaded.';
-      list.appendChild(p);
+
+  /* The recent feed — S-08 + D-34 (Cross-Walk 016).
+     State machine: idle -> loading -> loaded | failed. The feed counts as
+     loaded ONLY after a response has arrived, passed its HTTP-status and
+     schema checks, and rendered; a transient failure can therefore never
+     mark the feed loaded for the rest of the session (the defect S-08
+     named in the previous version, which set its flag before the fetch).
+     Failures retry automatically with backoff (bounded), never twice at
+     once; after the last attempt the section shows an error state with a
+     manual retry button and a link to the permanent archive (D-34).
+     Rendering is DOM construction + textContent throughout (SR-1): feed
+     text is inserted as text, never as markup. */
+  var MAX_AUTO_RETRIES=2, RETRY_DELAYS=[1500,4000];
+  var feedState='idle', feedAttempts=0, retryTimer=null;
+  function validFeed(items){
+    if(!Array.isArray(items)) return false;
+    return items.every(function(it){
+      return it && typeof it==='object'
+        && typeof it.timestamp==='string' && !isNaN(new Date(it.timestamp).getTime())
+        && typeof it.title==='string' && typeof it.kind==='string'
+        && typeof it.summary==='string';
     });
+  }
+  function clearList(list){ while(list.firstChild){list.removeChild(list.firstChild);} }
+  function renderFeed(items){
+    var now=Date.now(), day=24*60*60*1000;
+    var list=document.getElementById('recent-list'), empty=document.getElementById('recent-empty');
+    var fresh=items.filter(function(it){return now-new Date(it.timestamp).getTime()<day;});
+    document.getElementById('recent-when').textContent='As of '+new Date(now).toLocaleString()+'.';
+    clearList(list);
+    empty.hidden=fresh.length>0;
+    fresh.forEach(function(it){
+      var art=document.createElement('article'); art.className='version';
+      var h=document.createElement('h3'); h.textContent=it.title;
+      var meta=document.createElement('p'); meta.className='vmeta';
+      meta.textContent=new Date(it.timestamp).toLocaleString()+' · '+it.kind;
+      var sum=document.createElement('p'); sum.textContent=it.summary;
+      art.appendChild(h); art.appendChild(meta); art.appendChild(sum);
+      list.appendChild(art);
+    });
+  }
+  function renderFeedError(){
+    var list=document.getElementById('recent-list');
+    clearList(list);
+    var p=document.createElement('p'); p.className='small';
+    p.textContent='The last-24-hours feed could not be loaded. ';
+    var btn=document.createElement('button'); btn.type='button'; btn.textContent='Try again';
+    btn.addEventListener('click',function(){ feedAttempts=0; attemptFeed(); });
+    p.appendChild(btn);
+    var arch=document.createElement('p'); arch.className='small';
+    arch.appendChild(document.createTextNode('Everything in the feed also stands permanently in the '));
+    var a=document.createElement('a'); a.href='docs.html'; a.textContent='Document Library';
+    arch.appendChild(a);
+    arch.appendChild(document.createTextNode(' — the permanent archive of the record.'));
+    list.appendChild(p); list.appendChild(arch);
+  }
+  function attemptFeed(){
+    if(feedState==='loading'||feedState==='loaded') return;  /* no duplicates, no reloads */
+    if(retryTimer!==null) return;  /* an automatic retry is already scheduled */
+    feedState='loading'; feedAttempts+=1;
+    fetch('recent.json').then(function(r){
+      if(!r.ok) throw new Error('HTTP '+r.status);
+      return r.json();
+    }).then(function(items){
+      if(!validFeed(items)) throw new Error('feed failed schema validation');
+      feedState='loaded';
+      renderFeed(items);
+    }).catch(function(){
+      if(feedAttempts<=MAX_AUTO_RETRIES){
+        feedState='idle';  /* allow the scheduled retry to run */
+        retryTimer=setTimeout(function(){ retryTimer=null; attemptFeed(); }, RETRY_DELAYS[feedAttempts-1]);
+      }else{
+        feedState='failed';
+        renderFeedError();
+      }
+    });
+  }
+  function loadRecent(){
+    if(feedState==='failed'){
+      /* Re-entering the view after a failure offers the manual path again
+         via the error state's own button; do not silently re-hammer. */
+      return;
+    }
+    attemptFeed();
   }
 })();

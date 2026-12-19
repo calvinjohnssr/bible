@@ -1,0 +1,18 @@
+{
+  "record": "Bible Project publication record \u2014 one record for the structured data and every displayed revision stamp (S-09/D-35, Cross-Walk 016).",
+  "research_data_generated_utc": "2026-12-19T19:09:33Z",
+  "research_data_sources": {
+    "reference/claim-register.md": "f9871ef0cd9746354458c8a4d96a769bc295bd001f482a0b2fe9192e61018b5b",
+    "reference/corrections-register.md": "ac973650b6c9e045d04c2848bc287b60f9ce0c6b3767f60655fc963dd21e11b7",
+    "site/code/sitebuild/data_snapshot.json": "a83fea423135fe99ec21808d467967e8bfc85ffba28e46e053d917d76953bb02"
+  },
+  "source_revision": {
+    "kind": "ai-library manifest digest (SHA-256 of ai/manifest.json; a consistency fingerprint, not authentication \u2014 Audit 001 \u00a78.2)",
+    "manifest_file": "ai/manifest.json",
+    "manifest_sha256": "9a8f945ce2a52ffc5acf2f319a563104c853fe96f42d53b5cf07c9ef31988063",
+    "manifest_file_count": 110
+  },
+  "publication_built_utc": "2026-12-19T20:00:41Z",
+  "deployment_verified_utc": null,
+  "deployment_verification_note": "Recorded by the publishing pass at publication (Rule 38; check_regression check 8 live variant). Not a build-time value; never stamped by this script."
+}

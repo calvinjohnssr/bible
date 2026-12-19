@@ -33,6 +33,20 @@ built site tree, so a previously corrected condition cannot silently return:
      publishing pass (Rule 38) and is reported SKIP. Its live variant is
      specified in the check's detail line so the publishing pass runs
      exactly it.
+  9. Security fixture self-tests (Cross-Walk 016, S-10) — the shared
+     security checks (allowlist, credential sweep, unsafe content,
+     security configuration, data self-consistency, publication
+     consistency) are run against isolated fabricated fixtures in
+     tests/fixtures/, where each MUST fail, and against this tree, where
+     each MUST pass. Delegates to fixture_tests.py; its results are
+     reported separately from the tree results above. A check that
+     cannot fail is not a check.
+
+Read-only property: every check in this suite only reads. A failed
+check blocks publication without touching the last verified version
+because checking never writes — the only writes in the pipeline are
+the explicit build scripts, which run before the checks, never after
+a failure.
 
 Scope honesty (Cross-Walk 014, adopting Design Review 003 §2): these checks
 cover the arithmetic, schema, and publication-consistency layers of
@@ -158,8 +172,9 @@ def check_terminology():
         report(name, "PASS", f"{len(STALE_PHRASES)} phrases x {len(SWEEP_FILES)} surfaces, none found")
 
 
-REQUIRED = ["index.html", "overview.html", "docs.html", "ai.html", "security.html", "theme.css",
-            "data.json", "recent.json", "ai/manifest.json", "ai/QUEUE.md",
+REQUIRED = ["index.html", "overview.html", "docs.html", "ai.html", "security.html",
+            "investigations/ch-001.html", "theme.css",
+            "data.json", "recent.json", "publication.json", "ai/manifest.json", "ai/QUEUE.md",
             "ai/reference/claim-register.md", "ai/reference/corrections-register.md",
             "ai/reference/adversarial-challenge-register.md"]
 
@@ -227,6 +242,9 @@ ALLOW_DIR_EXTS = {
     "ai": {".md", ".json", ".csv", ".jpg", ".jpeg", ".png"},
     "code": {".py", ".md", ".json"},
     "docs": {".md"},
+    # Deliberate extension at Cross-Walk 016 (D-36): reader-friendly
+    # investigation pages live under investigations/ as .html only.
+    "investigations": {".html"},
 }
 
 
@@ -258,6 +276,22 @@ def check_allowlist():
                f"{sorted(ALLOW_TOP_EXTS)}, directories {sorted(ALLOW_DIR_EXTS)})")
 
 
+def check_fixtures():
+    name = "9. Security fixture self-tests (S-10; fabricated faults, reported separately)"
+    proc = subprocess.run([sys.executable, os.path.join(HERE, "fixture_tests.py")],
+                          capture_output=True, text=True)
+    print("\n--- fixture self-test detail (fixture_tests.py) ---")
+    print(proc.stdout.strip())
+    if proc.stderr.strip():
+        print(proc.stderr.strip())
+    print("--- end fixture detail ---\n")
+    if proc.returncode == 0:
+        report(name, "PASS", "every fixture fault caught; every real-tree check clean")
+    else:
+        report(name, "FAIL", "a fixture fault was missed or the real tree failed a check "
+                             "(see fixture detail above)")
+
+
 def main():
     print("D-23 PRE-PUBLISH REGRESSION CHECKS — mechanically testable subset")
     print("(semantic accuracy is not machine-checkable; it stays with cross-walk review)\n")
@@ -274,6 +308,7 @@ def main():
            "from each host and compare its SHA-256 to ai/manifest.json; curl -sI the "
            "canonical host and compare Content-Security-Policy, Strict-Transport-Security, "
            "X-Frame-Options, X-Content-Type-Options and Referrer-Policy against site/_headers")
+    check_fixtures()
     failed = [n for n, s in RESULTS if s == "FAIL"]
     print(f"\nSummary: {sum(1 for _, s in RESULTS if s == 'PASS')} PASS, "
           f"{len(failed)} FAIL, {sum(1 for _, s in RESULTS if s == 'SKIP')} SKIP")

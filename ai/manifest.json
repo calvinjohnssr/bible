@@ -1,5 +1,5 @@
 {
-  "count": 101,
+  "count": 110,
   "files": [
     {
       "path": "CHATGPT-GITHUB-ACCESS.md",
@@ -33,8 +33,8 @@
     },
     {
       "path": "QUEUE.md",
-      "bytes": 74400,
-      "sha256": "ef60763a7bb2d01a7eb8a724f08b4413129cd4fe6b6581d45f04098711d9fa85"
+      "bytes": 81979,
+      "sha256": "c61dfb44f0d5745f30247e5aee2008338ac8662465950765cac8c554cd8b8c6f"
     },
     {
       "path": "README.md",
@@ -118,8 +118,8 @@
     },
     {
       "path": "reference/MASTER-PLAN.md",
-      "bytes": 75609,
-      "sha256": "b76a682293305848c3a500a663aabdbafe6eaf67f5dd3f59c398d86ae11408ba"
+      "bytes": 87743,
+      "sha256": "c769c846e0ae146de25f93abeae70c2476f4a2a34312ed49cb0804cc7a9faa0c"
     },
     {
       "path": "reference/README.md",
@@ -133,8 +133,8 @@
     },
     {
       "path": "reference/approvals-record.md",
-      "bytes": 9685,
-      "sha256": "371dadabfbc944a7d5a1f5f7f90d6a228e52216f16a3605d579442edfe462962"
+      "bytes": 11348,
+      "sha256": "dbfddfdd2ffc082cd0172209a59b0d1081fe468b7dd486321511dc2295ecf269"
     },
     {
       "path": "reference/claim-register.md",
@@ -172,6 +172,11 @@
       "sha256": "b6786bbd6cdcc82204856884c523d4c8237f47e032544231b438b03cb66fe1ce"
     },
     {
+      "path": "reference/design-change-register.md",
+      "bytes": 19332,
+      "sha256": "2e2dc6378257bd49898c4801e89a3c006baeb343de1b72f30a391f88125ef77b"
+    },
+    {
       "path": "reference/foundations-palaeography-codicology.md",
       "bytes": 26663,
       "sha256": "2f77c5b76bbb8e4384f4da37a80a89a91a0f4b313f6ea5a7889d8449e33473f8"
@@ -188,13 +193,23 @@
     },
     {
       "path": "reference/site-security-design-audit-001.md",
-      "bytes": 24411,
-      "sha256": "642c0addd4babe7e04d65c850b85688b3ddc8d42951dc4d7eff8eb0b4839fa5f"
+      "bytes": 27635,
+      "sha256": "d1495757d729b2a8dcaf6bce39ab3512344e1f5471244ab9d3ef2563f938ad58"
     },
     {
       "path": "reference/source-corpus-inventory.md",
       "bytes": 43592,
       "sha256": "08d8ca27184073164f287649b2bdc39a3a5ee3903918456bcea1e4fa4620fd7c"
+    },
+    {
+      "path": "reference/sprint-record.md",
+      "bytes": 6630,
+      "sha256": "cbb4b71ca5c5d6b4b086faa55900b48e39b0f07e412f7a68d215ddc41a3bc9a0"
+    },
+    {
+      "path": "reference/status-glossary.md",
+      "bytes": 9775,
+      "sha256": "b9f72d032aa9c8ad7807e1d8d68261ee70110366ba97e256859f52ec7ce1458d"
     },
     {
       "path": "reference/study-tracks.md",
@@ -422,9 +437,29 @@
       "sha256": "9b16cbbfecdfab48e2f5274fa37e16d93e03b77eca5d247cc1f049bcf8e4add5"
     },
     {
+      "path": "comms/to-chatgpt/BP-MSG-20261219-021.body.md",
+      "bytes": 16082,
+      "sha256": "2a8484d0a8d1d74e0b5376c0d30142b84f84469c0595ffb5c298a1793d4c5301"
+    },
+    {
+      "path": "comms/to-chatgpt/BP-MSG-20261219-021.json",
+      "bytes": 6584,
+      "sha256": "cf252db66d37d9b7e72748bc1ffe986953464b0412ee91c7dc7bc53406951c1b"
+    },
+    {
+      "path": "comms/to-chatgpt/BP-MSG-20261219-022.body.md",
+      "bytes": 6653,
+      "sha256": "42fb57296b90c46681978797f290cab2a46d3cb8cce2ec672b6972bb00945def"
+    },
+    {
+      "path": "comms/to-chatgpt/BP-MSG-20261219-022.json",
+      "bytes": 3982,
+      "sha256": "b751a4ac4a592e9b856bca95f5845040adafc48c4819e9a8fcfcbcb6eff2629f"
+    },
+    {
       "path": "comms/to-chatgpt/manifest.json",
-      "bytes": 8485,
-      "sha256": "4852527df4f76eee49c340b9db1dc85fe50045d18f841cee9e1e6e8d54975058"
+      "bytes": 9521,
+      "sha256": "74d9a926885426ecf81e85859ae3c553959c3a0ad559f5346bbac5808b6d3fb5"
     },
     {
       "path": "cross-walks/005-chatgpt-master-plan.md",
@@ -485,6 +520,16 @@
       "path": "cross-walks/015-security-design-review-004.md",
       "bytes": 27515,
       "sha256": "31e81c73772fab4e94169819187bfa78ec96d7f326b1a52da05c85bd3d44b563"
+    },
+    {
+      "path": "cross-walks/016-security-design-review-005.md",
+      "bytes": 27904,
+      "sha256": "ecb1d26401141a77ba573a47125e8a6be8025687573735dbea6b6f9a5e887683"
+    },
+    {
+      "path": "cross-walks/017-design-review-006.md",
+      "bytes": 16564,
+      "sha256": "1464f414a6a22bff204ae9459c4e1cba8a3ce05b1343608864e733d5c342bc1d"
     },
     {
       "path": "evidence-images/README.md",

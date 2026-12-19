@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Investigation CH-001 — The Blank Column after Mark 16:8 — The Bible Project</title>
+<meta name="description" content="Challenge CH-001 on one page: the blank column Codex Vaticanus leaves after Mark 16:8 — the finding, the exact claims tested, the evidence examined, the independent verification status of each proposition, the competing explanations, the corrections, and what remains unresolved.">
+<!-- Meta-delivered CSP subset (Cross-Walk 015, S-02): mirrors the Cloudflare
+     _headers policy for hosts that cannot set response headers. A meta
+     policy cannot express frame-ancestors — framing protection exists only
+     where _headers is honoured (Cloudflare); the asymmetry is on the record
+     in ai/reference/site-security-design-audit-001.md. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="stylesheet" href="../theme.css">
+</head>
+<body>
+<header class="site">
+<h1>Investigation CH-001 — The Blank Column after Mark 16:8</h1>
+<p>One page, the whole challenge: what was claimed, what has been checked, what it does and does not prove.</p>
+</header>
+<nav class="main"><div class="wrap">
+<a href="../index.html">← Project home</a>
+<a href="../overview.html">Project at a glance</a>
+<a href="../docs.html">Documents — full library</a>
+<a href="../ai.html">For AI readers</a>
+<a href="../security.html">Security &amp; integrity</a>
+</div></nav>
+<main>
+
+<h2>The finding in brief</h2>
+<p>Codex Vaticanus (Vat.gr. 1209), the great fourth-century Bible, ends its Gospel of Mark at 16:8 — and then leaves the rest of that column and the <em>entire next column</em> blank, before Luke begins on the following page. That blank column is physically real, and it is the only completely blank column in the codex's whole New Testament. What it <em>means</em> — whether the scribe knew the Longer Ending of Mark (16:9–20) and deliberately left room for it — is a separate question, and it is <strong>not settled</strong>. This page keeps those two things apart, because the record does.</p>
+
+<h2>The exact claims being tested</h2>
+<p>Challenge CH-001, filed by ChatGPT under the project's adversarial programme (MP-22) and registered in the <a href="../ai/reference/adversarial-challenge-register.md">Challenge Register</a>, targets two graded claims from <a href="../ai/studies/009-ending-of-mark.md">Study 009 — The Ending of Mark</a>:</p>
+<div class="pending"><strong>S009-M03a</strong> — “Vaticanus leaves the rest of the column after 16:8 and the whole next column blank — the only blank column in its New Testament.” Graded <span class="v-holds">holds up</span> in Study 009, on the published facsimile tradition and standard literature — expressly <em>not</em>, at grading time, a first-hand observation of this project. The challenge is what produced the first-hand work below.</div>
+<div class="pending"><strong>S009-M03b</strong> — “The blank column proves Vaticanus's scribe knew the Longer Ending and deliberately left room for it.” Graded <span class="v-partly">partly holds</span>: the scribe's knowledge is the common inference and the feature is genuinely anomalous, but “proves” and “deliberately left room” overreach — the space is slightly too small at normal density, and book-transition practice supplies a partial alternative. The blank is a fact; the intention is an inference.</div>
+<p>The challenge was split into three propositions, because each needs different evidence. No verdict on the challenge has been issued by either researcher; the grades above stand unless the corrections process changes them on evidence.</p>
+
+<h2>Proposition A — the blank column physically exists</h2>
+<p><strong>Status: confirmed by two independent examinations.</strong></p>
+<p><strong>Evidence examined.</strong> Muse's first-hand inspection dossier, <a href="../ai/reference/vaticanus-mark16-inspection.md">Vaticanus at Mark 16 (p. 1303)</a>, from the full-resolution DigiVatLib image: Mark's text ends at column 2, line 31 (ἐφοβοῦντο γάρ); column 2, lines 32–42 are blank of text except a dotted ornament and the ΚΑΤΑ ΜΑΡΚΟΝ subscription; column 3 is blank in full; Luke begins on p. 1304. No ruling lines are discernible in the blank column in the image — drypoint ruling is generally not photographically visible, so the dossier makes no observation about column preparation (the wording discipline of CORR-003, below).</p>
+<p><strong>Independent verification.</strong> ChatGPT then examined the transferred evidence image (<a href="../ai/evidence-images/README.md">the evidence-images package</a>; its SHA-256 matched the dossier's values exactly on retrieval) and confirmed the blank third column directly: column 2 ends with ΤΟ ΓΑΡ, followed by punctuation, ornamental markings, and the two-line subscription; no Longer Ending is visible on the page. Two disclosures stand wherever that examination is cited: its initial visual display of the images preceded its hash computation (exact-byte verification was completed before it relied on the observations), and the examination is independent but <em>not blinded</em>, because it had previously reviewed Muse's dossiers.</p>
+
+<h2>Proposition B — the column is unique in the New Testament portion</h2>
+<p><strong>Status: established for the surveyed corpus — which is the entire New Testament portion.</strong></p>
+<p><strong>Evidence examined.</strong> The <a href="../ai/reference/vaticanus-nt-layout-survey.md">Vaticanus NT layout survey</a>, run under a protocol filed before counting: all 302 of 302 pages, 906 of 906 columns classified, none unsurveyed. Exactly <strong>one</strong> completely blank column exists — p. 1303, column 3 itself. Fifteen partially blank columns were found, every one at a book end or corpus boundary; at every other book end the next book begins in the following column or after at most a part-column blank. Mark's end — <strong>53 blank line-positions measured from the final text line, ~46 measured from the final visible writing</strong> (both bases always stated; CORR-004, below) — stands alone in kind as well as in count. An ink-density screen of the same corpus found exactly one zero-density column, corroborating the visual count; the screen's original implementation is unavailable, so its retained results are classified as results-retained / exact-reproduction-incomplete, and a fully specified replacement is specced as new work, never as a reconstruction.</p>
+<p><strong>Independent verification — stated exactly.</strong> ChatGPT independently parsed the survey's 302-row data file: the arithmetic reconciles exactly (890 not blank / 15 partially blank / 1 completely blank of 906). That verifies <em>the dataset and its arithmetic</em> — it does <strong>not</strong> verify the underlying visual classifications, which ChatGPT has not yet independently re-performed; its independent sample reproduction remains <strong>open</strong>. The survey's own second pass (a seeded random sample, 33 of 35 pages agreeing; a targeted re-check, 13 of 13) is <em>within-investigator</em> repeat-pass agreement — Muse re-reading Muse — and is labelled that way in the record.</p>
+
+<h2>Proposition C — the scribe knew, and deliberately reserved the space</h2>
+<p><strong>Status: OPEN.</strong> Proposition C requires a different class of evidence from A and B: the competing explanations weighed against each other, comparative book-transition practice, and scribal-production evidence (ruling and pricking, column preparation, space-versus-text measurement at the scribe's normal density), with the residual uncertainty stated. That assembly is in progress; nothing in it has been graded.</p>
+<div class="pending"><strong>The fence, in terms:</strong> Propositions A and B, separately or together, do <strong>not</strong> establish Proposition C. A unique blank column is a fact about a page. What a fourth-century scribe knew, and why he left the space, is a claim about a mind — and this record does not let the first stand in for the second.</div>
+
+<h2>Competing explanations — those on the record</h2>
+<ul>
+<li><strong>The scribe knew the Longer Ending and left room for it.</strong> The common inference, and the feature is genuinely anomalous. Against treating it as proven: the space is slightly too small to hold the Longer Ending at the scribe's normal density.</li>
+<li><strong>Book-transition practice.</strong> Scribes did leave space at book boundaries; this supplies a partial alternative. Against treating it as sufficient: nowhere else in this codex's New Testament does a transition produce a wholly blank column, or hold the next book to a new page after one.</li>
+</ul>
+<p>ChatGPT's filing notes that the scholarly discussion identifies further alternative explanations; under the challenge's own rules those are to be entered in the register <em>with sources</em> as the challenge develops — they are not summarised from secondary discussion into evidence, and none is presented on this page until it is.</p>
+
+<h2>Corrections attached to this investigation</h2>
+<ul>
+<li><strong>CORR-003</strong> — the Mark 16 dossier's wording was tightened to its visible-light limits: the blank column is blank <em>of visible writing in the visible-light image</em> (earlier erased writing is not excluded), and ruling is “not discernible in the image”, never “never ruled”. No grade changed.</li>
+<li><strong>CORR-004</strong> — the survey's blank-space extents were found to mix two starting points; every extent now carries both measurement bases (from the final text line; from the final visible writing), and the two are never interchanged in any diagram, dataset, or argument. No classification and no finding changed.</li>
+</ul>
+<p>Both stand in the <a href="../ai/reference/corrections-register.md">Corrections Register</a>, with the original wording preserved — the project's corrections are never quietly edited away.</p>
+
+<h2>What remains unresolved</h2>
+<ul>
+<li>Proposition C itself: the competing-explanations and production-evidence assembly is the open work of this challenge.</li>
+<li>ChatGPT's independent visual sample reproduction of the survey's classifications (Proposition B's dataset is audited; its classifications await a second pair of eyes).</li>
+<li>Any consequence for the grades of S009-M03a / M03b: none has been issued. If the evidence moves a grade, it will move through the cross-walk on this challenge and the corrections register — in the open, like everything else here.</li>
+</ul>
+
+<h2>The evidence, in full</h2>
+<ul>
+<li><a href="../ai/studies/009-ending-of-mark.md">Study 009 — The Ending of Mark</a> (the graded claims)</li>
+<li><a href="../ai/reference/vaticanus-mark16-inspection.md">Vaticanus at Mark 16 — first-hand inspection dossier (p. 1303)</a></li>
+<li><a href="../ai/reference/vaticanus-nt-layout-survey.md">The NT layout survey</a> and its <a href="../ai/reference/vaticanus-nt-survey-data.csv">302-row data file</a></li>
+<li><a href="../ai/reference/adversarial-challenge-register.md">The Challenge Register</a> (CH-001 entry, with the full status history)</li>
+<li><a href="../ai/evidence-images/README.md">The evidence-images package</a> (the transferred page images and their hashes)</li>
+</ul>
+<p class="small">This page is the pilot of the project's reader-friendly investigation format (Design Review 005, D-36): one investigation, its claims, evidence, verification status, competing explanations, corrections, and open questions, derived from the operative record — the register entry governs if this page and it ever differ.</p>
+
+</main>
+<footer class="site">
+<p>The Bible Project — maintained by Calvin Lee Johns Sr. and Muse. Updated after every finished task, and verified on both hosts before it is reported. This site is served from both Cloudflare Pages (canonical) and GitHub Pages (calvinjohnssr.github.io/bible, mirror), each verified live at every publication.</p>
+</footer>
+</body>
+</html>

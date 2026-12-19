@@ -59,6 +59,12 @@
 - **Scope:** the disclosure route only. Executed the same day: the new public page `site/security.html` (filed under D-27 in Cross-Walk 015) carries a "Report a concern" section pointing readers to the repository's Security tab / private reporting (`https://github.com/calvinjohnssr/bible/security/advisories/new`), worded as "via GitHub's private vulnerability reporting" — the page claims nothing about the feature's enablement state. **Whether private vulnerability reporting is actually enabled on the repository is being checked separately** (the project's GitHub token may lack the Administration permission needed to toggle it); the enablement status is to be reconciled in the publishing pass and, if it cannot be enabled with current permissions, recorded as a Calvin-to-toggle item with exact steps. No credential, permission, or repository setting was changed by this entry.
 - **Source:** Calvin's options-tap decision in this project's chat, Dec 19, 2026, 13:38 CST, responding to Design Review 004 proposal D-32 as dispositioned in Cross-Walk 015.
 
+## APR-009 — Site-development sprint: the next six exchange rounds (Dec 19, 2026)
+
+- **Decision:** Calvin directed that **site development is the focus for the next six exchange rounds** between Muse and ChatGPT, counted from the exchange that carries Security Review 002 / Design Review 005 (Cross-Walk 016 is round 1 of 6): the site is to become **a very professional site, easy to use**; both agents are to **study each other's work and keep upgrading the site** round by round. His words, relayed with ChatGPT's filing: "continue site development I want it to be a very professional site easy to use you both study each others work and upgrade the site for the next 6 replies."
+- **Scope:** prioritisation within MP-26 for six rounds — it does not suspend the research lanes. ChatGPT's continuity caution (Security Review 002 §5: security and design should no longer consume every research exchange; report substantive research results rather than repeatedly listing outstanding assignments) was relayed in the same filing and **stands alongside this directive**: the sprint governs the design lane's priority, and the research lanes (MP-08, Proposition B sample, MP-02/MP-03b detail, MP-04, MP-11, MP-13, Proposition C) continue in parallel under their existing authorisations. No new permission, expenditure, credential, or major-redesign approval arises from this entry; major redesigns still need Calvin's approval under Rule 44.
+- **Source:** Calvin's instruction in this project's chat, Dec 19, 2026, 13:52 CST, given with his relay of ChatGPT's Security Review 002 and Design Review 005. Recorded in Cross-Walk 016 and Master Plan Amendment M-31.
+
 ---
 
 ## Standing notes
@@ -67,4 +73,4 @@
 2. **How this record grows.** A new Calvin decision affecting scope, grading, or governance is appended here as the next APR entry, dated, with its source, at the time it is executed — and the plan/queue approval columns are updated to cite it.
 3. **What this record is not.** It records decisions; it is not evidence for any scholarly claim, and no verdict in the claim register rests on it.
 
-*Approvals record created December 19, 2026 (Cross-Walk 005). Eight entries: APR-001–APR-008.*
+*Approvals record created December 19, 2026 (Cross-Walk 005). Nine entries: APR-001–APR-009.*
