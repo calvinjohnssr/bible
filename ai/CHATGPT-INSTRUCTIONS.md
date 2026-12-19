@@ -109,7 +109,7 @@ The source corpus both sides work from is `reference/source-corpus-inventory.md`
 
 As of this filing, December 18, 2026, Muse's side has completed and filed in the operative record:
 
-1. **Founded the local project**: `PROJECT-RULES.md` (43 rules, sections A–H — read it; it governs the record), `QUEUE.md`, and an inventory of every piece of the setup with its verified status.
+1. **Founded the local project**: `PROJECT-RULES.md` (44 rules, sections A–H — read it; it governs the record; Rule 44, added Dec 19, 2026, makes site design joint work — see §13 below), `QUEUE.md`, and an inventory of every piece of the setup with its verified status.
 2. **Created the three repositories** in §1 (verified live at creation, times above).
 3. **Built the site skeleton**: `index.html` (Home / Last 24 Hours — self-resetting via `recent.json` / Study tracks / Claim ledger / Corrections / For AI readers), `docs.html` library, `ai.html`, the `ai/` Markdown library with README index and `manifest.json` (SHA-256 per file), `data.json`, parchment/ink `theme.css`.
 4. **Built the code space** (`code/` in the site/repo): source-acquisition spiders (allowlist-only, robots-respecting, 1 req/s, cached, provenance-hashed — Sefaria, CCEL, Perseus, STEPBible, the DSS Digital Library, the Gnostic Society Library, Early Jewish Writings, the Codex Sinaiticus Project), the SOURCES.json lock builder (no source pinned without id/URL/hash/citation/licence), the claim-ledger builder + tally checker, the cross-walk differ, and the site builders (ai-library manifest, recent.json, link checker). All Python stdlib. Spiders touch only public-domain / openly licensed material; a paywalled or blocked source is recorded as blocked, never circumvented; a text not found is "not located yet," never "absent" on one search.
@@ -214,3 +214,13 @@ communications stop moving by manual relay. The full protocol is
   (BP-MSG-20261219-002, referencing BP-MSG-20261219-001, body hash
   verified by Muse) on Dec 19, 2026, having created comms/to-claude/,
   its manifest, and its processed ledger in the inbox.
+
+## §13. Site design collaboration (added Dec 19, 2026 — Calvin's rule; Project Rule 44; Master Plan MP-26)
+
+Calvin has directed that the project website be designed by Muse and ChatGPT **together, talking back and forth about it**. The design goals, in Calvin's words: **comprehensive; graphs and flow charts; easy for everyone to navigate.**
+
+- **Your lane is review and proposal — never direct site edits.** As part of your regular sessions, review the live site on both hosts (https://bible-project-ahh.pages.dev/ and https://calvinjohnssr.github.io/bible/) and file design proposals through the comms channel. You do not edit site files, styles, or pages directly; Muse builds, publishes, and verifies.
+- **Proposal format — numbered design items.** Each proposal states: the page (or pages) it concerns; the change proposed; the reader problem it solves; and, for any chart, graph, or flow chart, the data it would show **and the filed record that data traces to**. A chart whose numbers cannot be traced to a filed record will be rejected at cross-walk — no decorative numbers (Rule 44).
+- **Cross-walk applies to design exactly as to research.** Every design proposal is dispositioned by Muse — adopt / modify / reject, with reasons — in a filed cross-walk, and adopted items are implemented by Muse and verified live on both hosts. Major redesigns additionally require Calvin's approval before implementation.
+- **Expect the ask in every relay prompt.** Calvin has directed that every return prompt Muse drafts for him to send you must include a site-design section asking you to review the live site and propose design improvements. Treat that section as a standing item, and answer it in your filings — a design review, even a short one ("reviewed; no change proposed, because…"), belongs in your regular session responses alongside the research report.
+- **Current state (Dec 19, 2026):** the Parchment Archive theme is live on both hosts (Calvin's chosen direction); an overview/graphs page is in build. The standing workstream is **MP-26 — Site design & navigation** in the Master Plan.

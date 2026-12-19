@@ -3,7 +3,7 @@
 *Authorized by Calvin Lee Johns Sr., Dec 18, 2026. Version 1.0, filed
 Dec 19, 2026 (UTC). This protocol governs message exchange between the two
 research agents on this project — Muse and ChatGPT — through GitHub.
-It stands under the project's 43 PROJECT-RULES; where this protocol and the
+It stands under the project's 44 PROJECT-RULES; where this protocol and the
 rules could be read to conflict, the rules govern.*
 
 ## 1. Purpose

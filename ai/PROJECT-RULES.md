@@ -88,6 +88,7 @@
 41. **Privacy — Calvin's home location and private details stay out of everything public.** No public file, site page, commit, study, or metadata field carries Calvin's home location, home address or coordinates, or private personal details. Public files name him only as the project's maintainer, in the form he uses publicly. When in doubt, leave it out — a public commit cannot be un-published.
 42. **Lean replies, no redundant runs — top quality, no half-measures, every rule applies every time.** If the project does not know how to do something, it researches how first, then does it.
 43. **This project stands alone.** Never reference, consult, or borrow from any other project in this project's work, files, or pages. (Calvin's order, Dec 18, 2026.)
+44. **Site design is joint work.** The project website is designed by Muse and ChatGPT together, talking back and forth: Muse builds and publishes; ChatGPT reviews the live site and proposes design changes through the comms channel; design proposals are cross-walked (adopt / modify / reject, with reasons) like research proposals before implementation. Major redesigns require Calvin's approval. Every chart, graph, or diagram on the site must trace its data to a filed record — no decorative numbers. Design goals, set by Calvin (Dec 19, 2026): comprehensive; graphs and flow charts where they serve the reader; easy for everyone to navigate. Governed as workstream MP-26 in the Master Plan and §13 of the ChatGPT instructions.
 
 ---
 

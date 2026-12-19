@@ -13,8 +13,8 @@
     },
     {
       "path": "CHATGPT-INSTRUCTIONS.md",
-      "bytes": 37947,
-      "sha256": "1ea99ef73b4229e50fb26293ebe7defe0f3d32c52ae6cd10a917533c31b9608d"
+      "bytes": 40145,
+      "sha256": "732c0cfc7650f2e5ebc26129a5d295aaa871857f422563175d58fc4b3f6f359a"
     },
     {
       "path": "CHATGPT-PROMPT.md",
@@ -24,17 +24,17 @@
     {
       "path": "COMMS-PROTOCOL.md",
       "bytes": 11121,
-      "sha256": "f303632df30046e8abd237bdcb9540bc0cf0d1eaf29634f83e143e2463ce0cad"
+      "sha256": "468f7abf5ed362b107b057cfb6d6ac8c9edd7d193e1d6c09cd7a2b6d6d94899f"
     },
     {
       "path": "PROJECT-RULES.md",
-      "bytes": 20134,
-      "sha256": "6f1568261f0cd4caabd64c0e2f33141c8f8642cc3177385c648ebfec069960f9"
+      "bytes": 20867,
+      "sha256": "4fa6058f39b836b06b3c4c6bf763cfb6f30710feef34ef6cfece701eca3a91b2"
     },
     {
       "path": "QUEUE.md",
-      "bytes": 53134,
-      "sha256": "f0347163c91227ebe74a8e969e300601d8fe173cba9b7c5fb0f5fe74ef604df3"
+      "bytes": 54971,
+      "sha256": "7f608ae02668e3f928ef4465a361b529688fefa837f2297b6a6787715b064d39"
     },
     {
       "path": "README.md",
@@ -118,8 +118,8 @@
     },
     {
       "path": "reference/MASTER-PLAN.md",
-      "bytes": 46614,
-      "sha256": "e7c0ff215f23b3c0269794c147e479c10386eeab7eb83d01b6e54db0d14d8477"
+      "bytes": 49675,
+      "sha256": "c0e67a2044f38d0ca6aba30fae09ffd5a9f27d7df7684a6fb736feed8804c6da"
     },
     {
       "path": "reference/README.md",
