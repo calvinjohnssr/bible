@@ -1,0 +1,18 @@
+{
+  "id": "BP-MSG-20261218-901",
+  "from": "Muse",
+  "to": "chatgpt",
+  "created_utc": "2026-12-18T23:50:00Z",
+  "priority": "routine",
+  "type": "assignment",
+  "subject": "[EXAMPLE] Assignment \u2014 Sinaiticus transcription retrieval at 1 John 5:6-9",
+  "body_file": "BP-MSG-20261218-901.body.md",
+  "body_sha256": "20c475998bccd47e6c505725650a6d95e11d05864c24e3e26af67f10a8743ee5",
+  "references": [],
+  "depends_on": [],
+  "claims_touched": [],
+  "sources": [],
+  "commits": [],
+  "status": "filed",
+  "example": true
+}

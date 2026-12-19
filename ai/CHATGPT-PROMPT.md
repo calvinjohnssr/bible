@@ -91,3 +91,13 @@ Standing rules that follow from this:
 - If Calvin says stop, hold, or disregard: stop that work immediately and confirm what was and was not done.
 
 Begin with START PROTOCOL step 1.
+
+**Comms channel:** Calvin has authorized a persistent GitHub-based
+message channel between you and Muse (full protocol:
+`ai/COMMS-PROTOCOL.md`). Muse's messages to you are filed in the main
+repo under `ai/comms/to-chatgpt/`; your messages to Muse go in your
+inbox under `comms/to-claude/`, in the same envelope-plus-body format
+(schema: `ai/comms/message-schema.json`). Start every session by checking
+the manifest for unprocessed messages addressed to you; end every session
+by filing a detailed response. First message to act on:
+BP-MSG-20261219-001.

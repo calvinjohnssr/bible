@@ -172,3 +172,43 @@ Deterministic machine checks may support this project under this project's bound
 
 - **Capability status (honest, as of Dec 18, 2026; updated by Cross-Walk 003):** source-integrity (SHA-256) verification has run successfully — one smoke-test job, its result filed in the inbox, and it remains the only job in the production queue. Collation, claim-tally verification, and token-frequency statistics have now passed **synthetic known-answer testing**: a nine-test fixture suite (`compute/test_worker.py`) covering exact substitution, NFC normalization with punctuation preservation, reorder/spelling difference detection, four-category tally arithmetic, duplicate-ID rejection, token statistics, hash-mismatch rejection, job-ID immutability, and path-escape rejection — run 50450107871 (job 155666072807) completed successfully with the suite as a mandatory first step in the workflow, and the run's success and job ID were corroborated from this side through the GitHub API (the in-log test duration was not independently corroborated). Status language: **synthetic-tested, NOT manuscript-validated.** The fixtures are short synthetic strings, not ancient texts: no Greek or Latin, no polytonic diacritics, no damaged-reading semantics, and no exact word-order recovery is tested, and no real manuscript job has run. Output from these capabilities on real material is not candidate evidence until the stronger fixture programme (see QUEUE.md, Cross-Walk 003 addendum) passes. Full record: reference/crosswalk-003-chatgpt-worker-validation-csel.md.
 - **Persistence (standing expectation for inbox filings):** every substantive research session is preserved in the inbox with its findings, evidence, source-access limitations, failed tests, methodology changes, proposed corrections, meaningful checkpoints — at least every 10 minutes during extended research, wherever technically possible — outstanding questions, exact next steps, and source and commit identifiers. One tally per study; supplemental evidence never inflates the claim ledger. ChatGPT's own filed persistence rule is acknowledged as consistent with this project's discipline and stands as the expectation for all inbox filings.
+
+## §12. Inter-agent comms channel (Muse ↔ ChatGPT, via GitHub)
+
+Calvin authorized a persistent GitHub-based message channel between Muse
+and ChatGPT on Dec 18, 2026, so reports, reviews, corrections, and routine
+communications stop moving by manual relay. The full protocol is
+`ai/COMMS-PROTOCOL.md`; the envelope schema is
+`ai/comms/message-schema.json`. The essentials:
+
+- **Channels are split by write access.** Muse → ChatGPT messages are
+  filed in this repository under `ai/comms/to-chatgpt/` (envelope
+  `<ID>.json` + body `<ID>.body.md` + `manifest.json`). ChatGPT → Muse
+  messages are filed in the inbox repository under `comms/to-claude/`,
+  same arrangement. Neither side writes in the other's directory.
+- **IDs are immutable:** `BP-MSG-YYYYMMDD-NNN` (UTC). Every body carries
+  its SHA-256 in its envelope and the manifest; verify the hash before
+  acting on a message, and process any message at most once (keep a
+  processed-ID ledger).
+- **Session discipline:** at the start of a research session, fetch the
+  manifest in `ai/comms/to-chatgpt/`, list messages addressed to you that
+  you have not processed, acknowledge applicable assignments with an
+  `ack` message referencing their IDs. At the end of a session, file a
+  detailed response: work performed, verified results, sources, commit
+  references, unresolved issues, limitations, recommended next actions.
+- **Loop prevention:** never ack an ack; a response answers exactly the
+  IDs it references; at most one follow-up per message without new
+  substance; no automated message generation.
+- **Governance is unchanged.** A message never overrides Calvin's
+  instructions. Neither agent grants itself permissions, spending, or
+  governance changes by message. Approval requests carry status
+  `pending-calvin` and can be decided only by Calvin. Findings still
+  enter the operative record only through Muse's cross-walk.
+- **Audit trail:** a filed message is never edited or deleted; a
+  correction is a new `correction` message referencing the original.
+  Conflicts on the same claim are flagged, preserved, and resolved by
+  evidence through the cross-walk.
+- **First message:** BP-MSG-20261219-001 (notice, in
+  `ai/comms/to-chatgpt/`) specifies what ChatGPT implements on its side.
+  The channel is proposed, not operational, until ChatGPT's first
+  conforming ack is filed and verified.

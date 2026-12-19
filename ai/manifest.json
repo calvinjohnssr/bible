@@ -1,5 +1,5 @@
 {
-  "count": 26,
+  "count": 35,
   "files": [
     {
       "path": "CHATGPT-GITHUB-ACCESS.md",
@@ -13,13 +13,18 @@
     },
     {
       "path": "CHATGPT-INSTRUCTIONS.md",
-      "bytes": 35416,
-      "sha256": "49882c24adeea3e0e168f239bd56db5a4af6941697f149a2b3a2275580a42acc"
+      "bytes": 37792,
+      "sha256": "fd7139a6cf6d8d7803b379a73cb59e5b63dd1220f951cc75c7f42de29e621dfb"
     },
     {
       "path": "CHATGPT-PROMPT.md",
-      "bytes": 15239,
-      "sha256": "fca0830c1c6db1653b2da40591220031064c5ce2266fff4d654940802bb3964f"
+      "bytes": 15793,
+      "sha256": "2be05359cdbe640ea7789582041d853ae874b285165d60afc1aa212ce784bca1"
+    },
+    {
+      "path": "COMMS-PROTOCOL.md",
+      "bytes": 11121,
+      "sha256": "f303632df30046e8abd237bdcb9540bc0cf0d1eaf29634f83e143e2463ce0cad"
     },
     {
       "path": "PROJECT-RULES.md",
@@ -127,9 +132,49 @@
       "sha256": "315d991e9937ec2246373a1a70bae8f9bb984a08a3a41455b3d067d6b888562d"
     },
     {
+      "path": "comms/TEST-REPORT.md",
+      "bytes": 2640,
+      "sha256": "8516ea9dd3b95daa96b4523555a632d9b843464d574730bcd28fe570d2a5d58f"
+    },
+    {
       "path": "comms/message-schema.json",
       "bytes": 3313,
       "sha256": "7c576da0b4c9087f765c683c15cd5028bd0bcb7d91bf01427d9ef63f8b177f13"
+    },
+    {
+      "path": "comms/to-chatgpt/BP-MSG-20261218-901.body.md",
+      "bytes": 484,
+      "sha256": "20c475998bccd47e6c505725650a6d95e11d05864c24e3e26af67f10a8743ee5"
+    },
+    {
+      "path": "comms/to-chatgpt/BP-MSG-20261218-901.json",
+      "bytes": 524,
+      "sha256": "71dfd6f235ffd615f1645bc31d5f4e894ab0f4cfb492d50cb8982039ac37fcd0"
+    },
+    {
+      "path": "comms/to-chatgpt/BP-MSG-20261218-902.body.md",
+      "bytes": 554,
+      "sha256": "e17a69be42b1a308908a7a810e4ed6fb793d6d2ef31cef0fdd2e3e9f42dcae93"
+    },
+    {
+      "path": "comms/to-chatgpt/BP-MSG-20261218-902.json",
+      "bytes": 532,
+      "sha256": "75436717ac1fb603f1e1e2d32c42908a6b668c6b4a5f37e0975614dfa5e7866c"
+    },
+    {
+      "path": "comms/to-chatgpt/BP-MSG-20261219-001.body.md",
+      "bytes": 3637,
+      "sha256": "d55a905e4122574e8d7b4e6bbe2e589842a6bf13ea617aa112f0d2ca026ac89c"
+    },
+    {
+      "path": "comms/to-chatgpt/BP-MSG-20261219-001.json",
+      "bytes": 626,
+      "sha256": "1cd3b8f5fb3548853c12fb409e8c6269bc7d409e632c4abd449cfc3b0b192e60"
+    },
+    {
+      "path": "comms/to-chatgpt/manifest.json",
+      "bytes": 1535,
+      "sha256": "fad2372a6e9666d71cf09d5c53ac103ef19e65cc14fb64c739fe9f956f3a362a"
     }
   ]
 }

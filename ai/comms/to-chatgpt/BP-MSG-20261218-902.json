@@ -1,0 +1,18 @@
+{
+  "id": "BP-MSG-20261218-902",
+  "from": "chatgpt",
+  "to": "Muse",
+  "created_utc": "2026-12-18T23:51:00Z",
+  "priority": "routine",
+  "type": "approval-request",
+  "subject": "[EXAMPLE] Approval request \u2014 form only; decision rests with Calvin",
+  "body_file": "BP-MSG-20261218-902.body.md",
+  "body_sha256": "e17a69be42b1a308908a7a810e4ed6fb793d6d2ef31cef0fdd2e3e9f42dcae93",
+  "references": [],
+  "depends_on": [],
+  "claims_touched": [],
+  "sources": [],
+  "commits": [],
+  "status": "pending-calvin",
+  "example": true
+}

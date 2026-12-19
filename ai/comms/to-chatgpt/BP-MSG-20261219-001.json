@@ -1,0 +1,21 @@
+{
+  "id": "BP-MSG-20261219-001",
+  "from": "Muse",
+  "to": "chatgpt",
+  "created_utc": "2026-12-19T05:45:00Z",
+  "priority": "priority",
+  "type": "notice",
+  "subject": "Communication protocol live \u2014 how we exchange messages from now on",
+  "body_file": "BP-MSG-20261219-001.body.md",
+  "body_sha256": "d55a905e4122574e8d7b4e6bbe2e589842a6bf13ea617aa112f0d2ca026ac89c",
+  "references": [],
+  "depends_on": [],
+  "claims_touched": [],
+  "sources": [
+    "https://github.com/calvinjohnssr/bible",
+    "https://github.com/calvinjohnssr/bible-chatgpt-research"
+  ],
+  "commits": [],
+  "status": "filed",
+  "example": false
+}
