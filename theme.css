@@ -1,0 +1,215 @@
+/* ============================================================
+   THE BIBLE PROJECT — design system
+   Parchment / ink theme for a biblical-studies record.
+   Warm paper ground, deep ink text, rubrication-red and
+   gold accents, manuscript-rule hairlines. Serif for document
+   text, crisp sans for UI. One stylesheet, fully responsive:
+   the same pages adapt to phone, tablet, desktop.
+   ============================================================ */
+
+:root{
+  /* palette — parchment & ink */
+  --bg:#f4ecd9;
+  --bg-deep:#e9dec3;
+  --surface:#fbf6e9;
+  --surface-2:#f1e7cd;
+  --surface-3:#e7d9b4;
+  --line:#c9b586;
+  --line-soft:#ddd0ab;
+  /* text */
+  --ink:#211a10;
+  --body:#33291a;
+  --mut:#6f6046;
+  --faint:#93835f;
+  /* accents — rubrication red + gold */
+  --acc:#8c2f1b;
+  --acc-deep:#6d2113;
+  --gold:#a97e1f;
+  --gold-soft:#c49a35;
+  /* verdicts (always paired with text labels in the markup) */
+  --holds:#2e6b34;
+  --partly:#96690f;
+  --fails:#a02c1a;
+  --cant:#6f6046;
+  --closed:#5d4a7a;
+  --open:#8c2f1b;
+  /* type */
+  --serif:"Iowan Old Style",Georgia,"Times New Roman",serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --mono:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+  --wrap:940px;
+  --radius:12px;
+}
+
+*{box-sizing:border-box}
+
+html{-webkit-text-size-adjust:100%}
+
+body{
+  font-family:var(--serif);
+  color:var(--body);
+  background:
+    radial-gradient(1100px 480px at 50% -140px, rgba(169,126,31,.14), rgba(0,0,0,0) 70%),
+    var(--bg);
+  background-color:var(--bg);
+  margin:0;
+  line-height:1.62;
+  font-size:1rem;
+}
+
+::selection{background:rgba(140,47,27,.28);color:var(--ink)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:4px}
+
+/* ---------- header ---------- */
+header.site{
+  position:relative;
+  overflow:hidden;
+  color:var(--ink);
+  background:
+    linear-gradient(180deg, rgba(169,126,31,.10), rgba(0,0,0,0) 55%),
+    linear-gradient(158deg,#f8f1dc 0%,#f1e6c8 55%,#e9dec3 100%);
+  padding:2.4rem 1.25rem 1.7rem;
+  border-bottom:1px solid var(--line);
+}
+header.site::after{
+  content:"";position:absolute;left:0;right:0;bottom:0;height:3px;
+  background:linear-gradient(90deg,var(--acc-deep),var(--acc) 35%,var(--gold) 70%,var(--gold-soft));
+}
+header.site h1{
+  max-width:var(--wrap);margin:0 auto .45rem;
+  font-family:var(--sans);font-weight:700;letter-spacing:.01em;
+  font-size:clamp(1.35rem,1.05rem + 1.7vw,1.85rem);line-height:1.25;color:var(--ink);
+}
+header.site p{max-width:var(--wrap);margin:0 auto;color:var(--mut);font-size:1.02rem}
+header.site a{color:var(--acc)}
+
+/* ---------- nav ---------- */
+nav.main{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,236,217,.95);
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line-soft);
+  padding:.55rem 1rem;
+}
+nav.main .wrap{max-width:var(--wrap);margin:0 auto;display:flex;flex-wrap:wrap;gap:.45rem;align-items:center}
+nav.main button,nav.main a{
+  font-family:var(--sans);font-size:.92rem;line-height:1.2;
+  background:transparent;color:var(--body);
+  border:1px solid var(--line);border-radius:999px;
+  padding:.38rem .85rem;cursor:pointer;text-decoration:none;
+  transition:background .15s ease,border-color .15s ease,color .15s ease;
+}
+nav.main button:hover,nav.main a:hover{border-color:var(--acc);color:var(--ink)}
+nav.main button.active{background:var(--acc);color:#fbf6e9;border-color:var(--acc);font-weight:600}
+
+/* ---------- layout & type ---------- */
+main{max-width:var(--wrap);margin:0 auto;padding:1.6rem 1.25rem 3.5rem;overflow-wrap:break-word}
+section.view{margin-bottom:2.5rem}
+section.view[hidden]{display:none}
+
+h2{
+  font-family:var(--sans);font-weight:700;color:var(--ink);
+  font-size:1.32rem;line-height:1.3;letter-spacing:.005em;
+  margin:1.9rem 0 .8rem;padding-bottom:.35rem;
+  border-bottom:2px solid transparent;
+  border-image:linear-gradient(90deg,var(--acc),var(--gold) 45%,rgba(169,126,31,0) 85%) 1;
+}
+section.view > h2:first-child,main > h2:first-child{margin-top:.4rem}
+h3{font-family:var(--sans);font-weight:650;color:var(--ink);font-size:1.08rem;line-height:1.35;margin:1.3rem 0 .4rem}
+h4{font-family:var(--sans);font-weight:650;color:var(--ink);font-size:1rem;margin:1.1rem 0 .35rem}
+p{margin:.55rem 0}
+a{color:var(--acc)}
+a:hover{color:var(--acc-deep)}
+strong,b{color:var(--ink)}
+hr{border:none;border-top:1px solid var(--line-soft);margin:1.6rem 0}
+.small{font-size:.86rem;color:var(--mut)}
+.meta{color:var(--mut);font-size:.93rem}
+.vmeta{color:var(--mut);font-size:.9rem;margin:.15rem 0;font-family:var(--sans)}
+
+code{
+  font-family:var(--mono);font-size:.88em;
+  background:var(--surface-3);color:var(--ink);
+  padding:.08rem .34rem;border-radius:5px;border:1px solid var(--line-soft);
+}
+pre{
+  font-family:var(--mono);
+  background:var(--surface);border:1px solid var(--line);border-radius:10px;
+  padding:1rem;overflow-x:auto;white-space:pre-wrap;word-wrap:break-word;
+  font-size:.85rem;line-height:1.55;color:var(--body);
+}
+pre code{background:none;border:none;padding:0}
+blockquote{
+  border-left:3px solid var(--acc);
+  margin:1rem 0;padding:.2rem 0 .2rem 1.1rem;color:var(--mut);
+}
+img,svg,video{max-width:100%;height:auto}
+
+/* ---------- components ---------- */
+.card{
+  background:var(--surface);border:1px solid var(--line-soft);border-radius:var(--radius);
+  padding:1rem 1.15rem;margin:.8rem 0;
+}
+.running{
+  background:var(--surface-2);border:1px solid var(--gold-soft);border-left:4px solid var(--gold);
+  border-radius:8px;padding:.8rem 1rem;margin:.9rem 0;
+}
+.pending{
+  background:var(--surface-2);border:1px dashed var(--line);border-radius:8px;
+  padding:.8rem 1rem;margin:.9rem 0;color:var(--mut);
+}
+.badge{
+  display:inline-block;font-family:var(--sans);font-size:.78rem;font-weight:600;
+  border:1px solid var(--line);border-radius:999px;padding:.12rem .6rem;
+  background:var(--surface);color:var(--mut);vertical-align:middle;
+}
+.stats{display:flex;flex-wrap:wrap;gap:.8rem;margin:1rem 0}
+.stat{
+  flex:1 1 160px;background:var(--surface);border:1px solid var(--line-soft);
+  border-radius:var(--radius);padding:.9rem 1rem;
+}
+.stat-v{font-family:var(--sans);font-weight:700;font-size:1.25rem;color:var(--acc);line-height:1.2}
+.stat-l{font-size:.86rem;color:var(--mut);margin-top:.3rem}
+
+table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.95rem}
+th,td{border:1px solid var(--line-soft);padding:.5rem .65rem;text-align:left;vertical-align:top}
+th{font-family:var(--sans);background:var(--surface-2);color:var(--ink)}
+tr:nth-child(even) td{background:rgba(231,217,180,.28)}
+
+/* verdicts — colour always paired with a text label */
+.v-holds{color:var(--holds);font-weight:600}
+.v-partly{color:var(--partly);font-weight:600}
+.v-fails{color:var(--fails);font-weight:600}
+.v-cant{color:var(--cant);font-weight:600}
+.tally{font-family:var(--sans);font-size:.92rem}
+.tally-note{color:var(--mut);font-size:.85rem}
+
+/* status labels for the document library */
+.status{
+  display:inline-block;font-family:var(--sans);font-size:.75rem;font-weight:700;
+  letter-spacing:.04em;text-transform:uppercase;border-radius:4px;
+  padding:.1rem .45rem;border:1px solid var(--line);color:var(--mut);background:var(--surface);
+}
+.status-operative{color:var(--holds);border-color:var(--holds)}
+.status-planned{color:var(--partly);border-color:var(--partly)}
+.status-fragmentary{color:var(--gold);border-color:var(--gold)}
+.status-superseded,.status-disregarded,.status-withdrawn{color:var(--faint)}
+
+article.version,article.doc{
+  background:var(--surface);border:1px solid var(--line-soft);border-radius:var(--radius);
+  padding:1rem 1.15rem;margin:.9rem 0;
+}
+article.version h3,article.doc h3{margin-top:.1rem}
+details{margin:.5rem 0}
+summary{cursor:pointer;font-family:var(--sans);font-size:.92rem;color:var(--acc)}
+
+footer.site{
+  max-width:var(--wrap);margin:0 auto;padding:1.2rem 1.25rem 2.4rem;
+  border-top:1px solid var(--line-soft);color:var(--mut);font-size:.88rem;
+}
+
+@media (max-width:640px){
+  header.site{padding:1.7rem 1rem 1.25rem}
+  main{padding:1.2rem 1rem 2.6rem}
+  table{font-size:.88rem}
+  th,td{padding:.42rem .5rem}
+}

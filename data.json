@@ -1,0 +1,126 @@
+{
+  "claims": [],
+  "corrections": [],
+  "predictions": [],
+  "project": {
+    "evidence_standard": "Primary sources as judge: ancient manuscripts and facsimiles, critical editions and apparatuses (BHS/BHQ, NA28/UBS5, Rahlfs-Hanhart, DJD), excavation reports and dated artefacts, peer-reviewed scholarship. Never summaries of summaries; never AI output as evidence.",
+    "founded": "2026-12-18",
+    "full_title": "The Bible Project \u2014 Manuscripts, Canon & Claims Checked Against the Record",
+    "grading": [
+      "holds up",
+      "partly holds",
+      "doesn't hold",
+      "can't verify"
+    ],
+    "maintainers": [
+      "Calvin Lee Johns Sr.",
+      "Muse"
+    ],
+    "modelled_on": "The Tim Project (structure and discipline; no content carried over)",
+    "name": "The Bible Project",
+    "queue_file": "QUEUE.md (project record)",
+    "rules_file": "PROJECT-RULES.md (project record; 42 rules, sections A-H)",
+    "standing_verdict": null,
+    "standing_verdict_note": "No standing conclusion is claimed yet. First grades: Study 001 (1 Enoch) 11 units 3/5/3/0; Study 002 (conspiracy starters) 8 units 2/1/5/0 (hold/partly/don't/can't verify).",
+    "status": "live \u2014 repos + Cloudflare site verified 2026-12-18; Studies 001-002 filed; GitHub Pages outstanding",
+    "tagline": "Every reading collated. Every claim graded. Every correction on the record \u2014 including ours."
+  },
+  "reference_base": [
+    {
+      "id": "2.1",
+      "status": "planned",
+      "title": "Textual Criticism of the Hebrew Bible and the New Testament"
+    },
+    {
+      "id": "2.2",
+      "status": "planned",
+      "title": "Canon Formation"
+    },
+    {
+      "id": "2.3",
+      "status": "planned",
+      "title": "Second Temple Judaism and Christian Origins in Context"
+    }
+  ],
+  "repos": [
+    {
+      "mirrors": "calvinjohnssr/tim-project (public)",
+      "name": "bible",
+      "role": "main-public-record",
+      "status": "verified-live 2026-12-18 20:21-20:22 CST",
+      "url": "https://github.com/calvinjohnssr/bible",
+      "visibility": "public"
+    },
+    {
+      "mirrors": "calvinjohnssr/tim-project-chatgpt-research (public)",
+      "name": "bible-chatgpt-research",
+      "note": "Inbox, not a second record. Nothing enters the operative record from here except through a filed cross-walk (ADDS / DUPLICATES / CONFLICTS).",
+      "role": "chatgpt-research-inbox",
+      "status": "verified-live 2026-12-18 20:21-20:22 CST",
+      "url": "https://github.com/calvinjohnssr/bible-chatgpt-research",
+      "visibility": "public"
+    },
+    {
+      "mirrors": "calvinjohnssr/tim-project-ai-collaboration (private)",
+      "name": "bible-ai-collaboration",
+      "note": "Instructions, drafts, work in progress. Nothing is operative because it is there.",
+      "role": "private-ai-working",
+      "status": "verified-live 2026-12-18 20:21-20:22 CST",
+      "url": "https://github.com/calvinjohnssr/bible-ai-collaboration",
+      "visibility": "private"
+    }
+  ],
+  "sites": [
+    {
+      "host": "cloudflare-pages",
+      "mirrors": "https://tim-project.pages.dev/",
+      "status": "VERIFIED LIVE 2026-12-18 \u2014 project bible-project created via Cloudflare API, deployments b7751105 + baff66f2 success, home/ai/docs/data fetched fresh",
+      "url": "https://bible-project-ahh.pages.dev/"
+    },
+    {
+      "host": "github-pages",
+      "mirrors": "https://calvinjohnssr.github.io/tim-project/",
+      "status": "NOT YET ENABLED \u2014 Muse's GitHub token is scoped only to tim-project and cannot push to calvinjohnssr/bible or enable Pages; needs a repo-scoped token (Calvin) or browser upload. Not claimed.",
+      "url": null
+    }
+  ],
+  "tracks": [
+    {
+      "depends_on": [
+        "2.1"
+      ],
+      "first_study": "A variant dossier worked end-to-end (MT / LXX / DSS / versions, full apparatus)",
+      "id": "A",
+      "status": "planned",
+      "title": "Text and transmission"
+    },
+    {
+      "depends_on": [
+        "2.2"
+      ],
+      "first_study": "The canon-lists dossier; the Nicaea-and-the-canon claim graded against the acta",
+      "id": "B",
+      "status": "planned",
+      "title": "Canon and the lost books"
+    },
+    {
+      "depends_on": [
+        "2.1",
+        "2.2"
+      ],
+      "first_study": "Nicaea chose the books; books were removed from the Bible; a named mistranslation claim in the original language",
+      "id": "C",
+      "status": "planned",
+      "title": "Conspiracy and popular claims against the record"
+    },
+    {
+      "depends_on": [
+        "2.3"
+      ],
+      "first_study": "One claim, one dated artefact, checked against the excavation report",
+      "id": "D",
+      "status": "planned",
+      "title": "Historical and archaeological claims"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "count": 12,
+  "files": [
+    {
+      "path": "CHATGPT-INSTRUCTIONS.md",
+      "bytes": 24132,
+      "sha256": "1a20d330a78fb37a8ea3b325c5d9b53c8fe9964d1c1fde022956afbb6106c661"
+    },
+    {
+      "path": "PROJECT-RULES.md",
+      "bytes": 20237,
+      "sha256": "f914184bf81e55a3a7665876572914e399f9547bed9cb3575ba67004c52d4535"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2243,
+      "sha256": "6c6cc16e19676f3729654613079963f858facbc5d5bd01d19ede70d16bc15b93"
+    },
+    {
+      "path": "studies/001-enoch-and-the-canon.md",
+      "bytes": 20600,
+      "sha256": "796590cc8b645cb9d9d0a999c0715299e2c1af330150ddad073bf299481c7716"
+    },
+    {
+      "path": "studies/002-conspiracy-starters.md",
+      "bytes": 20683,
+      "sha256": "64cccea759c0d5e85f2f699692b69f3492f644ca7644a12310064875a12d0300"
+    },
+    {
+      "path": "studies/003-language-writing-abraham.md",
+      "bytes": 11107,
+      "sha256": "1b85d1d8501229fb75a4d8122a3d0cce231c1f87001a4ca144259f3df2481785"
+    },
+    {
+      "path": "studies/README.md",
+      "bytes": 315,
+      "sha256": "158f5bca353e481d8dbc6a770fc2544d85f421f28ebd284f0a75de0e91faf152"
+    },
+    {
+      "path": "reference/README.md",
+      "bytes": 194,
+      "sha256": "75135ec69d927d083b60265386ec136a236f4b628b7344018ace34125e028219"
+    },
+    {
+      "path": "reference/source-corpus-inventory.md",
+      "bytes": 43592,
+      "sha256": "08d8ca27184073164f287649b2bdc39a3a5ee3903918456bcea1e4fa4620fd7c"
+    },
+    {
+      "path": "reference/study-tracks.md",
+      "bytes": 20127,
+      "sha256": "09078f62a269c90c52f823f5a758689d4e778b6add2cf44a27348e996bc16ea3"
+    },
+    {
+      "path": "sources/README.md",
+      "bytes": 229,
+      "sha256": "4b8262446c1d82f92d7c59ca6e2d171f54d0662f713b712f59561a5c7cd47de4"
+    },
+    {
+      "path": "ledgers/README.md",
+      "bytes": 227,
+      "sha256": "315d991e9937ec2246373a1a70bae8f9bb984a08a3a41455b3d067d6b888562d"
+    }
+  ]
+}

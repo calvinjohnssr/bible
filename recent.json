@@ -1,0 +1,38 @@
+[
+  {
+    "kind": "Study",
+    "title": "Study 003 \u2014 Language, Writing, and the Abraham Connection (Tim's proposal)",
+    "timestamp": "2026-12-18T20:45:00-06:00",
+    "summary": "Tim Reynolds' founding-evening proposal, graded claim by claim: 8 claims \u2014 2 hold, 4 partly, 2 don't, 0 can't verify. Writing's Sumerian priority partly holds (Egypt is contemporary); Hebrew/Arabic as a post-Sumer two-way split doesn't hold (a 3,000-year family tree); cuneiform as the languages' base form doesn't hold (Sumerian is an isolate; the alphabet comes from Egyptian signs \u2014 cuneiform's real contact point is Ugaritic); Christianity's turn-of-the-era origin and its archaeology hold; 'mainstream about 300' partly holds (legalised 313, established 380, already large by 300). Adopted as new Track T6."
+  },
+  {
+    "kind": "Study",
+    "title": "Study 002 \u2014 Five conspiracy starters graded",
+    "timestamp": "2026-12-18T20:31:00-06:00",
+    "summary": "8 graded units: 2 hold, 1 partly, 5 don't, 0 can't verify. Nicaea choosing the canon doesn't hold; Constantine creating the Bible doesn't hold (his 50 deluxe codices c. 331 hold); Scrolls suppression partly holds (real editorial monopoly, broken 1991 \u2014 not the Vatican, no Jesus material); Enoch/Jasher 'banned for hidden truth' doesn't hold; lost books nameable holds, recoverable-in-full doesn't."
+  },
+  {
+    "kind": "Study",
+    "title": "Study 001 \u2014 1 Enoch and the Canon",
+    "timestamp": "2026-12-18T20:29:00-06:00",
+    "summary": "11 graded units: 3 hold, 5 partly, 3 don't, 0 can't verify. Ethiopian canonicity and Jude's quotation of 1 Enoch 1:9 hold; 'in the original canon' and 'the church suppressed Enoch' don't hold; 'removed' partly holds in the weak sense only."
+  },
+  {
+    "kind": "Reference",
+    "title": "Source corpus inventory + five study tracks filed",
+    "timestamp": "2026-12-18T20:28:00-06:00",
+    "summary": "Full corpus A\u2013I: Hebrew/Greek texts and versions, deuterocanon book-by-book with canon counts by tradition, pseudepigrapha, Dead Sea Scrolls, all 52 Nag Hammadi tractates by codex, fathers and canon witnesses, ~24 referenced-but-lost books, key-manuscripts table. Five tracks T1\u2013T5 with the four-leg suppression test."
+  },
+  {
+    "kind": "Site milestone",
+    "title": "All three GitHub repos created and verified live",
+    "timestamp": "2026-12-18T20:22:00-06:00",
+    "summary": "calvinjohnssr/bible (public), calvinjohnssr/bible-chatgpt-research (public, ChatGPT inbox), calvinjohnssr/bible-ai-collaboration (private) \u2014 created via Calvin's signed-in browser session, verified on their live pages 20:21\u201320:22 CST."
+  },
+  {
+    "kind": "Site milestone",
+    "summary": "The Bible Project opens: 42 project rules modelled on the Tim Project's discipline (primary sources as judge, four-verdict grading, erratum-standard corrections, cross-walk discipline, 10-minute checkpoints), an opening queue in dependency order (foundations, external setup, PhD reference base, four study tracks, standing ledgers), and this site's source. Founding filing.",
+    "timestamp": "2026-12-18T20:22:00-06:00",
+    "title": "Bible Project founded \u2014 rules, queue, and site skeleton filed"
+  }
+]
