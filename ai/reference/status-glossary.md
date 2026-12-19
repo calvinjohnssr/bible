@@ -64,9 +64,26 @@
 
 ---
 
+## The seven dimensions (added at Cross-Walk 019, adopting ENG-05)
+
+The ten statuses above were written as one list, but the record's own usage — the MP-02/MP-03b pattern, where one item is simultaneously *Partially reproduced* in one respect and complete in another — shows they live on **different dimensions that vary independently**. A subject carries **one state per applicable dimension, never a single forced label**: an investigation can at once have its evidence collected, a challenge open, a reproduction partial, and its report published, and printing any one of those as *the* status misstates the other three. The dimensions:
+
+1. **Research lifecycle** — where the work item itself stands: *Planned · Active · Completed within scope · Superseded · Withdrawn* (statuses 1, 2, 7, 9, 10).
+2. **Evidence acquisition** — whether the primary evidence the item needs has been obtained: not yet sought / being sought / *Access failed* (status 6, which names its route and never closes the item) / *Evidence collected* (status 3).
+3. **Independent reproduction** — what a second agent has re-performed from the primary evidence: not yet attempted / *Partially reproduced* (status 4, parts always named) / *Independently reproduced* (status 5, disclosures travelling with it). A report review alone sits below this dimension's threshold and is recorded as report review, never as a state on it (M-18).
+4. **Challenge lifecycle** — whether a registered adversarial challenge is live against the item: none / *Open challenge* (status 8) / closed (grade stands · correction issued · withdrawn — the challenge register's own closing states). The challenged grade is untouched by every state on this dimension.
+5. **Computational capability validation** — what a piece of machinery has been validated to do (the inbox worker's *synthetic-tested, NOT manuscript-validated* is the standing example). This is the glossary's second axis, formalised: capability states describe tools, never research items, and no research conclusion inherits confidence from a capability state.
+6. **Publication lifecycle** — whether and how the item's record has been published: filed locally / published (with the publication's own record) / publisher-verified on both hosts / independently verified. Deployment and verification are separate states here, as in the design change register.
+7. **Engineering verification** — what has been checked about the *presentation and pipeline* carrying the item: code inspection / simulated execution / deployment checks / rendered testing. These methods are never merged into one "verified" (D-51), and no state on this dimension says anything about the research the item reports.
+
+**Worked example — CH-001, all applicable dimensions, December 19, 2026.** Research lifecycle: the challenge's evidence work is *Active* (Proposition C assembly), its target claims *Completed within scope* as graded in Study 009. Evidence acquisition: *Evidence collected* — the p. 1303 dossier and the complete 906-column survey are filed. Independent reproduction: Proposition A *Independently reproduced* (second examination, unblinded, disclosures standing); Proposition B's dataset independently audited, its classifications **not** reproduced — a per-part state, exactly as usage rule 2 requires. Challenge lifecycle: *Open challenge* (OPEN since Cross-Walk 008; no verdict issued). Computational capability: the survey's ink-density screen stands at results-retained / implementation-unavailable — a capability state about the screen, not about the survey's findings. Publication lifecycle: dossier, survey, and investigation page published on both hosts (Cross-Walks 016–018 publications). Engineering verification: link, navigation, and regression gates passed at each publication; rendered testing **not executed**. Seven dimensions, seven states, no one of them summarising the others — that is the presentation D-54 pilots on the CH-001 page.
+
+---
+
 ## Usage rules (standing)
 
 1. Every status printed on the site or in a register is one of the ten above, or a capability status on its own axis (see the standing fence). New statuses are added by amending this glossary, not by coining them in a filing.
 2. Where an item carries different statuses for different parts (the MP-02/MP-03b pattern), the parts are stated separately; a single rolled-up status for a partly-reproduced item is a misstatement.
 3. *Access failed* entries always name the route tried. *Partially reproduced* entries always name the confirmed and unconfirmed parts. *Completed within scope* entries always carry their scope.
 4. Statuses change only through filed work (a cross-walk, a register entry, a checkpointed completion) — never by editing a page to match a summary.
+5. Where a subject's state is displayed in summary (dashboards, panels, board rows), the **dimension is named with the state** (the seven-dimension model above). A bare status printed with no dimension is the misstatement that model exists to prevent.

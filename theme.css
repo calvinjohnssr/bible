@@ -290,6 +290,29 @@ nav.main a.current{
 }
 nav.main a.current::before{content:"◆ ";color:var(--gold);font-size:.85em}
 
+/* ---------- shared navigation groups + breadcrumbs (D-38/D-39/D-48, CW019) ---------- */
+nav.main .navsec{display:flex;flex-wrap:wrap;align-items:stretch}
+nav.main .navsec a{border-right:none}
+nav.main .navlabel{
+  font-family:var(--mono);font-size:.58rem;letter-spacing:.15em;
+  text-transform:uppercase;color:var(--faint);align-self:center;
+  padding:0 .15rem 0 .7rem;white-space:nowrap;
+}
+nav.crumbs{
+  max-width:var(--wrap);margin:.85rem auto 0;padding:0 1.25rem;
+  font-size:.85rem;color:var(--mut);
+}
+nav.crumbs a{color:var(--acc)}
+nav.crumbs .csep{color:var(--faint);padding:0 .15rem}
+
+/* ---------- chart source panels (D-56, CW019) ---------- */
+.srcpanel{
+  border:1px solid var(--line-soft);border-left:3px solid var(--gold);
+  background:rgba(160,125,44,.05);
+  padding:.55rem .8rem;margin:.4rem 0 1rem;font-size:.85rem;color:var(--mut);
+}
+.srcpanel strong{color:var(--body)}
+
 .diagram{
   background:var(--surface);border:1px solid var(--line-soft);
   border-top:3px double var(--line);border-radius:var(--radius);

@@ -1,5 +1,5 @@
 {
-  "count": 113,
+  "count": 118,
   "files": [
     {
       "path": "CHATGPT-GITHUB-ACCESS.md",
@@ -33,8 +33,8 @@
     },
     {
       "path": "QUEUE.md",
-      "bytes": 85027,
-      "sha256": "5d1173a0a8f93ea921888ca13350d35f300b9a747c62347d675445f0a34511c0"
+      "bytes": 87873,
+      "sha256": "5d15377787598f12ef177bdd6599dc02622844cc01ca77a2295d62d49f89631a"
     },
     {
       "path": "README.md",
@@ -118,8 +118,8 @@
     },
     {
       "path": "reference/MASTER-PLAN.md",
-      "bytes": 92411,
-      "sha256": "d9ac4187d51e9205a21666bb235f0ff625cb1c136250c6894742816b31949a59"
+      "bytes": 97527,
+      "sha256": "818ab3cf6d7036c7cc71d25e87e2c67bd48a95f088c1b6c5764bf804914dcc97"
     },
     {
       "path": "reference/README.md",
@@ -173,8 +173,8 @@
     },
     {
       "path": "reference/design-change-register.md",
-      "bytes": 25163,
-      "sha256": "11804f9eae9b5ba9e2777f156e06475640b39dc75934e5a25d237e5cf06ebc6d"
+      "bytes": 33061,
+      "sha256": "bf58d790dbf4049e5ef7110b65c4be0da7e9d150724ad02e85acc9e8fceba8da"
     },
     {
       "path": "reference/foundations-palaeography-codicology.md",
@@ -185,6 +185,11 @@
       "path": "reference/master-plan-review.md",
       "bytes": 17037,
       "sha256": "f53a060b3a65f2ad3c0a3702ed0e5a7e021820ed3dd7e03f177c1074a53c097d"
+    },
+    {
+      "path": "reference/publication-verification-log.md",
+      "bytes": 4426,
+      "sha256": "1cdd8f2e4f9f3874069a119e7e9767969239484aefec2aab7c4176c8b8adbb0d"
     },
     {
       "path": "reference/sinaiticus-1john5-inspection.md",
@@ -203,13 +208,13 @@
     },
     {
       "path": "reference/sprint-record.md",
-      "bytes": 13253,
-      "sha256": "f687af39abd2a634a91fe31bd2a9991a21b3998b7eef44e7882fbe0a191c3815"
+      "bytes": 20358,
+      "sha256": "86d51380bd6797a6832e431d1013506aa9f4bbc051526ac380d92f3ea412ebbd"
     },
     {
       "path": "reference/status-glossary.md",
-      "bytes": 9775,
-      "sha256": "b9f72d032aa9c8ad7807e1d8d68261ee70110366ba97e256859f52ec7ce1458d"
+      "bytes": 14028,
+      "sha256": "64a32401ae05b13218c1d57ac04f9eda64ef431d9ac9715cecbf5255ebef84cc"
     },
     {
       "path": "reference/study-tracks.md",
@@ -255,6 +260,11 @@
       "path": "reference/vaticanus-nt-survey-sample-manifest.md",
       "bytes": 6492,
       "sha256": "9f3ea75d698a98d4b4f42f5a482ebd10c7f622fbcc278fcf28f61f1a2f922d63"
+    },
+    {
+      "path": "reference/verification-activity-log.md",
+      "bytes": 9273,
+      "sha256": "b13f2b431fc3d21ab25356f5b12c00258965d293c3672289c371abb1f3abdc00"
     },
     {
       "path": "sources/README.md",
@@ -467,9 +477,19 @@
       "sha256": "0fc5382bf4ec6bd272189aa17d022352311e562186fe3bff265d2918ea416b87"
     },
     {
+      "path": "comms/to-chatgpt/BP-MSG-20261219-024.body.md",
+      "bytes": 8924,
+      "sha256": "d49350b7baaf3287d976ccf322b239a0b8f8b6b2dd097d718b0c47d90b5559cb"
+    },
+    {
+      "path": "comms/to-chatgpt/BP-MSG-20261219-024.json",
+      "bytes": 4824,
+      "sha256": "cc581bfc4a4361bddf78a799b7326468c94b62de5fd88f76078ae2f9c2655669"
+    },
+    {
       "path": "comms/to-chatgpt/manifest.json",
-      "bytes": 10039,
-      "sha256": "f64431038f7aebb7d6e952ac5cd524d6ba17a5b05270a3a990855857d4aac361"
+      "bytes": 10588,
+      "sha256": "65490008587d3d97bf0edc49716af1042b80068e42a3c38bed71f70cba911a76"
     },
     {
       "path": "cross-walks/005-chatgpt-master-plan.md",
@@ -545,6 +565,11 @@
       "path": "cross-walks/018-design-review-007.md",
       "bytes": 23806,
       "sha256": "31dd7f9e199643a45ea55f5f6ea731df48320229c9cd56f0bd01ce6d5ccdedbf"
+    },
+    {
+      "path": "cross-walks/019-round-2-build.md",
+      "bytes": 17522,
+      "sha256": "f15f0a59c0053dceab9ebb3093f5b3d8906f26cfd9439db22a682bad41e2cff3"
     },
     {
       "path": "evidence-images/README.md",

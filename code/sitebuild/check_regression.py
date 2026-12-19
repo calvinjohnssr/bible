@@ -41,6 +41,15 @@ built site tree, so a previously corrected condition cannot silently return:
      each MUST pass. Delegates to fixture_tests.py; its results are
      reported separately from the tree results above. A check that
      cannot fail is not a check.
+ 10. Shared blocks match the D-39 templates (Cross-Walk 019) — every
+     page's generated nav / crumbs / footer blocks are byte-compared
+     against build_site.py's template output; hand-drift fails the run.
+ 11. Feed state machine, simulated execution (Cross-Walk 019) — the
+     Node harness drives the real home.js under a stubbed fetch/DOM:
+     failure/retry/recovery, malformed-feed rejection, duplicate
+     suppression, the ENG-02 window known-answers, and ENG-01's
+     loaded-after-render ordering. SIMULATED EXECUTION under Node —
+     not rendered-browser testing (D-07/D-26 remain outstanding).
 
 Read-only property: every check in this suite only reads. A failed
 check blocks publication without touching the last verified version
@@ -155,7 +164,7 @@ STALE_PHRASES = [
     '"claims": []',        # CW012: empty generated arrays
     '"corrections": []',
 ]
-SWEEP_FILES = ["index.html", "overview.html", "docs.html", "ai.html", "security.html", "data.json"]
+SWEEP_FILES = ["index.html", "overview.html", "docs.html", "ai.html", "security.html", "progress.html", "data.json"]
 
 
 def check_terminology():
@@ -173,7 +182,7 @@ def check_terminology():
 
 
 REQUIRED = ["index.html", "overview.html", "docs.html", "ai.html", "security.html",
-            "investigations/ch-001.html", "theme.css",
+            "progress.html", "investigations/ch-001.html", "theme.css",
             "data.json", "recent.json", "publication.json", "ai/manifest.json", "ai/QUEUE.md",
             "ai/reference/claim-register.md", "ai/reference/corrections-register.md",
             "ai/reference/adversarial-challenge-register.md"]
@@ -240,7 +249,9 @@ ALLOW_TOP_NAMES = {"_headers", ".nojekyll"}
 ALLOW_TOP_EXTS = {".html", ".css", ".js", ".json", ".md"}
 ALLOW_DIR_EXTS = {
     "ai": {".md", ".json", ".csv", ".jpg", ".jpeg", ".png"},
-    "code": {".py", ".md", ".json"},
+    # ".tmpl" added deliberately at Cross-Walk 019 (D-39): the shared
+    # block templates live under code/sitebuild/templates/.
+    "code": {".py", ".md", ".json", ".tmpl"},
     "docs": {".md"},
     # Deliberate extension at Cross-Walk 016 (D-36): reader-friendly
     # investigation pages live under investigations/ as .html only.
@@ -292,6 +303,34 @@ def check_fixtures():
                              "(see fixture detail above)")
 
 
+def check_shared_blocks():
+    name = "10. Shared blocks match the D-39 templates (build_site.py --check)"
+    proc = subprocess.run([sys.executable, os.path.join(HERE, "build_site.py"),
+                           "--check"], capture_output=True, text=True)
+    out = proc.stdout.strip()
+    if proc.returncode == 0:
+        report(name, "PASS", out)
+    else:
+        report(name, "FAIL", out or proc.stderr.strip())
+
+
+def check_feed_harness():
+    name = ("11. Feed state machine — simulated execution "
+            "(tests/feed_harness.js; NOT rendered testing)")
+    node = subprocess.run(["which", "node"], capture_output=True, text=True)
+    if node.returncode != 0:
+        report(name, "SKIP", "node not available in this environment")
+        return
+    harness = os.path.join(ROOT, "tests", "feed_harness.js")
+    proc = subprocess.run(["node", harness], capture_output=True, text=True)
+    tail = proc.stdout.strip().splitlines()
+    summary = tail[-1] if tail else ""
+    if proc.returncode == 0:
+        report(name, "PASS", f"all scenarios pass ({summary})")
+    else:
+        report(name, "FAIL", f"harness exit {proc.returncode}: {summary}")
+
+
 def main():
     print("D-23 PRE-PUBLISH REGRESSION CHECKS — mechanically testable subset")
     print("(semantic accuracy is not machine-checkable; it stays with cross-walk review)\n")
@@ -309,6 +348,8 @@ def main():
            "canonical host and compare Content-Security-Policy, Strict-Transport-Security, "
            "X-Frame-Options, X-Content-Type-Options and Referrer-Policy against site/_headers")
     check_fixtures()
+    check_shared_blocks()
+    check_feed_harness()
     failed = [n for n, s in RESULTS if s == "FAIL"]
     print(f"\nSummary: {sum(1 for _, s in RESULTS if s == 'PASS')} PASS, "
           f"{len(failed)} FAIL, {sum(1 for _, s in RESULTS if s == 'SKIP')} SKIP")

@@ -39,7 +39,7 @@ SITE = HERE.parents[1]                 # site/
 DATA = SITE / "data.json"
 MANIFEST = SITE / "ai" / "manifest.json"
 OUT = SITE / "publication.json"
-STAMP_PAGES = ["security.html"]
+STAMP_PAGES = ["security.html", "progress.html"]
 MARK_START = "<!--PUBLICATION-STAMP-->"
 MARK_END = "<!--/PUBLICATION-STAMP-->"
 

@@ -27,7 +27,13 @@
       if(j!==null){e.preventDefault();buttons[j].focus();show(buttons[j].getAttribute('data-view'));}
     });
   });
-  show('home');
+  /* D-38/D-52 (Cross-Walk 019): the shared navigation links to homepage
+     views by fragment (index.html#tracks, #claims, #recent). Honour the
+     fragment at load so those links land on the view they name; without
+     JavaScript every view stands open anyway (D-29), so the fragment is
+     an enhancement, never a gate. */
+  var initial=(location.hash||'').replace('#','');
+  show(views.some(function(s){return s.id===initial;})?initial:'home');
 
   /* The recent feed — S-08 + D-34 (Cross-Walk 016).
      State machine: idle -> loading -> loaded | failed. The feed counts as
@@ -55,7 +61,14 @@
   function renderFeed(items){
     var now=Date.now(), day=24*60*60*1000;
     var list=document.getElementById('recent-list'), empty=document.getElementById('recent-empty');
-    var fresh=items.filter(function(it){return now-new Date(it.timestamp).getTime()<day;});
+    /* ENG-02 (Cross-Walk 019): the window is the PRECEDING 24 hours —
+       0 <= (now - ts) < 24h. A future timestamp yields a negative
+       difference and must NOT pass (the previous form, diff < day alone,
+       admitted every future-dated entry). */
+    var fresh=items.filter(function(it){
+      var d=now-new Date(it.timestamp).getTime();
+      return d>=0 && d<day;
+    });
     document.getElementById('recent-when').textContent='As of '+new Date(now).toLocaleString()+'.';
     clearList(list);
     empty.hidden=fresh.length>0;
@@ -93,8 +106,12 @@
       return r.json();
     }).then(function(items){
       if(!validFeed(items)) throw new Error('feed failed schema validation');
-      feedState='loaded';
+      /* ENG-01 (Cross-Walk 019): 'loaded' is entered only AFTER rendering
+         has succeeded. A render failure falls into the catch below and
+         follows the retry path — it can never strand the feed in the
+         loaded state with nothing on the page. */
       renderFeed(items);
+      feedState='loaded';
     }).catch(function(){
       if(feedAttempts<=MAX_AUTO_RETRIES){
         feedState='idle';  /* allow the scheduled retry to run */
