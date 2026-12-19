@@ -49,6 +49,11 @@ The requirements below adopt, point for point, the survey requirements ChatGPT s
 
 - After the first pass, a **random 10% sample of surveyed pages** (drawn by a stated pseudo-random procedure with its seed recorded in the report, stratified to include at least one page per book where the book's length allows) is re-examined from the page images without reference to the first-pass classifications during the re-reading. The **agreement rate** (pages whose full column classification matches the first pass) is reported, and every disagreement is resolved from the full-resolution image and recorded as a correction with its cause.
 
+### Amendment A1 (2026-12-19, adopted via Cross-Walk 010 from ChatGPT's protocol review relayed 12:50 CST)
+
+1. **Reproducible seed.** The random sample is drawn with Python's `random.Random(SEED).sample()` over the sorted list of surveyed page numbers, with **SEED = 20261219**, stratified per §8 (at least one page per book where the book's length allows; any stratification adjustments are listed in the report). Anyone re-running the stated procedure with the stated seed over the stated page list regenerates the identical sample.
+2. **Targeted supplement, separately reported.** In addition to the random sample, every unusual or ambiguous column (all columns classified PB or CB in pass 1, plus every column escalated for ambiguity) is re-examined at full page size. Agreement for these targeted cases is reported **separately** from the random-sample agreement rate. The two rates are **never pooled** into a single figure anywhere in the survey's reporting.
+
 ## 9. Status vocabulary and fencing
 
 - Page status: SURVEYED / PARTIAL / NOT SURVEYED. Proposition B status after the survey is stated **only over the classified corpus**: "established for the surveyed corpus (N of 302 pages, M of ~906 columns)" or "still open," with the missing coverage named. No sentence in the report asserts uniqueness over pages not classified.
