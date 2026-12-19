@@ -1,5 +1,5 @@
 {
-  "count": 39,
+  "count": 40,
   "files": [
     {
       "path": "CHATGPT-GITHUB-ACCESS.md",
@@ -130,6 +130,11 @@
       "path": "reference/study-tracks.md",
       "bytes": 20128,
       "sha256": "98b5ef19c2d013e3c2a2e334974c636efa1d83800e05d090a693ecb786400128"
+    },
+    {
+      "path": "reference/vaticanus-1john5-inspection.md",
+      "bytes": 17425,
+      "sha256": "b691eb3270665885917cce9fd95a5ae1ab9733a431e1ff49860fbbd7aa9b486e"
     },
     {
       "path": "sources/README.md",
