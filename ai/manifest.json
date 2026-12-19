@@ -13,13 +13,13 @@
     },
     {
       "path": "CHATGPT-INSTRUCTIONS.md",
-      "bytes": 29227,
-      "sha256": "17984e28383330cca7155f3d6591cf9f0e292e229412ce30356eda6a57441c31"
+      "bytes": 34300,
+      "sha256": "45172d9f84d116d7571596c61b7752f7c0ab51ac2fe329346d4eca41c51a314c"
     },
     {
       "path": "CHATGPT-PROMPT.md",
-      "bytes": 13870,
-      "sha256": "755e053a55b56908ee594f366e78eda5671c4c1f86240db16a68b6d44fa3db43"
+      "bytes": 15239,
+      "sha256": "fca0830c1c6db1653b2da40591220031064c5ce2266fff4d654940802bb3964f"
     },
     {
       "path": "PROJECT-RULES.md",
