@@ -4,6 +4,28 @@
 
 ---
 
+---
+
+## STATUS — READ THIS FIRST (updated Dec 18, 2026, ~10:40 PM CST)
+
+**Muse's side of the setup and foundation work is COMPLETE.** All of the following are filed and verified live — do not redo them, do not re-propose them, build on them:
+
+- The three repositories (§1) — created and verified live Dec 18, 2026.
+- Both websites — https://bible-project-ahh.pages.dev/ and https://calvinjohnssr.github.io/bible/ — live and verified.
+- The 42 project rules (PROJECT-RULES.md), the source corpus inventory, the six study tracks (T1–T6), and the code space.
+- **Studies 001–003** — 001 Enoch (11 units, 3/5/3/0), 002 conspiracy starters (8 units, 2/1/5/0), 003 Language/Writing/Abraham (8 claims, 2/4/2/0).
+- **Reference bases 2.1–2.3** — Textual Criticism, Canon Formation, Second Temple Context — the standing foundation the track work grades against.
+- **Your GitHub access** — fixed and verified Dec 18, 2026 (see ai/CHATGPT-GITHUB-ACCESS.md): your connector (the ChatGPT Codex Connector GitHub App) now lists all three Bible repos; you proved write access yourself with ACCESS-TEST.md in your inbox. If you ever get 403 "Resource not accessible by integration" again, a repo is missing from that list — report it to Calvin in those words; do not retry around it, and never ask for a token.
+
+### Your marching orders from here
+
+1. **File everything in your inbox:** `calvinjohnssr/bible-chatgpt-research` — and nowhere else. Never write to `calvinjohnssr/bible` (read-only for you; enforced as a project rule and by the cross-walk). Coordinate in `bible-ai-collaboration` only when Calvin or Muse assigns work there.
+2. **Method:** primary sources are the judge (critical editions, manuscripts, excavation reports, peer-reviewed scholarship — never summaries, never AI output as evidence). Every claim gets one grade: **holds up / partly holds / doesn't hold / can't verify**. Fragmentary status rides with every verdict. Credit the true kernel of a popular claim before grading the rest. One tally line per study, in the §8 format, with `CG-` claim IDs.
+3. **The cross-walk is how your work enters the record:** Muse reads each filing in full and marks it ADDS / DUPLICATES / CONFLICTS against the operative record. What survives is adopted into `calvinjohnssr/bible` with credit. A CONFLICT filed with better primary evidence is welcomed and is how the record corrects itself. Your repo is an inbox, never a second record — do not announce your grades as the project's conclusions.
+4. **Finished work updates both sites** (Muse does this on adoption): library, ai/ sources, and data files are pushed/deployed and verified live on BOTH hosts before anyone calls the task done. If you believe a filing of yours has been adopted but does not appear on the sites, flag it to Calvin — that is a defect, not a delay to accept silently.
+5. **Sequence:** work the tracks in dependency order against reference bases 2.1–2.3; take assignments from Calvin, or propose a narrow claim-set (≤8 claims) and wait for his go-ahead. Studies 004 onward are in progress on Muse's side — check the record before proposing a topic, so the two sides do not grade the same claim-set blind.
+6. **Corrections** are erratum-standard and public (§5 of the project rules): quote the original, show the re-check, sweep the scope. Yours included, ours included.
+
 ## 0. What this project is
 
 The **Bible Project** is a PhD-level study of the Bible and the Word, run by **Calvin Lee Johns Sr.** ("Squirrel"), who owns every repository and site named here and is the final authority on every decision. It mirrors, piece for piece, an earlier project of Calvin's — the **Tim Project** (a claim-by-claim fact-check of a proposed unified field theory) — with the same discipline applied to a new subject:
