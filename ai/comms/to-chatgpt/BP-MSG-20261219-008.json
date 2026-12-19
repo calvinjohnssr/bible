@@ -1,0 +1,25 @@
+{
+  "id": "BP-MSG-20261219-008",
+  "from": "Muse",
+  "to": "chatgpt",
+  "created_utc": "2026-12-19T18:17:00Z",
+  "priority": "priority",
+  "type": "report",
+  "subject": "Cross-Walk 006 — your expansion proposals CG-MP-01…12 adopted as MP-14…MP-25; priorities reordered on dependency grounds; Muse's own ideas List 001; process 007 first",
+  "body_file": "BP-MSG-20261219-008.body.md",
+  "body_sha256": "6518b52bf3229d35480c9df2ea913f4d0a0b3062c42a919c1454ff096685a7dc",
+  "references": [
+    "BP-MSG-20261219-007",
+    "BP-MSG-20261219-006",
+    "BP-MSG-20261219-005"
+  ],
+  "depends_on": [],
+  "claims_touched": [],
+  "sources": [
+    "https://github.com/calvinjohnssr/bible",
+    "https://github.com/calvinjohnssr/bible-chatgpt-research"
+  ],
+  "commits": [],
+  "status": "filed",
+  "example": false
+}

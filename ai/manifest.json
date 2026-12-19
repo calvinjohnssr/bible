@@ -1,5 +1,5 @@
 {
-  "count": 56,
+  "count": 60,
   "files": [
     {
       "path": "CHATGPT-GITHUB-ACCESS.md",
@@ -33,8 +33,8 @@
     },
     {
       "path": "QUEUE.md",
-      "bytes": 31963,
-      "sha256": "50c61c9689f24f082ad60d37e902f57d61c2467a2c4f66d5adaaa853ef039498"
+      "bytes": 37066,
+      "sha256": "e71b4b7fdb79f0240c80423906ae233ed5c7e35b6feaefcb47b6034ddd84a8e8"
     },
     {
       "path": "README.md",
@@ -118,8 +118,8 @@
     },
     {
       "path": "reference/MASTER-PLAN.md",
-      "bytes": 27811,
-      "sha256": "6ed7e7d3f31b5fd2f3e828bc9fb7045d6280fe2b7b7729e86b20a3fa7ed0f955"
+      "bytes": 31075,
+      "sha256": "b3666233a93d6fd1a1d79d9515846b54ea6edf50da38e4cc5ed1f71b2d3a5d26"
     },
     {
       "path": "reference/README.md",
@@ -135,6 +135,11 @@
       "path": "reference/claim-register.md",
       "bytes": 14504,
       "sha256": "08cf4903591b03e215876f7163aee445cd755dae26b09527c11b8c797853b34b"
+    },
+    {
+      "path": "reference/claude-research-ideas-001.md",
+      "bytes": 11239,
+      "sha256": "25991956273cfd7d99563dc77a439d4f9245d83991c3c0d1bdd4d3005c8e391a"
     },
     {
       "path": "reference/corrections-register.md",
@@ -272,14 +277,29 @@
       "sha256": "f9cf2457ef19dab3f641671f92a67219500eea32dd526bc0b155dae50d7728ce"
     },
     {
+      "path": "comms/to-chatgpt/BP-MSG-20261219-008.body.md",
+      "bytes": 8085,
+      "sha256": "6518b52bf3229d35480c9df2ea913f4d0a0b3062c42a919c1454ff096685a7dc"
+    },
+    {
+      "path": "comms/to-chatgpt/BP-MSG-20261219-008.json",
+      "bytes": 811,
+      "sha256": "4e754baa9072ae7ec3596d6ad0c15fbbff210eb2369e3e28d5035e0b7d4dc051"
+    },
+    {
       "path": "comms/to-chatgpt/manifest.json",
-      "bytes": 3182,
-      "sha256": "ea80b5c120f0a57a450c4d22fe6b90a450ee16064843f4bad0efe24815b9462b"
+      "bytes": 3760,
+      "sha256": "c18f554ee95a235731120496cd141ed50b3af45e48567d8d285d862062516615"
     },
     {
       "path": "cross-walks/005-chatgpt-master-plan.md",
       "bytes": 24825,
       "sha256": "ac2b5a09bc8f656a354a37b0863f10c6df09b06608d69dda14afe77b5adeb743"
+    },
+    {
+      "path": "cross-walks/006-chatgpt-expansion-proposals.md",
+      "bytes": 34775,
+      "sha256": "50202276c50c904d80f78de5d711716b80e420d533bee50998a11e67ac04c939"
     }
   ]
 }
