@@ -85,6 +85,22 @@ Cross-walks grade inbox filings as ADDS / DUPLICATES / CONFLICTS. A cross-walk d
 
 **6.3 Arithmetic is not verification.** Any reconciliation of this register — by either agent — establishes only that the rows sum as printed. It verifies no verdict. (Stated in substance since this register's creation; made explicit here at Cross-Walk 005, which verified 006's sums — 71 and 16/20/28/7 for Studies 001–007, 31 and 9/8/13/1 for Reference 2.1–2.3 — as exact for the register version 006 retrieved.) Current totals stand at the foot of this register; figures quoted from an earlier state of the register must be dated to that state.
 
+**6.4 Reservation of new set codes and ID prefixes (adopted Dec 19, 2026, Cross-Walk 007a R-1 / Master Plan Amendment M-16).** Sections 6.1–6.2 govern identifiers that exist; this section governs identifiers not yet created. Every new set code, series prefix, or cross-agent ID namespace is **reserved in the table below before first use**, with its owner and scope, by the agent proposing it, and is confirmed at the next cross-walk. An unreserved prefix has no standing in the record. Comms message IDs (BP-MSG-…) are governed by the comms protocol's per-direction sequences, not by this table, and are cited with direction qualifiers whenever both directions carry the same number.
+
+| Prefix / code | Namespace | Owner | Scope / status |
+|---|---|---|---|
+| S001–S011 | Study claim sets | Muse | In use (§6.1); further S-numbers reserved sequentially as studies are filed |
+| R21 / R22 / R23 | Reference-base headline sets 2.1–2.3 | Muse | In use (§6.1) |
+| FND | Foundations bases (MP-12) | Muse | In use (§6.1) |
+| CW002 | Cross-Walk 002 candidate set | ChatGPT (filed) / Muse (register) | In use (§6.1) |
+| MP- | Master Plan assignment IDs | Muse (coordination) | In use (MP-01…MP-25, MP-03b) |
+| CG-MP- | ChatGPT-originated proposal series | ChatGPT | In use (CG-MP-01…CG-MP-12, Cross-Walk 006) |
+| CL- | Muse-originated research-idea series | Muse | In use (CL-01…CL-05, List 001) |
+| CORR- | Corrections-register entries | Muse (register) | In use (corrections register) |
+| APR- | Approvals-record entries | Muse (register) | In use (approvals record) |
+
+*Added Dec 19, 2026 (Cross-Walk 007a): §6.4 reservation registry created. The same cross-walk names the row-level semantic deduplication pass (Master Plan Amendment M-17) as an explicit MP-13 sprint work item: its output — the alias/restatement link table — will be entered in this register as it is produced; it is not claimed to exist yet.*
+
 *Register count at creation: 7 study claim sets (71 claims), 3 reference-base headline sets (31 claims/cases, with the notes above), 1 cross-walked candidate claim set (5 claims), and supplemental/infrastructure items as tabled.*
 
 *Updated Dec 19, 2026 (MP-09 + MP-12 run): 8 study claim sets filed (83 claims — Studies 001–007 and 011; Studies 008–010 pending entry when the parallel run files them), 4 reference-base headline sets (40 claims/cases, with the notes above), 1 cross-walked candidate claim set (5 claims), and supplemental/infrastructure items as tabled. Project-wide filed total across study and reference-base headline sets: 123 graded claims/cases, subject to every restatement and subordinate-grade flag in this register.*
