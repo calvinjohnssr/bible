@@ -1,5 +1,5 @@
 {
-  "count": 22,
+  "count": 23,
   "files": [
     {
       "path": "CHATGPT-GITHUB-ACCESS.md",
@@ -17,9 +17,14 @@
       "sha256": "c22ef78c225168e60f1c33b2c6a22ee698271c524f70accc61eba2a3e862d958"
     },
     {
-      "path": "CHATGPT-PROMPT.md",
+      "path": "CHATGPT-PROMPT-v1-20261218.md",
       "bytes": 13504,
       "sha256": "cd1064af72af8b279974aaa02f6b953e532f6b7ee41d9b35329042e71dc3bddf"
+    },
+    {
+      "path": "CHATGPT-PROMPT.md",
+      "bytes": 13766,
+      "sha256": "740d0435158205e4005e0e91ab387c25857f671e967ffbd9383800b7ba84302f"
     },
     {
       "path": "PROJECT-RULES.md",
