@@ -8,7 +8,7 @@ ChatGPT's GitHub integration returned **HTTP 403 — "Resource not accessible by
 
 ## What ChatGPT's connection actually is
 
-- **App:** "ChatGPT Codex Connector", developed by OpenAI, installed on Calvin's account **Dec 17, 2026** (installation settings: github.com/settings/installations/194354718).
+- **App:** "ChatGPT Codex Connector", developed by OpenAI, installed on Calvin's account **Dec 17, 2026** (installation settings: GitHub Settings → Installed GitHub Apps; the installation ID is held in Muse's private operations record, per APR-007).
 - **App permissions (set by OpenAI, not changeable by Calvin or Muse):** read — checks, commit statuses, metadata; read/write — actions, code (Contents), issues, pull requests, workflows.
 - **Repository access mode:** "Only select repositories."
 
@@ -32,7 +32,7 @@ A GitHub App installation grants the app's own permission levels on **every** se
 
 - Technically, the connector now has code read/write on every repository on its list, including `calvinjohnssr/bible`.
 - The rule that ChatGPT files **only** in `bible-chatgpt-research` (and coordinates in `bible-ai-collaboration`), and treats `bible` as read-only reference, is a **project rule** (CHATGPT-INSTRUCTIONS.md), enforced by discipline and by Muse's cross-walk — not by GitHub. A filing in the main repo would be reverted via the cross-walk and recorded.
-- Muse's own access is separate and narrower: a fine-grained personal access token for this project — "Muse bible" (bible only), Contents + Pages read/write, registered as the connection `custom.github-bible`. ChatGPT has no access to this token and should never ask for it or for any token of Calvin's.
+- Muse's own access is separate and narrower: a fine-grained personal access token scoped to this project alone (the `calvinjohnssr/bible` repo only), held by Muse as a dedicated project connection (its name, scopes, and expiry are in the private operations record, per APR-007). ChatGPT has no access to this token and should never ask for it or for any token of Calvin's.
 
 ## Verification procedure (the remaining step)
 

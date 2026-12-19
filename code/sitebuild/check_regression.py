@@ -1,0 +1,226 @@
+#!/usr/bin/env python3
+"""check_regression.py — D-23 publication regression checks (pre-publish).
+
+Runs the mechanically testable subset of the D-23 checklist against the
+built site tree, so a previously corrected condition cannot silently return:
+
+  1. Totals reconcile — the claim/corrections registers re-parse and
+     validate (build_data_json.py's own fail-loud validation), and the
+     on-disk data.json matches a fresh parse of the registers.
+  2. Tracks match — the track IDs and the planned/active split in the
+     generated data.json agree with reference/study-tracks.md.
+  3. Corrected terminology does not return — stale-phrase sweep over the
+     CURRENT-STATE presentation surfaces only (the four HTML pages +
+     data.json). The ai/ library is the archive: corrections and
+     cross-walks quote superseded wording by design (Rule 24) and are out
+     of scope; recent.json is a dated historical feed and is likewise out
+     of scope. Sweep list built from Cross-Walk 012's correction list.
+  4. Required pages exist.
+  5. Internal links resolve (delegates to check_links.py).
+  6. No credential-shaped strings in public artefacts — pattern sweep over
+     the site tree's text files, plus the specific CW012 regression (the
+     generated data.json must carry no "token" reference). On a match this
+     script prints the file, the pattern NAME, and the line number only —
+     never the matched text.
+  7. Both hosts serve the intended revision — NOT RUN here: that check
+     belongs to the publishing pass (Rule 38) and is reported SKIP.
+
+Scope honesty (Cross-Walk 014, adopting Design Review 003 §2): these checks
+cover the arithmetic, schema, and publication-consistency layers of
+validation. They do not and cannot establish SEMANTIC accuracy — that a
+verdict or a status is *right* remains the work of cross-walk review.
+
+Exit 0 = all run checks pass. Filed under MP-26 / Cross-Walk 014 (D-23).
+"""
+import importlib.util
+import json
+import os
+import re
+import subprocess
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+SITE = os.path.dirname(os.path.dirname(HERE))       # sitebuild -> code -> site/
+ROOT = os.path.dirname(SITE)                       # bible-project/
+RESULTS = []
+
+
+def report(name, status, detail=""):
+    RESULTS.append((name, status))
+    print(f"[{status}] {name}" + (f" — {detail}" if detail else ""))
+
+
+def load_generator():
+    spec = importlib.util.spec_from_file_location(
+        "build_data_json", os.path.join(HERE, "build_data_json.py"))
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+def check_totals():
+    name = "1. Totals reconcile (registers re-validate; data.json matches)"
+    try:
+        gen = load_generator()
+        claim_text = open(os.path.join(ROOT, "reference", "claim-register.md"),
+                          encoding="utf-8").read()
+        corr_text = open(os.path.join(ROOT, "reference", "corrections-register.md"),
+                         encoding="utf-8").read()
+        studies, reference, printed, corrected, ref_subtotal, restatements = \
+            gen.parse_claim_register(claim_text)
+        corrections = gen.parse_corrections(corr_text)
+    except SystemExit as e:
+        report(name, "FAIL", f"register validation failed (generator exit {e.code})")
+        return
+    except Exception as e:  # parse error of any other kind
+        report(name, "FAIL", f"register parse error: {e}")
+        return
+    data = json.load(open(os.path.join(SITE, "data.json"), encoding="utf-8"))
+    disk_sets = {c["set"] for c in data.get("claims", [])}
+    fresh_sets = {s["set"] for s in studies} | {r["set"] for r in reference}
+    disk_corr = {c["id"] for c in data.get("corrections", [])}
+    fresh_corr = {c["id"] for c in corrections}
+    totals = data.get("claim_totals", {})
+    ok = (disk_sets == fresh_sets and disk_corr == fresh_corr
+          and totals.get("studies_printed", {}).get("claims") == printed[0]
+          and totals.get("studies_corrected", {}).get("claims") == corrected[0]
+          and totals.get("reference_base_headline_sets", {}).get("claims") == ref_subtotal[0]
+          and totals.get("flagged_restatements_excluded") == restatements
+          and data.get("claims") and data.get("corrections"))
+    if ok:
+        report(name, "PASS",
+               f"{len(fresh_sets)} claim sets ({printed[0]} printed / {corrected[0]} corrected), "
+               f"reference {ref_subtotal[0]}, corrections {sorted(fresh_corr)}")
+    else:
+        report(name, "FAIL",
+               f"disk vs fresh parse differ: sets {sorted(disk_sets ^ fresh_sets)}, "
+               f"corrections {sorted(disk_corr ^ fresh_corr)}, totals {totals}")
+
+
+def check_tracks():
+    name = "2. Tracks match (data.json vs study-tracks.md)"
+    tracks_md = open(os.path.join(ROOT, "reference", "study-tracks.md"),
+                     encoding="utf-8").read()
+    md_ids = re.findall(r"^## (T\d)\.", tracks_md, re.M)
+    data = json.load(open(os.path.join(SITE, "data.json"), encoding="utf-8"))
+    data_ids = [t["id"] for t in data.get("tracks", [])]
+    planned = [t["id"] for t in data.get("tracks", [])
+               if t.get("status", "").startswith("planned")]
+    if md_ids == data_ids and planned == ["T3"]:
+        report(name, "PASS", f"tracks {data_ids}; planned split: {planned} only")
+    else:
+        report(name, "FAIL",
+               f"study-tracks.md {md_ids} vs data.json {data_ids}; planned {planned}")
+
+
+STALE_PHRASES = [
+    "19 claim",            # CW012: the founding-era ledger line
+    "ledger is empty",     # CW012: corrections page claim
+    "Empty at founding",   # CW012: docs.html ledger labels
+    "43 rules",            # CW012: superseded rules count (now 44)
+    "rules (43",           # CW012: ai.html variant
+    "The 43 rules",        # CW012: docs.html variant
+    "five study tracks",   # CW012: founding-era track count (now six, T1–T6)
+    "four study tracks",   # CW012: founding-era variant
+    '"claims": []',        # CW012: empty generated arrays
+    '"corrections": []',
+]
+SWEEP_FILES = ["index.html", "overview.html", "docs.html", "ai.html", "data.json"]
+
+
+def check_terminology():
+    name = "3. Corrected terminology does not return (presentation surfaces)"
+    hits = []
+    for rel in SWEEP_FILES:
+        text = open(os.path.join(SITE, rel), encoding="utf-8", errors="ignore").read()
+        for phrase in STALE_PHRASES:
+            if phrase in text:
+                hits.append(f"{rel}: {phrase!r}")
+    if hits:
+        report(name, "FAIL", "; ".join(hits))
+    else:
+        report(name, "PASS", f"{len(STALE_PHRASES)} phrases x {len(SWEEP_FILES)} surfaces, none found")
+
+
+REQUIRED = ["index.html", "overview.html", "docs.html", "ai.html", "theme.css",
+            "data.json", "recent.json", "ai/manifest.json", "ai/QUEUE.md",
+            "ai/reference/claim-register.md", "ai/reference/corrections-register.md",
+            "ai/reference/adversarial-challenge-register.md"]
+
+
+def check_pages():
+    name = "4. Required pages exist"
+    missing = [r for r in REQUIRED if not os.path.exists(os.path.join(SITE, r))]
+    if missing:
+        report(name, "FAIL", f"missing: {missing}")
+    else:
+        report(name, "PASS", f"{len(REQUIRED)} required paths present")
+
+
+def check_links():
+    name = "5. Internal links resolve (check_links.py)"
+    proc = subprocess.run([sys.executable, os.path.join(HERE, "check_links.py")],
+                          capture_output=True, text=True)
+    out = proc.stdout.strip()
+    if proc.returncode == 0:
+        report(name, "PASS", out)
+    else:
+        report(name, "FAIL", out)
+
+
+CRED_PATTERNS = {
+    "github-token (ghp_/gho_/ghu_/ghs_/ghr_)": re.compile(r"gh[opusr]_[A-Za-z0-9]{20,}"),
+    "github fine-grained PAT": re.compile(r"github_pat_[A-Za-z0-9_]{20,}"),
+    "aws access key": re.compile(r"AKIA[0-9A-Z]{16}"),
+    "private key block": re.compile(r"-----BEGIN [A-Z ]*PRIVATE KEY-----"),
+    "bearer token": re.compile(r"Bearer [A-Za-z0-9._\-]{20,}"),
+    "slack token": re.compile(r"xox[baprs]-[A-Za-z0-9-]{10,}"),
+}
+TEXT_EXTS = (".html", ".md", ".json", ".css", ".txt", ".csv", ".py")
+
+
+def check_credentials():
+    name = "6. No credential-shaped strings in public artefacts"
+    findings = []
+    for root, _, names in os.walk(SITE):
+        for n in names:
+            if not n.endswith(TEXT_EXTS):
+                continue
+            p = os.path.join(root, n)
+            rel = os.path.relpath(p, SITE)
+            for i, line in enumerate(open(p, encoding="utf-8", errors="ignore"), 1):
+                for label, pat in CRED_PATTERNS.items():
+                    if pat.search(line):
+                        # file + pattern name + line only; the matched
+                        # text is never printed.
+                        findings.append(f"{rel}:{i} [{label}]")
+    data_text = open(os.path.join(SITE, "data.json"), encoding="utf-8").read()
+    if "token" in data_text.lower():
+        findings.append("data.json [CW012 regression: 'token' reference present]")
+    if findings:
+        report(name, "FAIL", "; ".join(findings))
+    else:
+        report(name, "PASS",
+               f"{len(CRED_PATTERNS)} credential patterns swept over the site tree; "
+               "data.json carries no 'token' reference")
+
+
+def main():
+    print("D-23 PRE-PUBLISH REGRESSION CHECKS — mechanically testable subset")
+    print("(semantic accuracy is not machine-checkable; it stays with cross-walk review)\n")
+    check_totals()
+    check_tracks()
+    check_terminology()
+    check_pages()
+    check_links()
+    check_credentials()
+    report("7. Both hosts serve the intended revision", "SKIP",
+           "publishing-pass check under Rule 38; not runnable from the source tree")
+    failed = [n for n, s in RESULTS if s == "FAIL"]
+    print(f"\nSummary: {sum(1 for _, s in RESULTS if s == 'PASS')} PASS, "
+          f"{len(failed)} FAIL, {sum(1 for _, s in RESULTS if s == 'SKIP')} SKIP")
+    return 1 if failed else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

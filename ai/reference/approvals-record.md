@@ -8,7 +8,7 @@
 
 ## APR-001 — Project founding and infrastructure (Dec 18, 2026)
 
-- **Decision:** Calvin founded the Bible Project on the evening of Dec 18, 2026 (~20:07 CST) and authorized the build-out of its infrastructure: the three repositories (`calvinjohnssr/bible`, public operative record; `calvinjohnssr/bible-chatgpt-research`, ChatGPT inbox; `calvinjohnssr/bible-ai-collaboration`, private), both websites (Cloudflare Pages and GitHub Pages), and the project-scoped access tokens created for them (GitHub "Muse bible"; Cloudflare "Bible Project Pages" — each expiring Mar 18, 2027).
+- **Decision:** Calvin founded the Bible Project on the evening of Dec 18, 2026 (~20:07 CST) and authorized the build-out of its infrastructure: the three repositories (`calvinjohnssr/bible`, public operative record; `calvinjohnssr/bible-chatgpt-research`, ChatGPT inbox; `calvinjohnssr/bible-ai-collaboration`, private), both websites (Cloudflare Pages and GitHub Pages), and the project-scoped access tokens created for them (a GitHub token and a Cloudflare token, each scoped to this project alone; their names, scopes, and expiry stood in this entry until Dec 19, 2026 and are now held only in the local operations record, per APR-007).
 - **Scope:** infrastructure creation and operation under the project rules. It authorizes no claim grading by itself.
 - **Source:** Calvin's founding order in this project's chat, Dec 18, 2026.
 
@@ -47,6 +47,12 @@
   - **MP-12** — a standing pattern: each foundational reference study's embedded claim set is graded as that study is built, without a separate per-study approval. First executed: `reference/foundations-palaeography-codicology.md` (9 method claims, 3/4/2/0).
 - **Source:** Calvin's instruction in this project's chat, Dec 19, 2026, given in response to the Master Plan Session 1 report's item 15, which listed exactly these five.
 
+## APR-007 — Public operational metadata trimmed to a summary (Dec 19, 2026)
+
+- **Decision:** Calvin decided that the project's public files be trimmed to a public summary: credential names, exact scopes, expiry dates, connection names, and platform project/deployment IDs are removed from every public copy and held only in Muse's local operations record (`reference/operations-record-local.md` — never mirrored, never published). He gave the decision by options tap in this project's chat on Dec 19, 2026 (13:28 CST), choosing "Trim it to a public summary — remove names, scopes, expiry, and IDs" over keeping the metadata public, in response to Site Security & Design Audit 001's recommendation R-1.
+- **Scope:** public presentation only. Executed the same day in `ai/CHATGPT-INSTRUCTIONS.md`, `ai/CHATGPT-GITHUB-ACCESS.md`, and `ai/CHATGPT-PROMPT.md` (operative copies and their `site/ai/` mirrors, kept byte-identical), in APR-001's entry above, and in the audit file itself; the full detail was first preserved in the local operations record. **No credential was created, changed, rotated, or revoked** — access, scopes, and expiry are exactly as before; only their publication changed. **Stated plainly: the removed text remains in the public git history of `calvinjohnssr/bible`** (the trim removes it from current files and future publications; a history rewrite was not ordered and is out of scope).
+- **Source:** Calvin's options-tap decision in this project's chat, Dec 19, 2026, 13:28 CST.
+
 ---
 
 ## Standing notes
@@ -55,4 +61,4 @@
 2. **How this record grows.** A new Calvin decision affecting scope, grading, or governance is appended here as the next APR entry, dated, with its source, at the time it is executed — and the plan/queue approval columns are updated to cite it.
 3. **What this record is not.** It records decisions; it is not evidence for any scholarly claim, and no verdict in the claim register rests on it.
 
-*Approvals record created December 19, 2026 (Cross-Walk 005). Six entries: APR-001–APR-006.*
+*Approvals record created December 19, 2026 (Cross-Walk 005). Seven entries: APR-001–APR-007.*
