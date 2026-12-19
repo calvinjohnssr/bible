@@ -98,8 +98,11 @@ Cross-walks grade inbox filings as ADDS / DUPLICATES / CONFLICTS. A cross-walk d
 | CL- | Muse-originated research-idea series | Muse | In use (CL-01…CL-05, List 001) |
 | CORR- | Corrections-register entries | Muse (register) | In use (corrections register) |
 | APR- | Approvals-record entries | Muse (register) | In use (approvals record) |
+| CH- | Adversarial challenge entries (MP-22) | ChatGPT (files challenges) / Muse (maintains register) | Reserved Dec 19, 2026 (Cross-Walk 008) before first use; in use from CH-001 (`reference/adversarial-challenge-register.md`) |
 
 *Added Dec 19, 2026 (Cross-Walk 007a): §6.4 reservation registry created. The same cross-walk names the row-level semantic deduplication pass (Master Plan Amendment M-17) as an explicit MP-13 sprint work item: its output — the alias/restatement link table — will be entered in this register as it is produced; it is not claimed to exist yet.*
+
+*Added Dec 19, 2026 (Cross-Walk 008): the CH- prefix reserved in §6.4 above (per Amendment M-16, before first use) for MP-22 adversarial challenge entries; first entry CH-001 filed in `reference/adversarial-challenge-register.md`. The same cross-walk records ChatGPT's R-2 clarification, adopted as Master Plan Amendment M-22: the E0–E3 labels used across this register name evidence **types** with provenance fields, not a quality or reliability ranking — a claim's basis is the type(s) consulted and the question they answer, never a level cited as if higher were stronger.*
 
 *Register count at creation: 7 study claim sets (71 claims), 3 reference-base headline sets (31 claims/cases, with the notes above), 1 cross-walked candidate claim set (5 claims), and supplemental/infrastructure items as tabled.*
 
