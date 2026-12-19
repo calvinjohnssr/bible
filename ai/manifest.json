@@ -1,5 +1,5 @@
 {
-  "count": 21,
+  "count": 22,
   "files": [
     {
       "path": "CHATGPT-GITHUB-ACCESS.md",
@@ -55,6 +55,11 @@
       "path": "studies/005-jasher-lost-and-later.md",
       "bytes": 23051,
       "sha256": "289b86f7ffb13a7669add5ade3c52b2cd0cb12852117a45c058432e697266626"
+    },
+    {
+      "path": "studies/006-luke-22-43-44-dossier.md",
+      "bytes": 34406,
+      "sha256": "33c9630ea5875011b1326cfc807461b9c981485f0141aa70b56cf30e80a1aa12"
     },
     {
       "path": "studies/007-abraham-ur-dossier.md",
