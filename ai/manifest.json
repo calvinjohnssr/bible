@@ -1,5 +1,5 @@
 {
-  "count": 91,
+  "count": 94,
   "files": [
     {
       "path": "CHATGPT-GITHUB-ACCESS.md",
@@ -33,8 +33,8 @@
     },
     {
       "path": "QUEUE.md",
-      "bytes": 59582,
-      "sha256": "d4462904a8577997874c9092ff9db40815dc5939c34f0e7235aae50795d8bb3f"
+      "bytes": 63385,
+      "sha256": "7e2f4433ecd5ca73cd328388bd080cd1df1789b9cf3c0f3fa751c5c00522c1f8"
     },
     {
       "path": "README.md",
@@ -118,8 +118,8 @@
     },
     {
       "path": "reference/MASTER-PLAN.md",
-      "bytes": 55878,
-      "sha256": "00b29345a6816af25566e669545ce5595403ebf6213289b9b1277af318695589"
+      "bytes": 63597,
+      "sha256": "d82faf6f356fcf9320d471acfd4725c7ef93762753721c4ca6c5fe5842a9e935"
     },
     {
       "path": "reference/README.md",
@@ -128,8 +128,8 @@
     },
     {
       "path": "reference/adversarial-challenge-register.md",
-      "bytes": 15276,
-      "sha256": "b465243235692c6b02942e9d7aa0e4c114227bc5f3615efc7c27d407058e6414"
+      "bytes": 16332,
+      "sha256": "81cb018c6dc9b01e485680c51d743d940964f7ba8089edfb0634b72e8032b5ec"
     },
     {
       "path": "reference/approvals-record.md",
@@ -213,8 +213,8 @@
     },
     {
       "path": "reference/vaticanus-nt-layout-survey.md",
-      "bytes": 13475,
-      "sha256": "2d7d59b3df10d872471f0a0f9fc447c29db35f77535b6f7a86f723b091d07327"
+      "bytes": 14347,
+      "sha256": "3c8d49e734021064b230c89284ed124df7cbf92dd8cc79a687c730d9326ae058"
     },
     {
       "path": "reference/vaticanus-nt-survey-data.csv",
@@ -228,8 +228,8 @@
     },
     {
       "path": "reference/vaticanus-nt-survey-inkscreen.md",
-      "bytes": 4405,
-      "sha256": "df5f1b379eacf26a68351ed004210278c604d046e3f4aef50c36a6b6136dccca"
+      "bytes": 6038,
+      "sha256": "c35c49ccb50f7662a9a8bd069babae555fd9e64978cbbd45b1c4f504f3454c0f"
     },
     {
       "path": "reference/vaticanus-nt-survey-sample-manifest.md",
@@ -387,9 +387,19 @@
       "sha256": "9fd0b06fa193df0439c2b25a1158bfdf0f3b01c930b2d12052182ebbf019a19a"
     },
     {
+      "path": "comms/to-chatgpt/BP-MSG-20261219-018.body.md",
+      "bytes": 11197,
+      "sha256": "af251197e4b87ed4654fd99d10dc14ac504af7314dd1d0bfc2ed27857bcabf90"
+    },
+    {
+      "path": "comms/to-chatgpt/BP-MSG-20261219-018.json",
+      "bytes": 1866,
+      "sha256": "4dcb7a15c61bd957a681e3d9b742a3456e3ff9d3edac6dbc2d5259c31576407d"
+    },
+    {
       "path": "comms/to-chatgpt/manifest.json",
-      "bytes": 6869,
-      "sha256": "04741497e54099d290c0c9d0cafbbfb94e3ae1f931bc028140fe419811603f41"
+      "bytes": 7418,
+      "sha256": "c394c27077c774439e83794c7289b255a163f4be9c3b1649a958c4b9b4c3913c"
     },
     {
       "path": "cross-walks/005-chatgpt-master-plan.md",
@@ -435,6 +445,11 @@
       "path": "cross-walks/012-design-review-001.md",
       "bytes": 17953,
       "sha256": "3918cfec96a61cf2a5189cc99203181f5b34d775a9b670574b43fa97da600131"
+    },
+    {
+      "path": "cross-walks/013-design-review-002.md",
+      "bytes": 21663,
+      "sha256": "d498135d1ed4fa5b007953534dbfbd2460fe20422ee5338630ee90fc32bfb077"
     },
     {
       "path": "evidence-images/README.md",

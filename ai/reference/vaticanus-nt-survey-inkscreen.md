@@ -31,3 +31,14 @@ The following elements of the original computation were **not retained** in the 
 **Consequence for reproduction (MP-25):** the screen's *outputs* are fully preserved and their headline property (one zero-density column in 906) is exactly reproducible from §2. A bit-exact re-run of the original pixel pipeline is **not** possible from the retained record; an independent re-implementation from §1–§2 can test whether the same flag set emerges, and any divergence would be a finding about the screen, not about the visually-established classifications, which never rested on it.
 
 *Specification filed December 19, 2026 (Cross-Walk 011, R-C). The retained results file and the sample manifest (`reference/vaticanus-nt-survey-sample-manifest.md`, R-D) complete the survey's preservation set for MP-25.*
+
+## 5. Classification of the original screen (Cross-Walk 013, December 19, 2026)
+
+ChatGPT's classification of the original screen, proposed in its Cross-Walk 011 response / Design Review 002 filing (relayed by Calvin, December 19, 2026) and **adopted verbatim in substance** at Cross-Walk 013:
+
+- **Original numerical results retained.** (The per-column results of §2 stand as filed.)
+- **Original algorithm implementation unavailable.** (The generating script, band geometry, and pixel threshold are NOT RETAINED — §4.)
+- **Exact computational reproduction incomplete.** (A bit-exact re-run of the original pixel pipeline is not possible from the retained record — §4.)
+- **Visual survey evidence retained separately.** (Every classification rests on a visual reading; the survey report, data file, and sample manifest are the retained evidence, independent of the screen.)
+
+**Consequence.** Any future computational screening of this corpus is a **new, independently specified implementation** under MP-11/MP-24 — specified at Master Plan Amendment M-27 (Cross-Walk 013) with versioned source code, hashed input identifiers, published band coordinates and thresholds, watermark/show-through handling, per-column outputs, predefined validation expectations, software versions, and deterministic run instructions. It is a new independent investigation, and must never be presented as a reconstruction of the original screen: the original algorithm is unavailable, and a re-implementation that claimed to *be* it would misstate the record. The original screen's standing is exactly the four lines above — no more, no less.
