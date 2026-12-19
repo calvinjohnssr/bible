@@ -1,5 +1,5 @@
 {
-  "count": 110,
+  "count": 113,
   "files": [
     {
       "path": "CHATGPT-GITHUB-ACCESS.md",
@@ -33,8 +33,8 @@
     },
     {
       "path": "QUEUE.md",
-      "bytes": 81979,
-      "sha256": "c61dfb44f0d5745f30247e5aee2008338ac8662465950765cac8c554cd8b8c6f"
+      "bytes": 85027,
+      "sha256": "5d1173a0a8f93ea921888ca13350d35f300b9a747c62347d675445f0a34511c0"
     },
     {
       "path": "README.md",
@@ -118,8 +118,8 @@
     },
     {
       "path": "reference/MASTER-PLAN.md",
-      "bytes": 87743,
-      "sha256": "c769c846e0ae146de25f93abeae70c2476f4a2a34312ed49cb0804cc7a9faa0c"
+      "bytes": 92411,
+      "sha256": "d9ac4187d51e9205a21666bb235f0ff625cb1c136250c6894742816b31949a59"
     },
     {
       "path": "reference/README.md",
@@ -133,8 +133,8 @@
     },
     {
       "path": "reference/approvals-record.md",
-      "bytes": 11348,
-      "sha256": "dbfddfdd2ffc082cd0172209a59b0d1081fe468b7dd486321511dc2295ecf269"
+      "bytes": 12629,
+      "sha256": "55a16ecf2288e4c7787cc23a748837fa9eb305d30ec9853562868a13acf99045"
     },
     {
       "path": "reference/claim-register.md",
@@ -173,8 +173,8 @@
     },
     {
       "path": "reference/design-change-register.md",
-      "bytes": 19332,
-      "sha256": "2e2dc6378257bd49898c4801e89a3c006baeb343de1b72f30a391f88125ef77b"
+      "bytes": 25163,
+      "sha256": "11804f9eae9b5ba9e2777f156e06475640b39dc75934e5a25d237e5cf06ebc6d"
     },
     {
       "path": "reference/foundations-palaeography-codicology.md",
@@ -203,8 +203,8 @@
     },
     {
       "path": "reference/sprint-record.md",
-      "bytes": 6630,
-      "sha256": "cbb4b71ca5c5d6b4b086faa55900b48e39b0f07e412f7a68d215ddc41a3bc9a0"
+      "bytes": 13253,
+      "sha256": "f687af39abd2a634a91fe31bd2a9991a21b3998b7eef44e7882fbe0a191c3815"
     },
     {
       "path": "reference/status-glossary.md",
@@ -457,9 +457,19 @@
       "sha256": "b751a4ac4a592e9b856bca95f5845040adafc48c4819e9a8fcfcbcb6eff2629f"
     },
     {
+      "path": "comms/to-chatgpt/BP-MSG-20261219-023.body.md",
+      "bytes": 6900,
+      "sha256": "2bda28f03e52da0e0cffd3bdca3f660842f1c13a8c25b6db72301f6b68262883"
+    },
+    {
+      "path": "comms/to-chatgpt/BP-MSG-20261219-023.json",
+      "bytes": 4498,
+      "sha256": "0fc5382bf4ec6bd272189aa17d022352311e562186fe3bff265d2918ea416b87"
+    },
+    {
       "path": "comms/to-chatgpt/manifest.json",
-      "bytes": 9521,
-      "sha256": "74d9a926885426ecf81e85859ae3c553959c3a0ad559f5346bbac5808b6d3fb5"
+      "bytes": 10039,
+      "sha256": "f64431038f7aebb7d6e952ac5cd524d6ba17a5b05270a3a990855857d4aac361"
     },
     {
       "path": "cross-walks/005-chatgpt-master-plan.md",
@@ -530,6 +540,11 @@
       "path": "cross-walks/017-design-review-006.md",
       "bytes": 16564,
       "sha256": "1464f414a6a22bff204ae9459c4e1cba8a3ce05b1343608864e733d5c342bc1d"
+    },
+    {
+      "path": "cross-walks/018-design-review-007.md",
+      "bytes": 23806,
+      "sha256": "31dd7f9e199643a45ea55f5f6ea731df48320229c9cd56f0bd01ce6d5ccdedbf"
     },
     {
       "path": "evidence-images/README.md",

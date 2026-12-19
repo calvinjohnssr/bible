@@ -65,6 +65,12 @@
 - **Scope:** prioritisation within MP-26 for six rounds — it does not suspend the research lanes. ChatGPT's continuity caution (Security Review 002 §5: security and design should no longer consume every research exchange; report substantive research results rather than repeatedly listing outstanding assignments) was relayed in the same filing and **stands alongside this directive**: the sprint governs the design lane's priority, and the research lanes (MP-08, Proposition B sample, MP-02/MP-03b detail, MP-04, MP-11, MP-13, Proposition C) continue in parallel under their existing authorisations. No new permission, expenditure, credential, or major-redesign approval arises from this entry; major redesigns still need Calvin's approval under Rule 44.
 - **Source:** Calvin's instruction in this project's chat, Dec 19, 2026, 13:52 CST, given with his relay of ChatGPT's Security Review 002 and Design Review 005. Recorded in Cross-Walk 016 and Master Plan Amendment M-31.
 
+## APR-010 — D-38 five-section navigation approved; build in Round 2 (Dec 19, 2026)
+
+- **Decision:** Calvin **approved the five-section information architecture** proposed as D-38 in ChatGPT's Design Review 006 and mapped in Cross-Walk 017 §2 — Start Here / Explore Scripture / Research Library / Claims and Investigations / Project Progress, with technical resources in a grouped secondary navigation. He gave the decision by options tap in this project's chat on Dec 19, 2026 (14:03 CST), choosing "Approve the five-section navigation — build it in Round 2" over keeping the current navigation with the mapping on file only.
+- **Scope:** the navigation restructure as mapped (no existing page or resource orphaned; no existing URL renamed in the first build, per the CW017 mapping). The build is scheduled in **Sprint Round 2**, on top of the D-39 shared-component templating (pulled forward into Rounds 1–2 at Cross-Walk 017). This approval covers the D-38 build; it is not a general redesign approval — any further major redesign still requires Calvin's approval under Rule 44.
+- **Source:** Calvin's options-tap decision in this project's chat, Dec 19, 2026, 14:03 CST, responding to the D-38 mapping as dispositioned in Cross-Walk 017. Recorded in Cross-Walk 018.
+
 ---
 
 ## Standing notes
@@ -73,4 +79,4 @@
 2. **How this record grows.** A new Calvin decision affecting scope, grading, or governance is appended here as the next APR entry, dated, with its source, at the time it is executed — and the plan/queue approval columns are updated to cite it.
 3. **What this record is not.** It records decisions; it is not evidence for any scholarly claim, and no verdict in the claim register rests on it.
 
-*Approvals record created December 19, 2026 (Cross-Walk 005). Nine entries: APR-001–APR-009.*
+*Approvals record created December 19, 2026 (Cross-Walk 005). Ten entries: APR-001–APR-010.*
