@@ -119,9 +119,9 @@ This project studies the Bible and the literature around it the way the record a
 ---
 
 
-## T6. Language, Writing & the Abraham Connection (added Dec 18, 2026 — Tim Reynolds' proposal)
+## T6. Language, Writing & the Abraham Connection (added Dec 18, 2026 — a proposal shared by Calvin)
 
-**Origin:** Tim Reynolds' suggestion, shared by Calvin on the project's founding evening: trace the evolution of language and writing from Sumerian cuneiform — Sumer's fall, Abraham's Mesopotamian origin, the Semitic language family (Hebrew, Aramaic, Arabic), the history of the scripts, and the archaeology of Christianity's first three centuries. Adopted as a full track; its founding study (Study 003) grades Tim's specific claims and corrects the descent picture (cousinhood and borrowing, not descent from Sumerian).
+**Origin:** A suggestion shared by Calvin on the project's founding evening: trace the evolution of language and writing from Sumerian cuneiform — Sumer's fall, Abraham's Mesopotamian origin, the Semitic language family (Hebrew, Aramaic, Arabic), the history of the scripts, and the archaeology of Christianity's first three centuries. Adopted as a full track; its founding study (Study 003) grades the proposal's specific claims and corrects the descent picture (cousinhood and borrowing, not descent from Sumerian).
 
 **Scope:** origins of writing (Mesopotamia and Egypt); Sumerian (isolate; spoken death c. 2000 BCE, scholarly afterlife); Akkadian and the Semitic family tree; the alphabet's Egyptian-sign origin and the Phoenician → Hebrew/Aramaic → Arabic script lines; Ugaritic's cuneiform alphabet as the genuine cuneiform–West-Semitic contact point; Ur of the Chaldees and the Abraham traditions graded as geography/tradition (historicity: can't verify); scripture-languages of Judaism, Christianity, Islam as a history-of-religions question; early Christian archaeology and growth to legalisation (313) and establishment (380).
 

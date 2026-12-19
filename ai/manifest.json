@@ -1,35 +1,30 @@
 {
-  "count": 24,
+  "count": 23,
   "files": [
     {
       "path": "CHATGPT-GITHUB-ACCESS.md",
-      "bytes": 4822,
-      "sha256": "6a9883c7a001060d3c56532af0f51573ab0880a803d545a30b77ceddac0cc16b"
+      "bytes": 4493,
+      "sha256": "1c40c03d259c5ae733d6e9d999d793f5a10efb2cc5ef63d418cc38b8291341c8"
     },
     {
       "path": "CHATGPT-GITHUB-PROMPT.md",
-      "bytes": 5439,
-      "sha256": "ce2ee24ae9b38742fb018afe28c37b6be1d5879edd2ef7643e35ee854dc397cf"
+      "bytes": 5212,
+      "sha256": "0711b3a4ceb8fcbd1b728caa7c72e4652f9d84eb0072f4cbb65e1cccce4bca0f"
     },
     {
       "path": "CHATGPT-INSTRUCTIONS.md",
-      "bytes": 29955,
-      "sha256": "1aa73abfd8a7ed7294544a62cf4c5aca73d4d567accccf123ae994aa761d14b4"
-    },
-    {
-      "path": "CHATGPT-PROMPT-v1-20261218.md",
-      "bytes": 13504,
-      "sha256": "cd1064af72af8b279974aaa02f6b953e532f6b7ee41d9b35329042e71dc3bddf"
+      "bytes": 29227,
+      "sha256": "17984e28383330cca7155f3d6591cf9f0e292e229412ce30356eda6a57441c31"
     },
     {
       "path": "CHATGPT-PROMPT.md",
-      "bytes": 13945,
-      "sha256": "7772e845c980509cce2d412f3be79085806611608923ad5ba61ce137c4547df2"
+      "bytes": 13870,
+      "sha256": "755e053a55b56908ee594f366e78eda5671c4c1f86240db16a68b6d44fa3db43"
     },
     {
       "path": "PROJECT-RULES.md",
-      "bytes": 20280,
-      "sha256": "7ad909a03e634d62b0676fdf3c797b43c61b7e1c8f027f6c10462f403cf6b143"
+      "bytes": 20134,
+      "sha256": "6f1568261f0cd4caabd64c0e2f33141c8f8642cc3177385c648ebfec069960f9"
     },
     {
       "path": "README.md",
@@ -48,8 +43,8 @@
     },
     {
       "path": "studies/003-language-writing-abraham.md",
-      "bytes": 11639,
-      "sha256": "ca70c1d07c35a109c314f30091bf345f1322b7dbda7319600aecd079a44bf619"
+      "bytes": 11679,
+      "sha256": "cbd0295c181f3fa1b2200f8d3a696c50714d10801b019aee396da1472d54e4e4"
     },
     {
       "path": "studies/004-jubilees-and-the-canon.md",
@@ -98,8 +93,8 @@
     },
     {
       "path": "reference/crosswalk-001-chatgpt-worker-infrastructure.md",
-      "bytes": 5402,
-      "sha256": "2ee0de435e4371d64ddd9128af470c5b7fb75654fb86d122dcba46d82f428ef5"
+      "bytes": 5382,
+      "sha256": "3f92f39ea1e0c490939ca367f361cabffc56aeec14273948ccfa62e0526f8924"
     },
     {
       "path": "reference/source-corpus-inventory.md",
@@ -108,8 +103,8 @@
     },
     {
       "path": "reference/study-tracks.md",
-      "bytes": 20127,
-      "sha256": "09078f62a269c90c52f823f5a758689d4e778b6add2cf44a27348e996bc16ea3"
+      "bytes": 20128,
+      "sha256": "98b5ef19c2d013e3c2a2e334974c636efa1d83800e05d090a693ecb786400128"
     },
     {
       "path": "sources/README.md",

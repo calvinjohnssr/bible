@@ -16,10 +16,9 @@
       "Calvin Lee Johns Sr.",
       "Muse"
     ],
-    "modelled_on": "The Tim Project (structure and discipline; no content carried over)",
     "name": "The Bible Project",
     "queue_file": "QUEUE.md (project record)",
-    "rules_file": "PROJECT-RULES.md (project record; 42 rules, sections A-H)",
+    "rules_file": "PROJECT-RULES.md (project record; 43 rules, sections A-H)",
     "standing_verdict": null,
     "standing_verdict_note": "No standing conclusion is claimed yet. First grades: Study 001 (1 Enoch) 11 units 3/5/3/0; Study 002 (conspiracy starters) 8 units 2/1/5/0 (hold/partly/don't/can't verify).",
     "status": "live \u2014 repos + both sites verified 2026-12-18; Studies 001\u2013003 + reference base 2.1\u20132.3 filed",
@@ -44,7 +43,6 @@
   ],
   "repos": [
     {
-      "mirrors": "calvinjohnssr/tim-project (public)",
       "name": "bible",
       "role": "main-public-record",
       "status": "verified-live 2026-12-18 20:21-20:22 CST",
@@ -52,7 +50,6 @@
       "visibility": "public"
     },
     {
-      "mirrors": "calvinjohnssr/tim-project-chatgpt-research (public)",
       "name": "bible-chatgpt-research",
       "note": "Inbox, not a second record. Nothing enters the operative record from here except through a filed cross-walk (ADDS / DUPLICATES / CONFLICTS).",
       "role": "chatgpt-research-inbox",
@@ -61,7 +58,6 @@
       "visibility": "public"
     },
     {
-      "mirrors": "calvinjohnssr/tim-project-ai-collaboration (private)",
       "name": "bible-ai-collaboration",
       "note": "Instructions, drafts, work in progress. Nothing is operative because it is there.",
       "role": "private-ai-working",
@@ -73,14 +69,12 @@
   "sites": [
     {
       "host": "cloudflare-pages",
-      "mirrors": "https://tim-project.pages.dev/",
       "status": "VERIFIED LIVE 2026-12-18 \u2014 project bible-project created via Cloudflare API, deployments b7751105 + baff66f2 success, home/ai/docs/data fetched fresh",
       "url": "https://bible-project-ahh.pages.dev/"
     },
     {
       "host": "github-pages",
-      "mirrors": "https://calvinjohnssr.github.io/tim-project/",
-      "status": "VERIFIED LIVE 2026-12-18 \u2014 token 'Muse bible' scoped to calvinjohnssr/bible only (Contents + Pages RW, expires Mar 18 2027); site source pushed (commit a9a5331, 34 files); Pages enabled via repo Settings (API create refused for fine-grained tokens, same as Tim); build status: built; homepage fetched and verified",
+      "status": "VERIFIED LIVE 2026-12-18 \u2014 token 'Muse bible' scoped to calvinjohnssr/bible only (Contents + Pages RW, expires Mar 18 2027); site source pushed (commit a9a5331, 34 files); Pages enabled via repo Settings (API create refused for fine-grained tokens); build status: built; homepage fetched and verified",
       "url": "https://calvinjohnssr.github.io/bible/"
     }
   ],

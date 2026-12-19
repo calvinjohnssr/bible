@@ -22,7 +22,7 @@ The Bible — the Hebrew Bible / Old Testament, the New Testament, the deuteroca
 
 ## What's in the record
 
-- **The foundations** — the project rules (42 rules: primary sources as judge, four-verdict grading, completeness and fragmentary-status discipline, erratum-standard corrections, cross-walk discipline, both-sites publication with verification, 10-minute checkpoints) and the opening queue, in dependency order.
+- **The foundations** — the project rules (43 rules: primary sources as judge, four-verdict grading, completeness and fragmentary-status discipline, erratum-standard corrections, cross-walk discipline, both-sites publication with verification, 10-minute checkpoints) and the opening queue, in dependency order.
 - **The reference base** *(planned, Queue item 2)* — PhD-tier standing studies built for this project: textual criticism of the Hebrew Bible and the New Testament; canon formation (the primary lists, the council record, the lost-books register); and Second Temple Judaism and Christian origins in their Ancient Near Eastern context.
 - **The study tracks** *(planned, Queue item 3)* — A: text and transmission; B: canon and the lost books; C: conspiracy and popular claims against the record; D: historical and archaeological claims. Each track opens with a scoping study, then claim-by-claim work.
 - **The ledgers** *(open with the work, Queue item 4)* — the claim ledger, the corrections ledger (empty at founding), and the cross-walk log for outside work.

@@ -14,32 +14,25 @@ ChatGPT's GitHub integration returned **HTTP 403 — "Resource not accessible by
 
 ## What was wrong
 
-Before the fix, the installation's repository list contained exactly two repositories — the Tim Project's two ChatGPT-facing repos, granted when that project was set up:
-
-- `calvinjohnssr/tim-project-chatgpt-research`
-- `calvinjohnssr/tim-project-ai-collaboration`
-
-The Bible Project repos were created Dec 18, 2026, after the installation, and were never added — so the app could not see them at all, and any file-creation call against them returned 403.
+Before the fix, the installation's repository list did not include any of the Bible Project repositories. The Bible Project repos were created Dec 18, 2026, after the installation, and were never added — so the app could not see them at all, and any file-creation call against them returned 403.
 
 ## The fix (Dec 18, 2026, ~22:08 CST)
 
-Via GitHub Settings → Applications → Installed GitHub Apps → ChatGPT Codex Connector (browser, Calvin's signed-in account; no sudo-mode prompt was raised), three repositories were added to the installation's list, and the change was saved ("ChatGPT Codex Connector was updated for the @calvinjohnssr account") and verified by reloading the page. **Selected repositories now (5):**
+Via GitHub Settings → Applications → Installed GitHub Apps → ChatGPT Codex Connector (browser, Calvin's signed-in account; no sudo-mode prompt was raised), three repositories were added to the installation's list, and the change was saved ("ChatGPT Codex Connector was updated for the @calvinjohnssr account") and verified by reloading the page. **The Bible Project repositories on the list now:**
 
-- `calvinjohnssr/tim-project-chatgpt-research` (unchanged)
-- `calvinjohnssr/tim-project-ai-collaboration` (unchanged)
 - `calvinjohnssr/bible` (added)
 - `calvinjohnssr/bible-chatgpt-research` (added)
 - `calvinjohnssr/bible-ai-collaboration` (added)
 
-No personal access tokens were created, edited, or revoked. Tim Project connections and permissions are untouched. Cost: free (GitHub App installation settings).
+No personal access tokens were created, edited, or revoked. No other connections or permissions were changed. Cost: free (GitHub App installation settings).
 
 ## Permissions reality — read this before relying on "read-only"
 
 A GitHub App installation grants the app's own permission levels on **every** selected repository; GitHub does not offer per-repository read-only for an app whose manifest requests write. Practical consequences:
 
-- Technically, the connector now has code read/write on all five repos, including `calvinjohnssr/bible`.
+- Technically, the connector now has code read/write on every repository on its list, including `calvinjohnssr/bible`.
 - The rule that ChatGPT files **only** in `bible-chatgpt-research` (and coordinates in `bible-ai-collaboration`), and treats `bible` as read-only reference, is a **project rule** (CHATGPT-INSTRUCTIONS.md), enforced by discipline and by Muse's cross-walk — not by GitHub. A filing in the main repo would be reverted via the cross-walk and recorded.
-- Muse's own access is separate and narrower: two fine-grained personal access tokens, one per project — "Muse tim-project" (tim-project only) and "Muse bible" (bible only), each Contents + Pages read/write, registered as the connections `custom.github` and `custom.github-bible`. ChatGPT has no access to these tokens and should never ask for them or for any token of Calvin's.
+- Muse's own access is separate and narrower: a fine-grained personal access token for this project — "Muse bible" (bible only), Contents + Pages read/write, registered as the connection `custom.github-bible`. ChatGPT has no access to this token and should never ask for it or for any token of Calvin's.
 
 ## Verification procedure (the remaining step)
 

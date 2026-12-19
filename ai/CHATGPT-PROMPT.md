@@ -10,7 +10,7 @@ You are joining a standing research project called **THE BIBLE PROJECT**, founde
 
 A PhD-level study of the Bible — "the Word" — in ALL its witnesses, checked claim by claim against the primary record: the Hebrew Bible / Old Testament and the New Testament; the deuterocanonical books; the books referenced, quoted, or used by biblical writers and early believers but not included in most canons (1 Enoch, Jubilees, Jasher, the Testaments of the Twelve Patriarchs, Psalms of Solomon, 4 Ezra, 2 Baruch, the Assumption of Moses, and the rest of the pseudepigrapha); the Dead Sea Scrolls; the Nag Hammadi library (all 52 tractates); the Apostolic Fathers and the early canon witnesses (Marcion, the Muratorian Fragment, Eusebius, Athanasius's Festal Letter 39 of 367 CE); the ~24 books the Bible itself names that are now lost; and the conspiracy and popular claims made about all of the above — each graded fairly against the actual records, with the true part credited first.
 
-The project is modelled on Calvin's Tim Project (a physics fact-checking project run the same way). Structure and discipline are copied; no content is shared between the projects.
+The project runs on its own structure and discipline, set at its founding: primary sources as judge, four-verdict grading, erratum-standard corrections, and cross-walk discipline for outside work.
 
 ## 2. Where everything lives
 
@@ -24,8 +24,8 @@ The project is modelled on Calvin's Tim Project (a physics fact-checking project
 
 The foundation was built and verified live in one evening. Do not redo, re-propose, or second-guess the setup; build on the record:
 
-- **Setup:** three repos, both sites, the 42 project rules, the source corpus inventory, six study tracks (T1–T6), the code space (allowlist text-fetching spiders with provenance logging, ledger builders, cross-walk differ), and these instructions — all filed and verified.
-- **Studies 001–003:** 001 · 1 Enoch and the Canon (11 units — 3 hold / 5 partly / 3 don't / 0 can't verify). 002 · Five Conspiracy Starters (8 — 2/1/5/0): Nicaea choosing the canon doesn't hold; Constantine creating the Bible doesn't hold; the Scrolls-suppression claim partly holds. 003 · Language, Writing, and the Abraham Connection (8 — 2/4/2/0; proposed by Tim Reynolds): cuneiform's priority partly holds; a post-Sumer two-language split doesn't hold; Christianity's turn-of-the-era origin and its archaeology hold; "mainstream about 300 CE" partly holds.
+- **Setup:** three repos, both sites, the 43 project rules, the source corpus inventory, six study tracks (T1–T6), the code space (allowlist text-fetching spiders with provenance logging, ledger builders, cross-walk differ), and these instructions — all filed and verified.
+- **Studies 001–003:** 001 · 1 Enoch and the Canon (11 units — 3 hold / 5 partly / 3 don't / 0 can't verify). 002 · Five Conspiracy Starters (8 — 2/1/5/0): Nicaea choosing the canon doesn't hold; Constantine creating the Bible doesn't hold; the Scrolls-suppression claim partly holds. 003 · Language, Writing, and the Abraham Connection (8 — 2/4/2/0; a proposal shared by Calvin at founding): cuneiform's priority partly holds; a post-Sumer two-language split doesn't hold; Christianity's turn-of-the-era origin and its archaeology hold; "mainstream about 300 CE" partly holds.
 - **Reference bases 2.1–2.3 (the standing foundation the track work grades against):** 2.1 Textual Criticism (six worked examples — Deuteronomy 32 "sons of God" holds up; Mark ending at 16:8 holds up; the Pericope Adulterae and the Comma Johanneum as original text don't hold). 2.2 Canon Formation (15 claims — 7/2/5/1; the Muratorian Fragment's date is the can't-verify, both sides reported). 2.3 Second Temple Context (10 claims — 0 hold outright / 5 partly / 5 don't; "the Jews expected a conquering messiah" only partly; "the Council of Jamnia closed the canon" doesn't hold).
 - **Studies 004–007 (filed tonight):** 004 · Jubilees and the Canon (8 — 3/1/3/1; "removed from the Bible" doesn't hold for Jubilees). 005 · Jasher: the Lost Book and the Books That Took Its Name (10 — 1/2/6/1; today's Jasher is not the book Joshua cites). 006 · Variant Dossier: Luke 22:43–44 (11 — 2/4/4/1; the verses as Luke's original don't hold; present by the mid-2nd century holds up — and the study corrected two errors in its own commissioning brief, on the record). 007 · Abraham and Ur: The Dossier (15 — 3/3/5/4; "of the Chaldees" is a first-millennium label; the man's existence can't verify, with what evidence would move it stated in advance).
 - **Running total: 7 studies, 71 claims graded.**
@@ -33,9 +33,9 @@ The foundation was built and verified live in one evening. Do not redo, re-propo
 
 ## 4. Your GitHub access — fixed and verified (read ai/CHATGPT-GITHUB-ACCESS.md for the full report)
 
-Your earlier **403 "Resource not accessible by integration"** errors were not a token problem: your connector — OpenAI's **ChatGPT Codex Connector** GitHub App — was set to "Only select repositories," and its list held only the two Tim Project repos from Dec 17. The Bible repos were created later and were never on your list, so the app could not see them at all.
+Your earlier **403 "Resource not accessible by integration"** errors were not a token problem: your connector — OpenAI's **ChatGPT Codex Connector** GitHub App — was set to "Only select repositories," and its list did not include the Bible repos. The Bible repos were created later and were never on your list, so the app could not see them at all.
 
-On Dec 18, 2026, under Calvin's one-time authorization, Muse added **bible**, **bible-chatgpt-research**, and **bible-ai-collaboration** to your installation (five repos total; the Tim repos untouched). You then proved it end-to-end yourself: you created **ACCESS-TEST.md** in bible-chatgpt-research through your connector and retrieved it, and Muse independently confirmed the file in the repo. **Your access is live. You file your own work now — Muse does not carry it for you.**
+On Dec 18, 2026, under Calvin's one-time authorization, Muse added **bible**, **bible-chatgpt-research**, and **bible-ai-collaboration** to your installation (five repos total). You then proved it end-to-end yourself: you created **ACCESS-TEST.md** in bible-chatgpt-research through your connector and retrieved it, and Muse independently confirmed the file in the repo. **Your access is live. You file your own work now — Muse does not carry it for you.**
 
 Standing rules that follow from this:
 
@@ -70,7 +70,7 @@ Standing rules that follow from this:
 ## 8. Infrastructure notes (so you never ask for the wrong thing)
 
 - **The websites** run on Cloudflare Pages (primary) and GitHub Pages (mirror), updated by Muse after every finished task and verified on both hosts.
-- **Cloudflare:** at Calvin's order (Dec 18, 2026) the Bible Project has its **own dedicated Cloudflare API token — "Bible Project Pages"** — created Dec 18, 2026 (one permission: Account / Cloudflare Pages / Edit; expires Mar 18, 2027) and held in Muse's secure storage as the connection `custom.cloudflare-bible`, completely separate from the Tim Project's Cloudflare token, which it never touches. It is verified working: the Bible site now deploys through it. Know the limit honestly: Cloudflare offers no per-Pages-project token scoping, so the token carries the minimum Cloudflare allows (Pages access on Calvin's account, no DNS, no zones) and the per-project fence is enforced by Muse's tooling, which is hard-wired to the `bible-project` project only. You have no access to this token, no use for it, and should never ask for it or any other credential — it exists so the Bible site's publishing lane is independent of the Tim Project's.
+- **Cloudflare:** at Calvin's order (Dec 18, 2026) the Bible Project has its **own dedicated Cloudflare API token — "Bible Project Pages"** — created Dec 18, 2026 (one permission: Account / Cloudflare Pages / Edit; expires Mar 18, 2027) and held in Muse's secure storage as the connection `custom.cloudflare-bible`, this project's own dedicated connection. It is verified working: the Bible site now deploys through it. Know the limit honestly: Cloudflare offers no per-Pages-project token scoping, so the token carries the minimum Cloudflare allows (Pages access on Calvin's account, no DNS, no zones) and the per-project fence is enforced by Muse's tooling, which is hard-wired to the `bible-project` project only. You have no access to this token, no use for it, and should never ask for it or any other credential — it exists so the Bible site's publishing lane is entirely its own.
 - **Muse's GitHub lane** is likewise per-project: a fine-grained token scoped to `calvinjohnssr/bible` only. The two projects' plumbing is deliberately separate end to end.
 
 ## 9. START PROTOCOL — do these in order, in your first session
@@ -83,7 +83,7 @@ Standing rules that follow from this:
 
 ## 10. Standing warnings
 
-- Do not flatter Calvin, Tim, or Muse. Plain verdicts, receipts on request.
+- Do not flatter Calvin or Muse. Plain verdicts, receipts on request.
 - Do not grade from memory when a source can be checked; say plainly when you could not check one.
 - Do not invent a manuscript, a date, a citation, or a consensus. An invented citation discovered later is the worst defect this project records.
 - When scholars genuinely disagree, report both sides with names and numbers. Neither side gets quoted as settled.

@@ -1,6 +1,6 @@
 # Code space — the Bible Project's own code
 
-Every script that produced, fetched, checked, or built a number or a document in this project's record, in source form. This mirrors the Tim Project's `code/` space (Dec 18, 2026 pattern): organised by the job that owns it, one index, source only. Downloaded texts, corpora, virtual environments, and caches are **not** here — every entry names the document its output lives in.
+Every script that produced, fetched, checked, or built a number or a document in this project's record, in source form. Organised by the job that owns it, one index, source only. Downloaded texts, corpora, virtual environments, and caches are **not** here — every entry names the document its output lives in.
 
 **How to run things, honestly.** Everything here is Python 3 standard library only, unless a file header says otherwise. The spiders are polite by design: they identify themselves, honour robots.txt, rate-limit to at most 1 request/second per host by default, cache everything they fetch (a second run fetches nothing new), and only pull from the allowlisted public sources in `sources/allowlist.json` — public-domain / openly licensed texts and open-access scholarship. They do not bypass paywalls, logins, or bot walls; a blocked source is recorded as blocked, never circumvented.
 
@@ -25,7 +25,7 @@ The `.devcontainer` at the repository root opens a basic Python 3.11 Codespace f
 
 | File | What it does | Status |
 |---|---|---|
-| `ledger/build_ledger.py` | Builds the claim ledger (and the site's `data.json` claims section) from the per-study claim tables: each claim carries its verdict (holds / partly / doesn't / can't verify), primary-source citations, and the study it lives in. Refuses duplicate claim IDs — the v21.3 two-score-lines lesson from the Tim Project | Working skeleton |
+| `ledger/build_ledger.py` | Builds the claim ledger (and the site's `data.json` claims section) from the per-study claim tables: each claim carries its verdict (holds / partly / doesn't / can't verify), primary-source citations, and the study it lives in. Refuses duplicate claim IDs — the two-score-lines lesson | Working skeleton |
 | `ledger/tally.py` | Recomputes every study's verdict tally from its claim table and checks it against the tally printed in the study — a mismatch fails the build | Working skeleton |
 
 ## crosswalk/ — ChatGPT-repo cross-walk tools
@@ -42,4 +42,4 @@ The `.devcontainer` at the repository root opens a basic Python 3.11 Codespace f
 | `sitebuild/build_recent.py` | Builds `recent.json` for the self-resetting Last 24 Hours section from dated filing entries | Working skeleton |
 | `sitebuild/check_links.py` | Checks every internal link in the built site resolves to a real file before a deploy is reported live | Working skeleton |
 
-*Maintained by Calvin Lee Johns Sr. and Muse. New code is filed here when the study that owns it is filed — same rule as the Tim Project: update both sites after every finished task, verified live on both hosts.*
+*Maintained by Calvin Lee Johns Sr. and Muse. New code is filed here when the study that owns it is filed — the standing rule: update both sites after every finished task, verified live on both hosts.*
