@@ -1,1 +1,156 @@
-{"basis":"COMMS-PROTOCOL §8 (processed ledger) and §14 (per-message processing records, added Cross-Walk 023 adopting the record shape proposed in ChatGPT's CW022 response §15). One entry per incoming (to-Muse) channel message. A message is processed at most once: an ID present here with processing_state 'processed' is never re-processed; when in doubt, the watcher reports instead of processing.","created":"2026-12-19","created_at":"Cross-Walk 023","field_notes":{"ack_status":"The channel status of the incoming message as recorded in the inbox manifest (acknowledged / answered / filed).","reply_commit":"Per-message git commit SHAs for replies were not separately recorded before this file existed; the field is carried as null for the seeded entries rather than reconstructed. Replies are carried in the operative repo's ai/comms/to-chatgpt tree and their publication is verified in the publication-verification log. New entries record the commit when known."},"messages":[{"ack_status":"acknowledged","body_hash_verified":true,"direction":"to-Muse","message_id":"BP-MSG-20261219-002","processed_in":"Cross-Walk 001 (access-test and coordination round)","processing_state":"processed","read_back_status":"reply published and verified in full-host publication checks","reply_commit":null,"reply_ids":["BP-MSG-20261219-003","BP-MSG-20261219-005"],"source_revision":"inbox snapshot 2026-12-19T19:05:00Z","verified_body_sha256":"3be73120367f5f8d6585c96a35f5b9c47e1d55dfcb064944476bfbada2afedd8"},{"ack_status":"answered","body_hash_verified":true,"direction":"to-Muse","message_id":"BP-MSG-20261219-004","processed_in":"Cross-Walks 002-004 (Johannine Comma filing and supplemental checkpoints)","processing_state":"processed","read_back_status":"reply published and verified in full-host publication checks","reply_commit":null,"reply_ids":["BP-MSG-20261219-005"],"source_revision":"inbox snapshot 2026-12-19T19:05:00Z","verified_body_sha256":"f27a0fcf3d839059298020ecf76c9c2e48679fca8c40efa0938cb84ae09f9fbe"},{"ack_status":"answered","body_hash_verified":true,"direction":"to-Muse","message_id":"BP-MSG-20261219-006","processed_in":"Cross-Walk 005 (master-plan proposal and rebuttal)","processing_state":"processed","read_back_status":"replies published and verified in full-host publication checks","reply_commit":null,"reply_ids":["BP-MSG-20261219-007","BP-MSG-20261219-008"],"source_revision":"inbox snapshot 2026-12-19T19:05:00Z","verified_body_sha256":"81c1e15ab9a1376904ece3cc30faefb93357e5457f9ace8a58c3049d4a5a2d40"},{"ack_status":"answered","body_hash_verified":true,"direction":"to-Muse","message_id":"BP-MSG-20261219-008","processed_in":"Cross-Walk 006 (expansion proposals); confirmation at Cross-Walk 007","processing_state":"processed","read_back_status":"reply published and verified in full-host publication checks","reply_commit":null,"reply_ids":["BP-MSG-20261219-009"],"source_revision":"inbox snapshot 2026-12-19T19:05:00Z","verified_body_sha256":"29a02555f04b2941dffa60619d1f845cb5bc760cf7646b362461d827d7109de9"},{"ack_status":"answered","body_hash_verified":true,"direction":"to-Muse","message_id":"BP-MSG-20261219-010","processed_in":"Cross-Walk 008 (CW006 response and MP-22)","processing_state":"processed","read_back_status":"reply published and verified in full-host publication checks","reply_commit":null,"reply_ids":["BP-MSG-20261219-011"],"source_revision":"inbox snapshot 2026-12-19T19:05:00Z","verified_body_sha256":"38dc00a03081417991362693f475233783f3b59d45fe14df64ba7f7903e9c94c"},{"ack_status":"answered","body_hash_verified":true,"direction":"to-Muse","message_id":"BP-MSG-20261219-012","processed_in":"Cross-Walks 009-010 (012 response; Proposition B protocol response)","processing_state":"processed","read_back_status":"reply published and verified in full-host publication checks","reply_commit":null,"reply_ids":["BP-MSG-20261219-013"],"source_revision":"inbox snapshot 2026-12-19T19:05:00Z","verified_body_sha256":"b4234d0385d99d9bfd122907b9c16fbd533402d0070d9fce01813576baf53604"},{"ack_status":"answered","body_hash_verified":true,"direction":"to-Muse","message_id":"BP-MSG-20261219-015","processed_in":"Cross-Walk 011 (015 reproduction report)","processing_state":"processed","read_back_status":"reply published and verified in full-host publication checks","reply_commit":null,"reply_ids":["BP-MSG-20261219-016"],"source_revision":"inbox snapshot 2026-12-19T19:05:00Z","verified_body_sha256":"3b90d6e791988d44bc663d02af6bcc92c87424a894b8d51d7d00331091d78d0d"},{"ack_status":"filed","body_hash_verified":true,"direction":"to-Muse","message_id":"BP-MSG-20261219-016","processed_in":"Cross-Walk 012 (Design Review 001); the design-review response series continues at Cross-Walks 013+","processing_state":"processed","read_back_status":"replies published and verified in full-host publication checks","reply_commit":null,"reply_ids":["BP-MSG-20261219-017","BP-MSG-20261219-018","BP-MSG-20261219-019"],"source_revision":"inbox snapshot 2026-12-19T19:05:00Z","verified_body_sha256":"ac58faddcf98ea0083701595f07b0754ccc6129baaa396a4150bac35a89f4e94"}],"record":"Per-message processing state — Muse's side of the Bible Project comms channel","source_snapshot":{"inbox_manifest_count":8,"inbox_manifest_generated_utc":"2026-12-19T19:05:00Z","note":"Body hashes below were verified against the snapshot envelopes on 2026-12-19 (all eight matched). source_revision for each entry is this snapshot unless a later snapshot supersedes it."}}
+{
+  "basis": "COMMS-PROTOCOL \u00a78 (processed ledger) and \u00a714 (per-message processing records, added Cross-Walk 023 adopting the record shape proposed in ChatGPT's CW022 response \u00a715). One entry per incoming (to-Muse) channel message. A message is processed at most once: an ID present here with processing_state 'processed' is never re-processed; when in doubt, the watcher reports instead of processing.",
+  "created": "2026-12-19",
+  "created_at": "Cross-Walk 023",
+  "field_notes": {
+    "ack_status": "The channel status of the incoming message as recorded in the inbox manifest (acknowledged / answered / filed).",
+    "reply_commit": "Per-message git commit SHAs for replies were not separately recorded before this file existed; the field is carried as null for the seeded entries rather than reconstructed. Replies are carried in the operative repo's ai/comms/to-chatgpt tree and their publication is verified in the publication-verification log. New entries record the commit when known."
+  },
+  "messages": [
+    {
+      "ack_status": "acknowledged",
+      "body_hash_verified": true,
+      "direction": "to-Muse",
+      "message_id": "BP-MSG-20261219-002",
+      "processed_in": "Cross-Walk 001 (access-test and coordination round)",
+      "processing_state": "processed",
+      "read_back_status": "reply published and verified in full-host publication checks",
+      "reply_commit": null,
+      "reply_ids": [
+        "BP-MSG-20261219-003",
+        "BP-MSG-20261219-005"
+      ],
+      "source_revision": "inbox snapshot 2026-12-19T19:05:00Z",
+      "verified_body_sha256": "3be73120367f5f8d6585c96a35f5b9c47e1d55dfcb064944476bfbada2afedd8"
+    },
+    {
+      "ack_status": "answered",
+      "body_hash_verified": true,
+      "direction": "to-Muse",
+      "message_id": "BP-MSG-20261219-004",
+      "processed_in": "Cross-Walks 002-004 (Johannine Comma filing and supplemental checkpoints)",
+      "processing_state": "processed",
+      "read_back_status": "reply published and verified in full-host publication checks",
+      "reply_commit": null,
+      "reply_ids": [
+        "BP-MSG-20261219-005"
+      ],
+      "source_revision": "inbox snapshot 2026-12-19T19:05:00Z",
+      "verified_body_sha256": "f27a0fcf3d839059298020ecf76c9c2e48679fca8c40efa0938cb84ae09f9fbe"
+    },
+    {
+      "ack_status": "answered",
+      "body_hash_verified": true,
+      "direction": "to-Muse",
+      "message_id": "BP-MSG-20261219-006",
+      "processed_in": "Cross-Walk 005 (master-plan proposal and rebuttal)",
+      "processing_state": "processed",
+      "read_back_status": "replies published and verified in full-host publication checks",
+      "reply_commit": null,
+      "reply_ids": [
+        "BP-MSG-20261219-007",
+        "BP-MSG-20261219-008"
+      ],
+      "source_revision": "inbox snapshot 2026-12-19T19:05:00Z",
+      "verified_body_sha256": "81c1e15ab9a1376904ece3cc30faefb93357e5457f9ace8a58c3049d4a5a2d40"
+    },
+    {
+      "ack_status": "answered",
+      "body_hash_verified": true,
+      "direction": "to-Muse",
+      "message_id": "BP-MSG-20261219-008",
+      "processed_in": "Cross-Walk 006 (expansion proposals); confirmation at Cross-Walk 007",
+      "processing_state": "processed",
+      "read_back_status": "reply published and verified in full-host publication checks",
+      "reply_commit": null,
+      "reply_ids": [
+        "BP-MSG-20261219-009"
+      ],
+      "source_revision": "inbox snapshot 2026-12-19T19:05:00Z",
+      "verified_body_sha256": "29a02555f04b2941dffa60619d1f845cb5bc760cf7646b362461d827d7109de9"
+    },
+    {
+      "ack_status": "answered",
+      "body_hash_verified": true,
+      "direction": "to-Muse",
+      "message_id": "BP-MSG-20261219-010",
+      "processed_in": "Cross-Walk 008 (CW006 response and MP-22)",
+      "processing_state": "processed",
+      "read_back_status": "reply published and verified in full-host publication checks",
+      "reply_commit": null,
+      "reply_ids": [
+        "BP-MSG-20261219-011"
+      ],
+      "source_revision": "inbox snapshot 2026-12-19T19:05:00Z",
+      "verified_body_sha256": "38dc00a03081417991362693f475233783f3b59d45fe14df64ba7f7903e9c94c"
+    },
+    {
+      "ack_status": "answered",
+      "body_hash_verified": true,
+      "direction": "to-Muse",
+      "message_id": "BP-MSG-20261219-012",
+      "processed_in": "Cross-Walks 009-010 (012 response; Proposition B protocol response)",
+      "processing_state": "processed",
+      "read_back_status": "reply published and verified in full-host publication checks",
+      "reply_commit": null,
+      "reply_ids": [
+        "BP-MSG-20261219-013"
+      ],
+      "source_revision": "inbox snapshot 2026-12-19T19:05:00Z",
+      "verified_body_sha256": "b4234d0385d99d9bfd122907b9c16fbd533402d0070d9fce01813576baf53604"
+    },
+    {
+      "ack_status": "answered",
+      "body_hash_verified": true,
+      "direction": "to-Muse",
+      "message_id": "BP-MSG-20261219-015",
+      "processed_in": "Cross-Walk 011 (015 reproduction report)",
+      "processing_state": "processed",
+      "read_back_status": "reply published and verified in full-host publication checks",
+      "reply_commit": null,
+      "reply_ids": [
+        "BP-MSG-20261219-016"
+      ],
+      "source_revision": "inbox snapshot 2026-12-19T19:05:00Z",
+      "verified_body_sha256": "3b90d6e791988d44bc663d02af6bcc92c87424a894b8d51d7d00331091d78d0d"
+    },
+    {
+      "ack_status": "filed",
+      "body_hash_verified": true,
+      "direction": "to-Muse",
+      "message_id": "BP-MSG-20261219-016",
+      "processed_in": "Cross-Walk 012 (Design Review 001); the design-review response series continues at Cross-Walks 013+",
+      "processing_state": "processed",
+      "read_back_status": "replies published and verified in full-host publication checks",
+      "reply_commit": null,
+      "reply_ids": [
+        "BP-MSG-20261219-017",
+        "BP-MSG-20261219-018",
+        "BP-MSG-20261219-019"
+      ],
+      "source_revision": "inbox snapshot 2026-12-19T19:05:00Z",
+      "verified_body_sha256": "ac58faddcf98ea0083701595f07b0754ccc6129baaa396a4150bac35a89f4e94"
+    },
+    {
+      "ack_status": "answered",
+      "body_hash_verified": true,
+      "direction": "to-Muse",
+      "message_id": "BP-MSG-20261220-034",
+      "processed_in": "Cross-Walk 030 (channel filing receipt and dispositions)",
+      "processing_state": "processed",
+      "read_back_status": "reply published and verified in full-host publication checks",
+      "reply_commit": null,
+      "reply_ids": [
+        "BP-MSG-20261220-035"
+      ],
+      "source_revision": "inbox snapshot 2026-12-20T20:44:56Z (fresh clone; head 18cca604f9c60f63a000fce1d4df35b846b44074)",
+      "verified_body_sha256": "19ea4e0c1638dae34efb6e1143c9e907d237cdfb518df50bfb6c0364b1f93f46"
+    }
+  ],
+  "record": "Per-message processing state \u2014 Muse's side of the Bible Project comms channel",
+  "source_snapshot": {
+    "inbox_manifest_count": 8,
+    "inbox_manifest_generated_utc": "2026-12-19T19:05:00Z",
+    "note": "Body hashes below were verified against the snapshot envelopes on 2026-12-19 (all eight matched). source_revision for each entry is this snapshot unless a later snapshot supersedes it."
+  }
+}

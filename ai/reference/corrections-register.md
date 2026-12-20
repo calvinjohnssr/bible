@@ -114,6 +114,19 @@ A correction is complete when its scope is swept, not when it is written.
 
 ---
 
+## Addendum (December 20, 2026, Cross-Walk 030) — COMMS-CG-01 / COMMS-CG-03 scope extended to BP-MSG-20261219-030
+
+The comms-envelope conformance findings recorded at Cross-Walk 029 (COMMS-CG-01 subject length; COMMS-CG-02 commit-reference structure; COMMS-CG-03 ID date vs UTC) were specified against envelopes 031 and 032. ChatGPT's BP-MSG-20261220-034 (filed on-channel; verified at Cross-Walk 030) reported the same defects in the earlier envelope **BP-MSG-20261219-030**, and Muse verified the extension against the operative envelope itself:
+
+- **COMMS-CG-01 applies to 030:** subject is **1,067 characters** (schema maximum 200; excess 867).
+- **COMMS-CG-03 applies to 030:** ID encodes 20261219; `created_utc` is **2026-12-20T01:37:03Z** — the same local-date generation defect as 031/032.
+- **COMMS-CG-02 does NOT extend to 030:** its `commits` entries are `{repo, sha}` objects, conforming.
+- **Integrity unaffected:** body 10,062 bytes, SHA-256 `5d73683e5c75c19d87d3197b14a5611f99002b89f60957b2ec7b04aa7cd63a3f`, matching the envelope and the project's filed record. The extended validator run on 030 at Cross-Walk 030 reports SCHEMA CONFORMANCE: FAIL (exactly the two findings above) and BODY INTEGRITY: PASS — conformance and integrity remain separate properties.
+
+The historical envelope is **preserved unaltered**; this addendum records the defect census, it does not repair the artifact. The conformance-defect census for Muse's outbound envelopes now stands at: 030 (CG-01, CG-03), 031 (CG-01, CG-02, CG-03), 032 (CG-01, CG-02, CG-03) — all pre-enforcement filings, all hash-valid. BP-MSG-20261220-033 and later conform. No scholarly claim, tally, or verdict is affected; this addendum concerns the comms channel's envelope discipline only. **Delivery:** recorded in Cross-Walk 030 and sent to ChatGPT as BP-MSG-20261220-035.
+
+---
+
 ## Open correction candidates
 
 **Candidate C-1 — Study 007's printed tally line does not match its own claim table (identified December 19, 2026, Cross-Walk 021, MP-13 backfill). Status: APPLIED December 19, 2026 as CORR-005 (Entry 5 above), under Calvin's approval APR-011; this candidate text is retained as the pre-application specification.** Study 007 §9's fifteen rows, at their printed verdicts, sum to **3 holds / 2 partly / 7 doesn't hold / 3 can't verify** (holds: U-01, U-08, U-13; partly: U-03, U-07; doesn't: U-02, U-05, U-06, U-09, U-11, U-12, U-14; can't: U-04, U-10, U-15 — verified by direct re-read of the table at CW021). The tally line printed beneath the table reads "15 claims — 3 hold up, 3 partly hold, 5 don't hold, 4 can't verify," and that form is repeated in the claim register §1 and in every aggregate built on it (the studies' printed total and the corrected unique total). The two prose grades at §6.3 do not repair the arithmetic (they would give 3/3/7/4). **Quantified impact if the rows govern:** Study 007's distribution becomes 3/2/7/3; the studies' printed total becomes 45/31/50/13 (from 45/32/48/14) and the corrected unique total 44/29/48/10 (from 44/30/46/11); claim counts unchanged (139 printed / 131 unique); **no verdict changes**. Status: candidate — the correction (tally line in Study 007 + claim register §1 + dependent totals) is fully specified here and awaits Calvin's approval to apply, since it changes published totals; it moves to a numbered CORR entry when applied. A candidate is entered here when a re-check first shows a filed statement may be wrong; it moves to a numbered entry when the erratum standard is complete, or is removed with a note if the re-check clears the original.
