@@ -83,6 +83,56 @@ META = {
         "Investigation CH-001: the blank column after Mark 16:8 in Codex "
         "Vaticanus — what the page shows, what a survey of all 302 New "
         "Testament pages found, and what remains open."),
+    "studies/001-enoch-and-the-canon.html": ("article",
+        "Study 001: 1 Enoch and the Canon — canonical in Ethiopia, quoted "
+        "by Jude, and never in a single 'original canon'. Eleven claims "
+        "graded against the record."),
+    "studies/002-conspiracy-starters.html": ("article",
+        "Study 002: five conspiracy claims vs. the record — Nicaea, "
+        "Constantine, the scrolls, and the 'banned books'. Eight claims "
+        "graded; the kernels that hold are stated exactly."),
+    "studies/003-language-writing-abraham.html": ("article",
+        "Study 003: language, writing, and the Abraham connection — "
+        "cuneiform, the alphabet's real descent, and what archaeology "
+        "shows. Eight claims graded."),
+    "studies/004-jubilees-and-the-canon.html": ("article",
+        "Study 004: Jubilees and the Canon — scripture at Qumran, never "
+        "removed, never hidden, complete only in Ethiopia. Eight claims "
+        "graded."),
+    "studies/005-jasher-lost-and-later.html": ("article",
+        "Study 005: Jasher — the lost book Joshua cites, and the medieval "
+        "book that took its name. Ten claims graded."),
+    "studies/006-luke-22-43-44-dossier.html": ("article",
+        "Study 006: Luke 22:43–44 — the angel and the bloody sweat, a "
+        "variant dossier. Eleven claims graded; the verses are a very "
+        "early addition."),
+    "studies/007-abraham-ur-dossier.html": ("article",
+        "Study 007: Abraham and Ur — the dossier. 'Ur of the Chaldees', "
+        "Woolley's flood layer, camels, and the limits of the record. "
+        "Fifteen claims graded."),
+    "studies/008-erasmus-johannine-comma.html": ("article",
+        "Study 008: Erasmus and the Johannine Comma, 1516–1535 — how a "
+        "Latin gloss reached the printed Greek text. Eighteen claims "
+        "graded; the promise legend doesn't hold."),
+    "studies/009-ending-of-mark.html": ("article",
+        "Study 009: the ending of Mark — 16:8, the longer ending, and "
+        "the blank column in Vaticanus. Nineteen claims graded."),
+    "studies/010-pericope-adulterae.html": ("article",
+        "Study 010: the Pericope Adulterae (John 7:53–8:11) — a loved "
+        "passage the earliest manuscripts do not contain. Nineteen "
+        "claims graded."),
+    "studies/011-canon-list-comparison.html": ("article",
+        "Study 011: sixteen canon lists in chronological order, "
+        "Muratorian to Jerusalem 1672, compared — with twelve new "
+        "claims graded."),
+    "studies/012-geneva-bible-1560.html": ("article",
+        "Study 012: the 1560 Geneva Bible — its real firsts, the notes "
+        "a king called seditious, and the ban that never was. Fourteen "
+        "claims graded."),
+    "studies/013-ethiopian-bible-81-books.html": ("article",
+        "Study 013: the Ethiopian Bible and the 81-book canon — what "
+        "the broader canon contains and what the famous claims get "
+        "wrong. Twelve claims graded."),
 }
 
 # The page registry is build_site's — one registry, no second list.

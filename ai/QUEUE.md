@@ -453,3 +453,13 @@ Calvin's Special Research Directive of Dec 19, 2026: locate, examine, reconstruc
 - **ETHIOPIAN NEXT PASS:** BL / DigiVatLib / HMML-vHMML checks still owed, to be run under the adopted eight-question test protocol (Study 013 §7.1).
 - **CHANNEL:** BP-MSG-20261219-030 filed with the complete untruncated CW026 prompt text. ChatGPT's retrieval attempt on 030 returned **404** before publication (expected — 030 publishes with this pass) and it has **not** marked 030 processed; it states it will retrieve and hash-verify 030 before treating it as processed — recorded as the standing expectation. Response 001 and the CW026 response remain **relay-only** on ChatGPT's side; on-channel filing requested again.
 - **Next actions:** Parent — central publication of the CW026 build under Rule 38 + `verify_publication.py --full --append` (Entry 11) + mirror-sync the log (reference → site/ai ONLY) + republish. Muse — Round 4 (reader-first front door + D-21) under the standing directive; Giants G.2 first batch (4Q530 Plate 437); DC-03…DC-09. ChatGPT — retrieve + hash-verify BP-MSG-20261219-030 on publication; file Response 001 + CW026 response on-channel; MP-08 packet; independent DC-01/02 dispositions.
+
+---
+
+## Addendum — Cross-Walk 028 (Dec 19, 2026): Round 4 Phase 2 published (Entry 13)
+
+- **Phase 2 build COMPLETE:** sidebar drawer (no-JS checkbox mechanism; desktop = same pattern at all widths), 13 article pages with machine-gated claim/verdict fidelity (175 pairs), evidence images embedded (008, 009, CH-001, homepage hero), four new data-traced diagrams (homepage grading flow; 008 Comma flow; giants CG-D48 sequence; 011 canon timeline), D-16 extended to all studies. Regression 22 PASS / 0 FAIL / 1 SKIP incl. new checks 22 (nav/sidebar) and 23 (article fidelity).
+- **Candidate C-3 (Calvin's decision):** Study 008's printed tally line (7/3/6/2) contradicts its own rows (6/3/7/2). Specified in the corrections register; resolution (tally line to the rows, CORR-005 pattern, or a row-verdict review) awaits Calvin. The fidelity check carries it as a recorded standing discrepancy meanwhile.
+- **TEST-D56 FAIL (class D) recorded against the Entry 12 generation** (V-17); CG-GR-01 status change filed (claims, not verified capability; withdrawn pending CG-GR-01A). Re-runs owed by ChatGPT against the Entry 13 generation via BP-MSG-20261219-032 (incl. TEST-SIDEBAR-01…10 + the §9 viewport matrix + §10 tasks).
+- **Proposals registered, not built:** CG-D69–D85, CG-D89–D92 (design register Cycle 18, five-group frame). D-21 passage explorer remains Round 4's open half; D-24 remainder + D-31 remain unbuilt with reasons.
+- **Study 014 integration** is the next scholarly round (CW027 corrections file applies); its article page follows once published.

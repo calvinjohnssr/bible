@@ -237,7 +237,23 @@ REQUIRED = ["index.html", "overview.html", "docs.html", "ai.html", "security.htm
             "giants.html", "sitemap.xml", "robots.txt", "og-image.png",
             "data.json", "recent.json", "publication.json", "ai/manifest.json", "ai/QUEUE.md",
             "ai/reference/claim-register.md", "ai/reference/corrections-register.md",
-            "ai/reference/adversarial-challenge-register.md"]
+            "ai/reference/adversarial-challenge-register.md",
+            # Round 4 Phase 2 (CW028): the drawer enhancement script and
+            # the thirteen article pages.
+            "nav.js",
+            "studies/001-enoch-and-the-canon.html",
+            "studies/002-conspiracy-starters.html",
+            "studies/003-language-writing-abraham.html",
+            "studies/004-jubilees-and-the-canon.html",
+            "studies/005-jasher-lost-and-later.html",
+            "studies/006-luke-22-43-44-dossier.html",
+            "studies/007-abraham-ur-dossier.html",
+            "studies/008-erasmus-johannine-comma.html",
+            "studies/009-ending-of-mark.html",
+            "studies/010-pericope-adulterae.html",
+            "studies/011-canon-list-comparison.html",
+            "studies/012-geneva-bible-1560.html",
+            "studies/013-ethiopian-bible-81-books.html"]
 
 
 def check_pages():
@@ -311,6 +327,9 @@ ALLOW_DIR_EXTS = {
     # Deliberate extension at Cross-Walk 016 (D-36): reader-friendly
     # investigation pages live under investigations/ as .html only.
     "investigations": {".html"},
+    # Deliberate extension at Cross-Walk 028 (Round 4 Phase 2): the
+    # readable article pages live under studies/ as .html only.
+    "studies": {".html"},
 }
 
 
@@ -533,6 +552,20 @@ def check_frontdoor():
                     encoding="utf-8").read()
         if "In plain terms" not in text:
             problems.append(f"D-16 block missing in ai/studies/{study}.md")
+    # Round 4 Phase 2 (CW028): D-16 extended to ALL thirteen studies —
+    # every article page carries its plain-terms block.
+    for slug in ("001-enoch-and-the-canon", "002-conspiracy-starters",
+                 "003-language-writing-abraham", "004-jubilees-and-the-canon",
+                 "005-jasher-lost-and-later", "006-luke-22-43-44-dossier",
+                 "007-abraham-ur-dossier", "008-erasmus-johannine-comma",
+                 "009-ending-of-mark", "010-pericope-adulterae",
+                 "011-canon-list-comparison", "012-geneva-bible-1560",
+                 "013-ethiopian-bible-81-books"):
+        text = open(os.path.join(SITE, "studies", slug + ".html"),
+                    encoding="utf-8").read()
+        if 'id="plain-terms"' not in text:
+            problems.append(f"D-16 plain-terms block missing in "
+                            f"studies/{slug}.html")
     if problems:
         report(name, "FAIL", "; ".join(problems))
     else:
@@ -567,9 +600,12 @@ def check_two_tap():
     name = ("21. Two-tap path — CG-D56/D59 (static link graph; class A, "
             "not a rendered task test)")
     targets = {"giants.html": None,
-               "ai/studies/001-enoch-and-the-canon.md": None,
-               "ai/studies/012-geneva-bible-1560.md": None,
-               "ai/studies/013-ethiopian-bible-81-books.md": None}
+               # Round 4 Phase 2 (CW028): the two-tap rule now
+               # terminates at a real article page.
+               "studies/001-enoch-and-the-canon.html": None,
+               "studies/012-geneva-bible-1560.html": None,
+               "studies/013-ethiopian-bible-81-books.html": None,
+               "ai/studies/001-enoch-and-the-canon.md": None}
     frontier = {"index.html": 0}
     seen = dict(frontier)
     for depth in (1, 2):
@@ -590,9 +626,108 @@ def check_two_tap():
     if problems:
         report(name, "FAIL", "; ".join(problems))
     else:
-        report(name, "PASS", "giants + Studies 001/012/013 reachable in "
-                             "≤2 taps from the homepage's static links; "
+        report(name, "PASS", "giants + the Study 001/012/013 ARTICLE "
+                             "pages (and the 001 library copy) reachable "
+                             "in ≤2 taps from the homepage's static links; "
                              "no link to unpublished Study 014")
+
+
+# Round 4 Phase 2 (CW028) — the navigation structure the Phase 1 build
+# lacked. These are STATIC (class A) preconditions for the sidebar
+# battery TEST-SIDEBAR-01…10, which ChatGPT executes reproducibly
+# under CG-GR-01A; nothing here is a rendered-behaviour pass.
+ARTICLE_SLUGS = ["001-enoch-and-the-canon", "002-conspiracy-starters",
+                 "003-language-writing-abraham",
+                 "004-jubilees-and-the-canon", "005-jasher-lost-and-later",
+                 "006-luke-22-43-44-dossier", "007-abraham-ur-dossier",
+                 "008-erasmus-johannine-comma", "009-ending-of-mark",
+                 "010-pericope-adulterae", "011-canon-list-comparison",
+                 "012-geneva-bible-1560", "013-ethiopian-bible-81-books"]
+ALL_PAGES = (["index.html", "overview.html", "docs.html", "ai.html",
+              "security.html", "progress.html", "glossary.html",
+              "search.html", "giants.html", "investigations/ch-001.html"]
+             + [f"studies/{s}.html" for s in ARTICLE_SLUGS])
+# First-heading budget: measured on the built tree at CW028 — the worst
+# page (index.html) reaches its first heading (h1–h3) at element 8 of
+# <main>; articles at 5; most pages at 2. Budget 12 leaves headroom
+# without letting navigation creep back into the content flow. The
+# drawer is position:fixed (out of flow, zero content space when
+# closed), so the count runs over <main>'s own elements only.
+FIRST_HEADING_BUDGET = 12
+TAG_RE = re.compile(r"<(/?)([a-zA-Z][a-zA-Z0-9]*)[^>]*?(/?)>")
+
+
+def check_nav_sidebar():
+    name = ("22. Navigation & sidebar structure — Cycle 18 / CG-D86–D88 "
+            "(static preconditions for TEST-SIDEBAR-01…10; class A)")
+    problems = []
+    for rel in ALL_PAGES:
+        text = open(os.path.join(SITE, rel), encoding="utf-8").read()
+        body = text[text.index("<body>"):]
+        if body.count('class="topbar"') != 1:
+            problems.append(f"{rel}: topbar count != 1")
+        if body.count('class="drawer"') != 1:
+            problems.append(f"{rel}: drawer count != 1")
+        if 'nav class="main"' in body:
+            problems.append(f"{rel}: legacy nav.main still present")
+        if 'header class="site"' in body:
+            problems.append(f"{rel}: masthead still present")
+        if 'class="main views-nav"' in body:
+            problems.append(f"{rel}: legacy tab bar still present")
+        if not (body.index('class="topbar"') < body.index("<main")):
+            problems.append(f"{rel}: topbar does not precede main")
+        for m in re.finditer(r'<details class="dgroup"([^>]*)>', body):
+            if " open" in m.group(1) or m.group(1).strip() == "open":
+                problems.append(f"{rel}: a catalogue group is open "
+                                "by default")
+        seg = body[body.index("<main"):]
+        count, first = 0, None
+        for m in TAG_RE.finditer(seg):
+            if m.group(1):
+                continue
+            count += 1
+            if m.group(2).lower() in ("h1", "h2", "h3"):
+                first = count
+                break
+        if first is None or first > FIRST_HEADING_BUDGET:
+            problems.append(f"{rel}: first heading at element {first} "
+                            f"(budget {FIRST_HEADING_BUDGET})")
+        # every legacy catalogue destination survives in the drawer
+        drawer = body[body.index('class="drawer"'):]
+        for dest in ("overview.html", "docs.html", "search.html",
+                     "glossary.html", "giants.html", "progress.html",
+                     "ai.html", "security.html", "ai/README.md",
+                     "ai/QUEUE.md", "investigations/ch-001.html",
+                     "studies/001-enoch-and-the-canon.html",
+                     "studies/013-ethiopian-bible-81-books.html"):
+            if dest not in drawer:
+                problems.append(f"{rel}: drawer missing destination "
+                                f"{dest}")
+    if problems:
+        report(name, "FAIL", "; ".join(problems[:8]))
+    else:
+        report(name, "PASS", "one slim topbar before main on all 23 "
+                             "pages; the full catalogue sits inside the "
+                             "closed-by-default drawer; no legacy nav or "
+                             "masthead remains; first heading within "
+                             f"{FIRST_HEADING_BUDGET} elements of main "
+                             "on every page")
+
+
+def check_article_fidelity():
+    name = ("23. Article claim/verdict fidelity — Cycle 18 "
+            "(tests/article_fidelity_check.py; class A)")
+    proc = subprocess.run(
+        [sys.executable,
+         os.path.join(ROOT, "tests", "article_fidelity_check.py")],
+        capture_output=True, text=True)
+    tail = proc.stdout.strip().splitlines()
+    summary = tail[-1] if tail else ""
+    if proc.returncode == 0:
+        report(name, "PASS", summary)
+    else:
+        report(name, "FAIL",
+               f"article fidelity exit {proc.returncode}: {summary}")
 
 
 def main():
@@ -624,6 +759,8 @@ def main():
     check_sitemap()
     check_frontdoor()
     check_two_tap()
+    check_nav_sidebar()
+    check_article_fidelity()
     failed = [n for n, s in RESULTS if s == "FAIL"]
     print(f"\nSummary: {sum(1 for _, s in RESULTS if s == 'PASS')} PASS, "
           f"{len(failed)} FAIL, {sum(1 for _, s in RESULTS if s == 'SKIP')} SKIP")

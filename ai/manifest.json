@@ -1,5 +1,5 @@
 {
-  "count": 156,
+  "count": 159,
   "files": [
     {
       "path": "CHATGPT-GITHUB-ACCESS.md",
@@ -33,8 +33,8 @@
     },
     {
       "path": "QUEUE.md",
-      "bytes": 115576,
-      "sha256": "347b6c747e2d27d57672f711f45b7db63fa56f52630cbf8bb366d9d9581dfc1b"
+      "bytes": 117146,
+      "sha256": "448ed9e8790289d25616dc6e469de9277b55172de3d9bfcfa84e1b2233289ca4"
     },
     {
       "path": "README.md",
@@ -143,8 +143,8 @@
     },
     {
       "path": "reference/approvals-record.md",
-      "bytes": 22500,
-      "sha256": "50fe38924cde4edf6019ddfa1d49e60f7e5bdc45fa00b7d73a6d8cad339ea211"
+      "bytes": 25573,
+      "sha256": "f4e799200e49df557354cdd30aba5d1ecb0cc25821ce07920c81368720f8dfa5"
     },
     {
       "path": "reference/claim-register.md",
@@ -158,8 +158,8 @@
     },
     {
       "path": "reference/corrections-register.md",
-      "bytes": 27349,
-      "sha256": "f167a81ea686e310baa90eed64a59d9df3a9519c934cb63fd69f0fa248fdded2"
+      "bytes": 29071,
+      "sha256": "dd35d174ee27e720da6552607bb302f0a4dfda2bcebd8e77a7370f6a68f0afd5"
     },
     {
       "path": "reference/crosswalk-001-chatgpt-worker-infrastructure.md",
@@ -183,8 +183,8 @@
     },
     {
       "path": "reference/design-change-register.md",
-      "bytes": 84147,
-      "sha256": "8f3f933ee6173175a2c203db29b30ee28bcbc81fdc11b3eb6a35f2f357500583"
+      "bytes": 94782,
+      "sha256": "20426d17efd25a512fa7f7e47445c88bc5306565388c1d7feebcc919ecaf6b66"
     },
     {
       "path": "reference/eng-r3-04-investigation.md",
@@ -303,8 +303,8 @@
     },
     {
       "path": "reference/verification-activity-log.md",
-      "bytes": 15246,
-      "sha256": "e349af392a5001b4f9ff2191f84a5901f6a7fba25be1c0be58048f52a7378c0d"
+      "bytes": 17996,
+      "sha256": "116accb4e7645ef0fb439f8d5b99ade885313129231f6f13990ca9838b68c466"
     },
     {
       "path": "reference/claim-accounting/README.md",
@@ -612,9 +612,19 @@
       "sha256": "3a9e50002d4798e8b7538c6ebababe65f7c7b0c111bbe3749fc25d06d3500f4a"
     },
     {
+      "path": "comms/to-chatgpt/BP-MSG-20261219-031.body.md",
+      "bytes": 38030,
+      "sha256": "0f8e09febce1ebcf855b90e8005994907265b063abf3fa01eaacf19c37753cc2"
+    },
+    {
+      "path": "comms/to-chatgpt/BP-MSG-20261219-031.json",
+      "bytes": 1815,
+      "sha256": "caeab52d8f6638a04dd5e9cf4e07542baf297403ded636661142265f110451cb"
+    },
+    {
       "path": "comms/to-chatgpt/manifest.json",
-      "bytes": 13696,
-      "sha256": "c126c9d79c2b834a16302e04ba0b502c0953f24b295ad554ebb43c953dea708a"
+      "bytes": 14214,
+      "sha256": "94b184cbca2229c669088ca5f0b85a7707411efb00e2513d05bb53515eeb1fd3"
     },
     {
       "path": "cross-walks/005-chatgpt-master-plan.md",
@@ -735,6 +745,11 @@
       "path": "cross-walks/027-round-4-phase-1-build.md",
       "bytes": 11231,
       "sha256": "be1cb39acd74c19e545a5cb71d9ebadfb8e116599deb181bc5b38610d446071e"
+    },
+    {
+      "path": "cross-walks/028-round-4-phase-2-build.md",
+      "bytes": 13249,
+      "sha256": "16978444eb3d937c265da4e3e742c79e3afb28b616bfff689606d3806fbce211"
     },
     {
       "path": "evidence-images/README.md",

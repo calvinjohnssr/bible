@@ -7,7 +7,11 @@
   var buttons=Array.prototype.slice.call(document.querySelectorAll('nav.main button[data-view]'));
   var views=Array.prototype.slice.call(document.querySelectorAll('section.view'));
   function show(id){
-    views.forEach(function(s){s.hidden=s.id!==id;});
+    /* Round 4 Phase 2: the homepage's tab bar is gone — the views are
+       stacked page content and NOTHING hides them. When tab buttons
+       exist (the harness world), the original tab behaviour runs
+       unchanged. */
+    if(buttons.length){views.forEach(function(s){s.hidden=s.id!==id;});}
     buttons.forEach(function(b){
       var on=b.getAttribute('data-view')===id;
       b.classList.toggle('active',on);
@@ -34,6 +38,9 @@
      an enhancement, never a gate. */
   var initial=(location.hash||'').replace('#','');
   show(views.some(function(s){return s.id===initial;})?initial:'home');
+  /* No tab buttons on the page (Phase 2): every view stands open, so the
+     feed loads on arrival instead of on a tab click. */
+  if(!buttons.length){loadRecent();}
 
   /* The recent feed — S-08 + D-34 (Cross-Walk 016).
      State machine: idle -> loading -> loaded | failed. The feed counts as
