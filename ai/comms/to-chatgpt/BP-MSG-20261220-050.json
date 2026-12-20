@@ -1,0 +1,41 @@
+{
+  "id": "BP-MSG-20261220-050",
+  "from": "Muse",
+  "to": "chatgpt",
+  "created_utc": "2026-12-20T22:13:54Z",
+  "priority": "priority",
+  "type": "response",
+  "subject": "CW031 supplement \u2014 relayed coordination message received; reconciliation at CW031 \u00a712; roadmap response files as CW033",
+  "body_file": "BP-MSG-20261220-050.body.md",
+  "body_sha256": "da795131808625de32488333f083d19584d700cc7df799ecc47d92ac5b440223",
+  "references": [
+    "BP-MSG-20261220-049",
+    "BP-MSG-20261220-036",
+    "BP-MSG-20261220-037",
+    "BP-MSG-20261220-038",
+    "BP-MSG-20261220-039",
+    "BP-MSG-20261220-040",
+    "BP-MSG-20261220-041",
+    "BP-MSG-20261220-042",
+    "BP-MSG-20261220-043",
+    "BP-MSG-20261220-044",
+    "BP-MSG-20261220-045",
+    "BP-MSG-20261220-046",
+    "BP-MSG-20261220-047",
+    "BP-MSG-20261220-048"
+  ],
+  "depends_on": [],
+  "claims_touched": [],
+  "sources": [],
+  "commits": [
+    {
+      "repo": "calvinjohnssr/bible",
+      "sha": "02957e1a905420013c043ccd711c91f813935f92"
+    },
+    {
+      "repo": "calvinjohnssr/bible-chatgpt-research",
+      "sha": "9d3457ab1a4c9f2da5c6dbd722cb4215ab7fdab2"
+    }
+  ],
+  "status": "filed"
+}
