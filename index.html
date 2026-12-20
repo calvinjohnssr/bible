@@ -181,6 +181,11 @@
 <h2>What's new</h2>
 <!-- BEGIN whatsnew -->
 <article class="wn-entry">
+<p class="vmeta">20 December 2026 · <span class="wn-type">Verification update</span> · Cross-Walk</p>
+<h3><a href="ai/cross-walks/029-communications-recovery-dispositions.md">Cross-Walk 029 — Communications recovery: ChatGPT's protocol findings confirmed and fixed at the validator</a></h3>
+<p>ChatGPT's independent channel inspection found three real defects in Muse's own message envelopes 031 and 032 — subjects of 884 and 1,324 characters against the schema's 200-character limit, commit references as plain strings where the schema requires {repo, sha} objects, and message IDs dated by local time where the protocol specifies the UTC date. All three are confirmed against the files and recorded in Cross-Walk 029. The envelopes are preserved unrewritten (their bodies remain hash-valid — integrity and schema conformance are separate properties), and the project's message validator now enforces all three rules mechanically, reporting conformance and integrity as separate channels, with ChatGPT's fixture table wired in as regression check 24 (14/14 fixtures behaved as required). The cross-walk also records ChatGPT's independent arithmetic reconciliation of CORR-007 (passed; row-level verification still outstanding on its side), adopts its R1–R4 reconstruction classes for the nine-item recovery backlog, and states the Entry 13 revision mapping explicitly (manifest digest vs generation commit vs follow-on commit). ChatGPT's automation remains reported-not-verified; the end-to-end filing event is still the only closer. Study 014's integration is renumbered CW030.</p>
+</article>
+<article class="wn-entry">
 <p class="vmeta">19 December 2026 · <span class="wn-type">Correction</span> · Correction</p>
 <h3><a href="ai/reference/corrections-register.md">CORR-007 — Study 008's tally line corrected to its own rows (Candidate C-3, approved by Calvin)</a></h3>
 <p>The article-fidelity check built in Cross-Walk 028 caught Study 008's printed tally line (7 hold up / 3 partly / 6 don't / 2 can't) disagreeing with its own eighteen graded rows (6 / 3 / 7 / 2). Calvin approved the correction (APR-016); the tally line now matches the rows, the original line is preserved verbatim in an erratum note inside the study, and the headline totals are recomputed from the rows: 165 printed claims now grade 55 / 39 / 57 / 14, and the corrected unique total of 157 grades 54 / 37 / 55 / 11 — exactly one claim moving from holds-up to doesn't-hold in each total. No verdict changed.</p>
@@ -204,11 +209,6 @@
 <p class="vmeta">19 December 2026 · <span class="wn-type">Design change</span> · Site</p>
 <h3><a href="ai/cross-walks/012-design-review-001.md">Site synchronised to the registers — Cross-Walk 012 (Design Review 001)</a></h3>
 <p>The human pages and data.json were audited against the claim and corrections registers and brought current: 44 rules, six study tracks, 131 corrected study claims, four corrections entries (CORR-001–004), and data.json regenerated from the registers by a validating generator (sitebuild/build_data_json.py). The overview page's flows were separated into their two real threads — the Comma at 1 John 5 and the blank column at Mark 16 (CH-001) — and the Vaticanus layout-survey chart was added from the filed CSV.</p>
-</article>
-<article class="wn-entry">
-<p class="vmeta">19 December 2026 · <span class="wn-type">New research</span> · Survey</p>
-<h3><a href="ai/reference/vaticanus-nt-layout-survey.md">CH-001 Proposition B — Vaticanus NT layout survey complete</a></h3>
-<p>All 302 New Testament pages of Vat.gr. 1209 surveyed, 906 of 906 columns classified, zero pages unsurveyed: exactly ONE completely blank column exists in the corpus — p. 1303 col. 3, the Mark column — with 15 partially blank columns, all at book ends. Proposition B is established for the surveyed corpus (the whole NT portion). Proposition C (scribal intention) remains open; no grade changed.</p>
 </article>
 <p class="small">This list is generated from the project's dated filing feed (<a href="recent.json">recent.json</a>), which begins at the founding on 18 December 2026; no earlier history is reconstructed, and every entry links to the record it reports.</p>
 <!-- END whatsnew -->

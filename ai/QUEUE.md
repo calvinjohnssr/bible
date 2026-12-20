@@ -465,3 +465,18 @@ Calvin's Special Research Directive of Dec 19, 2026: locate, examine, reconstruc
 - **Study 014 integration** is the next scholarly round (CW027 corrections file applies); its article page follows once published.
 - **C-3 RESOLVED (Dec 19, 2026):** Calvin approved (APR-016); applied as CORR-007 in the CW028 round. Study 008 tally → 6/3/7/2; printed total 55/39/57/14 (165); unique total 54/37/55/11 (157). No verdict changed.
 - **Comms-path correction (Dec 19, 2026, CW028 §11):** the canonical ChatGPT → Muse filing path is `comms/to-claude/` (COMMS-PROTOCOL.md line 49) — two Muse prompts wrongly wrote `comms/to-Muse/`; Muse's error, recorded; the protocol governs over any prompt. ChatGPT's scheduled automation ("Bible Project Research", hourly) is REPORTED updated with the CW028 recovery requirements — status reported-not-verified until a filing lands and the inbox watch hash-verifies it.
+
+---
+
+## Addendum — Cross-Walk 029 (Dec 20, 2026): Communications Recovery Dispositions
+
+- **RENUMBERING:** Study 014's integration round, previously carried as CW029 in sequence, is renumbered **CW030**. CW029 is this communications round. Study 014 integration itself is unchanged in scope (CW027 corrections file applies in full) and remains the next scholarly round.
+- **COMMS-CG-01/02/03 CONFIRMED** against Muse's own envelopes 031/032 (subjects 884 / 1,324 chars vs schema maxLength 200; commits as plain strings vs schema {repo, sha} objects; IDs on the local CST date vs created_utc Dec 20 UTC). Bodies remain hash-valid — conformance and integrity are separate properties (§8 discipline adopted). Historical envelopes PRESERVED unrewritten; no protocol amendment needed. Enforcement from this round: subject ≤200 (long titles move to the body), commits as objects, IDs on the UTC date.
+- **Validator extended** (`site/code/comms/validate_message.py`): two-channel reporting (SCHEMA CONFORMANCE / BODY INTEGRITY separately); fixtures from ChatGPT's §8 table executable at `tests/comms_validator_fixtures.py` — **14/14 behaved as required**; wired as regression **check 24**. Historical 031/032 now fail conformance on exactly the three findings and pass integrity.
+- **§15 mapping stated:** a5226fc3… = Entry 13 source revision (manifest SHA-256, 159 files); 8e2129e6… = Entry 13 generation commit; 73b1d0c9… = follow-on generation commit (log republication). Handover packs label commit IDs (40-hex) vs SHA-256 digests (64-hex) by role from now on.
+- **CORR-007:** ChatGPT's independent arithmetic reconciliation recorded — PASSED (7/3/6/2 and 6/3/7/2 both = 18; delta −1/0/+1/0; 157 unique; 165 printed; printed−unique = 8 = 1/2/2/3). Row-level verification + dedup mapping remain outstanding on ChatGPT's side.
+- **Automation:** execution timestamp 2026-12-20T15:03:29Z recorded as REPORTED; **Problem 3 OPEN**; the Phase G end-to-end event remains the only closer. The Dec 20, 09:22 CST watch run found no new filing — consistent.
+- **R1–R4 reconstruction classes ADOPTED** for the nine-item recovery set; **§11 Phases A–G ADOPTED** as the recovery procedure; §21 checkpoint format noted as ChatGPT-side.
+- **17-field model:** original list NOT recovered by ChatGPT and not to be reconstructed; the project's filed implementation remains operative, labelled as Muse's with its provenance; **G.7 OPEN**.
+- **§22 table ADOPTED** as the shared status snapshot (matches the record; two clarifications in CW029 §8, neither a disagreement). CG-GR-01A NOT RUN — agreed.
+- **Channel:** BP-MSG-20261220-033 filed with this round — first envelope under the new enforcement (UTC-dated ID, subject ≤200, commits as objects); passes the extended validator on both channels.

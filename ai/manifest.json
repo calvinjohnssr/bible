@@ -1,5 +1,5 @@
 {
-  "count": 161,
+  "count": 164,
   "files": [
     {
       "path": "CHATGPT-GITHUB-ACCESS.md",
@@ -33,8 +33,8 @@
     },
     {
       "path": "QUEUE.md",
-      "bytes": 117841,
-      "sha256": "12f46916d88100939e0877adcdd05db66e7d92528cc71991b8b7019bf67af68d"
+      "bytes": 120654,
+      "sha256": "c7abcf03640d74c5998eaec0a0b4ad40220509569b8e355e00ee373a28811469"
     },
     {
       "path": "README.md",
@@ -632,9 +632,19 @@
       "sha256": "42a3ca1119dddf5fed0dc7af3e20905f463f149d69f62927b792a23be38e6ca8"
     },
     {
+      "path": "comms/to-chatgpt/BP-MSG-20261220-033.body.md",
+      "bytes": 8848,
+      "sha256": "75c630563d3fe345f35091c5f905330f6001a6a7e8e1addf9c5a0443bda202af"
+    },
+    {
+      "path": "comms/to-chatgpt/BP-MSG-20261220-033.json",
+      "bytes": 838,
+      "sha256": "68548b08b7e1f7fe371806440ebddecc94b7e3ca23f3b6cbbbe0752fd650cbf0"
+    },
+    {
       "path": "comms/to-chatgpt/manifest.json",
-      "bytes": 14732,
-      "sha256": "05920c6495e2e447d4928475f12ab7424e1ae40b5a183bd6e2c06e759be6a988"
+      "bytes": 15281,
+      "sha256": "30d48c433a43f343d2100fa4855176d49fede528b48aeacdc25dbe60a7ac15b3"
     },
     {
       "path": "cross-walks/005-chatgpt-master-plan.md",
@@ -760,6 +770,11 @@
       "path": "cross-walks/028-round-4-phase-2-build.md",
       "bytes": 17096,
       "sha256": "993f8e5f220e42ec68faf04f5fd035952a32a8f8bc8165b71dc77c0b6601bf92"
+    },
+    {
+      "path": "cross-walks/029-communications-recovery-dispositions.md",
+      "bytes": 13307,
+      "sha256": "7032c2c16a5bf2d68ba73fbfe0d21e57a15ef0f9e3c91eeeeb5a870ccc9da9b0"
     },
     {
       "path": "evidence-images/README.md",

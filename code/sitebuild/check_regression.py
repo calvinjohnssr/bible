@@ -93,6 +93,16 @@ built site tree, so a previously corrected condition cannot silently return:
      most two taps, and no homepage link points at the unpublished
      Study 014. Class A (source inspection): a link graph is not a
      rendered task-completion test (CG-D58's test half stays open).
+ 22. Navigation & sidebar structure (Cross-Walk 028) — static
+     preconditions for TEST-SIDEBAR-01…10.
+ 23. Article claim/verdict fidelity (Cross-Walk 028) — delegates to
+     tests/article_fidelity_check.py.
+ 24. Comms envelope validator fixtures (Cross-Walk 029, COMMS-CG) —
+     the extended validate_message.py must pass its valid fixtures and
+     reject every negative fixture from the COMMS-CG §8 table, with
+     schema conformance and body integrity reported separately.
+     Delegates to tests/comms_validator_fixtures.py. Fixture execution
+     against synthetic temp-dir envelopes — not a live-channel check.
 
 Read-only property: every check in this suite only reads. A failed
 check blocks publication without touching the last verified version
@@ -730,6 +740,21 @@ def check_article_fidelity():
                f"article fidelity exit {proc.returncode}: {summary}")
 
 
+def check_comms_validator():
+    name = ("24. Comms envelope validator fixtures — CW029 / COMMS-CG "
+            "(tests/comms_validator_fixtures.py)")
+    proc = subprocess.run(
+        [sys.executable,
+         os.path.join(ROOT, "tests", "comms_validator_fixtures.py")],
+        capture_output=True, text=True)
+    tail = proc.stdout.strip().splitlines()
+    summary = tail[-1] if tail else ""
+    if proc.returncode == 0:
+        report(name, "PASS", summary)
+    else:
+        report(name, "FAIL", f"validator fixtures exit {proc.returncode}: {summary}")
+
+
 def main():
     print("D-23 PRE-PUBLISH REGRESSION CHECKS — mechanically testable subset")
     print("(semantic accuracy is not machine-checkable; it stays with cross-walk review)\n")
@@ -761,6 +786,7 @@ def main():
     check_two_tap()
     check_nav_sidebar()
     check_article_fidelity()
+    check_comms_validator()
     failed = [n for n, s in RESULTS if s == "FAIL"]
     print(f"\nSummary: {sum(1 for _, s in RESULTS if s == 'PASS')} PASS, "
           f"{len(failed)} FAIL, {sum(1 for _, s in RESULTS if s == 'SKIP')} SKIP")
