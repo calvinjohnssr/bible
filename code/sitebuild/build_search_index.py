@@ -196,6 +196,11 @@ def claim_entries():
             "accounting": accounting,
             "dup_status": dup,
             "verdict": verdict,
+            # CG-D29 (Cross-Walk 025): the duplicate-relationship text
+            # is part of the searchable text, so a DC identifier finds
+            # the claims it labels — as context on those claims, never
+            # as an identity of its own.
+            "_text": f"{cid} — {wording} {excerpt_extra} {dup}".strip(),
         })
 
     # (a) CG-ACC-001 mapping — Studies 001–004, fullest accounting context.
@@ -212,9 +217,20 @@ def claim_entries():
             # until adjudication says otherwise — CW023 rule (c)).
             accounting = row["counting_eligibility"]
             dup = "" if dup_raw == "none" else dup_raw
+            extra = f"Accounting: {accounting}." if dup else ""
+            if row["study"] == "S002":
+                # CG-D34 (Cross-Walk 025): Study 002's counting-unit
+                # identities rest on named exception EXC-002-A — one of
+                # two tally-equivalent decompositions on file. The
+                # unresolved interpretation rides on every Study 002
+                # claim result, not only in the accounting README.
+                note = ("Unit attribution under named exception "
+                        "EXC-002-A (one of two tally-equivalent "
+                        "decompositions on file; see the claim-accounting "
+                        "README).")
+                extra = (extra + " " + note).strip()
             add(cid, row["source_wording_short"], row["classification"],
-                accounting, dup, "ai/reference/claim-register.md",
-                f"Accounting: {accounting}." if dup else "")
+                accounting, dup, "ai/reference/claim-register.md", extra)
 
     # (b) Claim register §7 tables, subsections 7.5–7.10 only (Studies
     #     005–007, References 2.1–2.3). Subsections 7.1–7.4 are NOT read
@@ -373,6 +389,20 @@ def static_block(index):
     order = ["page", "primary evidence", "study", "reference", "register",
              "cross-walk", "comms"]
     lines = []
+    # CG-D32 (Cross-Walk 025): the interface discloses the revision the
+    # index was generated from, so a stale or mismatched index is
+    # detectable by any reader — publication.json carries the same
+    # source_revision for the published revision; disagreement means the
+    # index is stale and the filed records govern.
+    lines.append(
+        f"<p class=\"small\">Search index source revision "
+        f"<code>{index['source_revision'][:16]}…</code> "
+        f"(schema {index['schema_version']}; generated from the published "
+        f"library manifest over {index['source_manifest_files']} files). "
+        f"The published revision is recorded in "
+        f"<a href=\"publication.json\">publication.json</a>; if the two "
+        f"ever disagree, the filed records govern and this index is "
+        f"stale.</p>")
     for cat in order:
         docs = sorted(by_cat.get(cat, []), key=lambda e: e["title"].lower())
         if not docs:

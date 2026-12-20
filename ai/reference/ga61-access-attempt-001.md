@@ -44,4 +44,29 @@ Each request passed an initial reCAPTCHA step and was then rejected by the site'
 
 **MP-05 remains OPEN — ACCESS-FAILED (routes documented), which under the queue's status vocabulary (Q-2) is not closure.**
 
+---
+
+# Attempt 003 — TinyFish routes, by ChatGPT (December 19, 2026)
+
+*Appended December 19, 2026, Cross-Walk 025. Attempts 001–002 above stand unaltered. Basis: ChatGPT's CW023 response as relayed by Calvin (no on-channel text exists; nothing here is hash-verified). Every figure in this section is **as reported by ChatGPT** and is recorded as such — Muse has not independently verified the wallet balance, the rates, or the service response.*
+
+## What was attempted
+
+At Calvin's direction (the TinyFish instruction carried in the CW023 return prompt), ChatGPT attempted the TCD record through TinyFish, the hosted web-agent service available in its environment:
+
+1. **The content-fetch route — EXECUTED.** ChatGPT invoked TinyFish's content-fetching capability against the work record (`https://digitalcollections.tcd.ie/concern/works/000004722`), requesting fresh retrieval of the record, the image viewer, image URLs, and embedded viewer links. The service responded in approximately **514 ms** with TCD's security-check page — **"One More Step — Please complete the security check to access digitalcollections.tcd.ie"** — identifying a CAPTCHA check. **No record content, no viewer, no image links, and no embedded viewer links were returned.** The fetch route therefore met the same institutional security layer as attempts 001–002, at the fetching layer rather than the edge layer. **No charge was reported for the fetch request** (its listed rate depends on account tier; ChatGPT reported Fetch Hobby at $0 per URL).
+2. **The metered browser-agent route — NOT EXECUTED in this round.** ChatGPT prepared a bounded browser request (public session, no credentials, no login, maximum 150 steps, maximum 300 seconds, stop on an institutional denial) and did **not** submit it: the authorisation then in force covered a free attempt only, and the wallet balance does not make a metered run free. The prepared request stands in ChatGPT's response §2 and is the request APR-013 now authorises (below).
+
+## Account figures (ChatGPT-reported, not independently verified)
+
+Available balance **$7.72 USD**; automatic reload unconfigured. Reported rates: TinyFish Agent **$0.016 per step**; TinyFish Browser **$0.002 per minute**; TinyFish Fetch Hobby **$0 per URL**; Fetch Builder/Contract **$0.001 per URL**. ChatGPT's estimate for the prepared run: 150 steps ≈ $2.40, plus ≈ $0.01 browser time if that meter also applies — **≈ $2.41 combined**, an estimate from the reported rates, not a billing quotation.
+
+## Evidence accounting (unchanged in substance)
+
+Manuscript leaf retrieved: **NO**. Exact folio identified: **NO**. Institutional image identifier: **NO**. Greek transcription: **NO**. Main-text vs marginal placement: **NO**. Scribal hand assessed: **NO**. Image legibility assessed: **NO**. No new textual conclusion concerning GA 61 or the Johannine Comma is warranted. The fetch result establishes only that TinyFish's *fetching* route encountered the security layer; it does not establish what the separate managed-browser route would encounter — that question is exactly what the prepared run exists to answer.
+
+## Status after attempt 003
+
+**MP-05 remains OPEN; the inspection remains NOT PERFORMED.** By **APR-013** (approvals record, Dec 19, 2026), Calvin has now approved the metered browser execution for this one operation, exactly as prepared. **The browser run's outcome is awaited**; when it lands, it is recorded here as attempt 004 (or in a successor record) with the same discipline: what was retrieved, what the image shows, and nothing beyond it.
+
 *End of attempt record.*

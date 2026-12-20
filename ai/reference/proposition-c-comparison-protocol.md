@@ -55,4 +55,13 @@ Protocol filed; the §2 comparison has **not** been run; the §3 external set is
 6. **Hand and production differences.** Record hand changes and production-unit boundaries across the comparison set; a pattern confined to one hand or production unit is reported as such and is not generalised to the codex.
 7. **Outcome discipline.** If the sensitivity checks leave the evidence unable to discriminate between the competing explanations, Proposition C remains **OPEN** — the amendment changes the completeness standard for a run, never the §5 standing rule.
 
+## 8. Amendment — dependence caution (added December 19, 2026, Cross-Walk 025)
+
+*The caution below was stated in ChatGPT's CW023 response (its §11, relayed by Calvin; no on-channel text) and is adopted as a dated amendment to this protocol. It binds any future run of the §2/§3 comparison alongside the §7 sensitivity checks.*
+
+1. **The comparison set is not a sample of independent observations.** The fifteen partially blank book-end columns are **internal comparanda, not automatically independent observations**. They come from one codex, one production, and a small number of hands working under shared conventions; treating them as fifteen independent data points would overstate whatever pattern they show.
+2. **Dependence must be recorded, not assumed away.** Any run of the comparison records the potential dependence arising from **common scribal practice, shared manuscript-production context, and repeated structural features** (book-end position, quire position, corpus) across the set — per column where the record allows, and for the set as a whole in every case (extending §7 check 6 from a reporting variable to a standing caveat on inference).
+3. **No statistical-significance language without a model.** No claim of statistical significance, probability, or confidence may be made from the comparison set **without an appropriate sampling and dependence model** stated in advance. Absent such a model, comparison outcomes are reported qualitatively — which explanations the observations discriminate, and which they do not — under the §5 standing rule.
+4. **Status unchanged.** This amendment tightens the inference standard for a future run; it gathers no evidence and changes no status. **Proposition C remains OPEN.**
+
 *End of protocol.*
