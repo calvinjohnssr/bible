@@ -203,40 +203,45 @@ def claim_entries():
             "_text": f"{cid} — {wording} {excerpt_extra} {dup}".strip(),
         })
 
-    # (a) CG-ACC-001 mapping — Studies 001–004, fullest accounting context.
-    mapping = ROOT / "reference" / "claim-accounting" / "studies-001-004-counting-units.csv"
+    # (a) CG-ACC-001 mapping — Studies 001–004, fullest accounting context;
+    #     Studies 012–013 mapping (Cross-Walk 026) read the same way.
     mapped_ids = set()
-    with open(mapping, newline="", encoding="utf-8") as fh:
-        for row in csv.DictReader(fh):
-            cid = row["canonical_id"]
-            mapped_ids.add(cid)
-            dup_raw = (row["dup_adjudication_status"] or "none").strip()
-            # CG-D27: the accounting badge is the counting eligibility;
-            # duplicate-candidate status rides alongside in dup_status,
-            # never replacing it (a candidate is still counted as filed
-            # until adjudication says otherwise — CW023 rule (c)).
-            accounting = row["counting_eligibility"]
-            dup = "" if dup_raw == "none" else dup_raw
-            extra = f"Accounting: {accounting}." if dup else ""
-            if row["study"] == "S002":
-                # CG-D34 (Cross-Walk 025): Study 002's counting-unit
-                # identities rest on named exception EXC-002-A — one of
-                # two tally-equivalent decompositions on file. The
-                # unresolved interpretation rides on every Study 002
-                # claim result, not only in the accounting README.
-                note = ("Unit attribution under named exception "
-                        "EXC-002-A (one of two tally-equivalent "
-                        "decompositions on file; see the claim-accounting "
-                        "README).")
-                extra = (extra + " " + note).strip()
-            add(cid, row["source_wording_short"], row["classification"],
-                accounting, dup, "ai/reference/claim-register.md", extra)
+    for mapping in (ROOT / "reference" / "claim-accounting" / "studies-001-004-counting-units.csv",
+                    ROOT / "reference" / "claim-accounting" / "studies-012-013-counting-units.csv"):
+        if not mapping.exists():
+            continue
+        with open(mapping, newline="", encoding="utf-8") as fh:
+            for row in csv.DictReader(fh):
+                cid = row["canonical_id"]
+                mapped_ids.add(cid)
+                dup_raw = (row["dup_adjudication_status"] or "none").strip()
+                    # CG-D27: the accounting badge is the counting eligibility;
+                    # duplicate-candidate status rides alongside in dup_status,
+                    # never replacing it (a candidate is still counted as filed
+                    # until adjudication says otherwise — CW023 rule (c)).
+                accounting = row["counting_eligibility"]
+                dup = "" if dup_raw == "none" else dup_raw
+                extra = f"Accounting: {accounting}." if dup else ""
+                if row["study"] == "S002":
+                    # CG-D34 (Cross-Walk 025): Study 002's counting-unit
+                    # identities rest on named exception EXC-002-A — one of
+                    # two tally-equivalent decompositions on file. The
+                    # unresolved interpretation rides on every Study 002
+                    # claim result, not only in the accounting README.
+                    note = ("Unit attribution under named exception "
+                            "EXC-002-A (one of two tally-equivalent "
+                            "decompositions on file; see the claim-accounting "
+                            "README).")
+                    extra = (extra + " " + note).strip()
+                add(cid, row["source_wording_short"], row["classification"],
+                    accounting, dup, "ai/reference/claim-register.md", extra)
 
     # (b) Claim register §7 tables, subsections 7.5–7.10 only (Studies
     #     005–007, References 2.1–2.3). Subsections 7.1–7.4 are NOT read
     #     here: the CG-ACC-001 mapping in (a) is their governing
     #     accounting layer (CW023), and reading both would double-list
-    #     the same claims under two ID forms.
+    #     the same claims under two ID forms. Subsections 7.12–7.13
+    #     (Studies 012–013, CW026) are likewise mapping-governed via (a).
     reg = (ROOT / "reference" / "claim-register.md").read_text(encoding="utf-8")
     sec7 = reg.split("## 7.", 1)[1] if "## 7." in reg else ""
     current = None

@@ -8,6 +8,7 @@
 |---|---|
 | `studies-001-004-counting-units.csv` | One row per source proposition in Studies 001–004: counting units and subordinate grades, with the ten CG-ACC-001 fields plus a register cross-reference and notes |
 | `study-002-alternative-mapping.csv` | The **alternative** Study 002 decomposition under EXC-002-A (claim (iv) counted once per book; claim (i) counted whole), filed at Cross-Walk 025 with the same columns. **Non-operative**: the adopted mapping above governs every tally, ID, and surface; this file exists so the unresolved interpretation is on record in machine-readable form, not because it is used |
+| `studies-012-013-counting-units.csv` | One row per graded claim in Studies 012–013 (Cross-Walk 026): 26 counting units, no subordinates, no restatements. Built from the studies' own verdict tables; the validator derives both tallies from it and the identity pin covers these sets too |
 
 ## The vocabulary (CG-ACC-001 cross-walk, summary)
 
@@ -37,6 +38,10 @@ The eight accounting terms are adopted with the register's existing usage mapped
 **Study 003 — printed tally 2/4/2/0 over 8 claims. Mapping: 8 counting units → 2/4/2/0. REPRODUCED.** The study's claim table L-01–L-08 is the unit set. L-04 carries a split verdict in the study (doesn't hold for the languages — the claim as proposed, and the counted grade; partly holds for writing technology — carried as subordinate S003-L-04a). L-02's historicity note is subordinate S003-L-02a, exactly as the study's own tally note states. The §7.3 backfill's rows mostly grade a different claim set under the same L-numbers (a lost-books set), with two grade divergences where the propositions do correspond.
 
 **Study 004 — printed tally 3/1/3/1 over 8 claims. Mapping: 8 counting units → 3/1/3/1. REPRODUCED.** The study's tally paragraph enumerates its eight, and the mapping follows it: §3.2 composition date (H), §3.2 authorship (CV), §5.1 (P), §5.2 (D), §5.3 (D), §5.4 (D), §5.5 survival (H), §5.5 Hebrew composition (H). Three subordinate restatements/softer claims (§5.1, §5.2, §5.4) carry parents. The §7.4 backfill missed both §3.2 counted claims — including the study's only can't-verify — which is why its rows show no CV for this study.
+
+**Study 012 — printed tally 8/5/1/0 over 14 claims. Mapping: 14 counting units → 8/5/1/0. REPRODUCED** (Cross-Walk 026). The study's verdict table (G-01–G-14) is the unit set; no subordinates, no restatements. Canonical forms S012-G01…G14.
+
+**Study 013 — printed tally 3/3/5/1 over 12 claims. Mapping: 12 counting units → 3/3/5/1. REPRODUCED** (Cross-Walk 026). The study's verdict table (E-01–E-12) is the unit set; no subordinates, no restatements. Canonical forms S013-E01…E12 — the set code is load-bearing here, since the bare E-series also names Study 008's claims.
 
 ## Named exception
 

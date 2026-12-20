@@ -4,7 +4,7 @@
 
 **Tally order everywhere below:** holds up / partly holds / doesn't hold / can't verify.
 
-## 1. Studies — 139 graded claims filed (001–011)
+## 1. Studies — 165 graded claims filed (001–013)
 
 | Study | Claim set | Claims | Tally | Filed location |
 |---|---|---:|---:|---|
@@ -19,8 +19,10 @@
 | 009 | The Ending of Mark dossier (M-01–M-18, with M-03 split a/b; MP-07 grading — approved Dec 19, 2026) | 19 | 9 / 4 / 4 / 2 | `studies/009-ending-of-mark.md` |
 | 010 | Pericope Adulterae dossier (P-01–P-19; MP-08 grading — approved Dec 19, 2026) | 19 | 9 / 4 / 4 / 2 | `studies/010-pericope-adulterae.md` |
 | 011 | Canon lists in chronological order (C-01–C-12, MP-09 grading — approved Dec 19, 2026) | 12 | 4 / 1 / 6 / 1 | `studies/011-canon-list-comparison.md` |
-| **Total** | **Studies only, each set's tally as printed** | **139** | **45 / 31 / 50 / 13** | — |
-| **Corrected total** | **Studies only, with the eight [R] restatements in Studies 008–010 counted once only (supersession note below)** | **131** | **44 / 29 / 48 / 10** | — |
+| 012 | The 1560 Geneva Bible (G-01–G-14; ordered by Calvin Dec 19, 2026) | 14 | 8 / 5 / 1 / 0 | `studies/012-geneva-bible-1560.md` |
+| 013 | The Ethiopian Bible and the 81-Book Canon (E-01–E-12; ordered by Calvin Dec 19, 2026) | 12 | 3 / 3 / 5 / 1 | `studies/013-ethiopian-bible-81-books.md` |
+| **Total** | **Studies only, each set's tally as printed** | **165** | **56 / 39 / 56 / 14** | — |
+| **Corrected total** | **Studies only, with the eight [R] restatements in Studies 008–010 counted once only (supersession note below)** | **157** | **55 / 37 / 54 / 11** | — |
 
 **Supersession note for Studies 008–010 (Dec 19, 2026).** Studies 008–010 expand and supersede Reference 2.1 §§5.6, 5.4, and 5.5 respectively as the operative dossiers. Eight claims inside them are flagged **[R]** restatements of claims already graded in earlier sets, carried so each dossier is complete and excluded from the corrected total above: Study 008 — E-16 (restates CG-JC-05, Cross-Walk 002 set), E-17 (restates the §5.6 headline), E-18 (restates CG-JC-02, Cross-Walk 002 set); Study 009 — M-01 (restates the §5.4 headline), M-13 (restates §5.4's subordinate grade); Study 010 — P-01 (restates the §5.5 headline), P-17 and P-18 (restate §5.5's subordinate grades). **Every restated verdict was confirmed unchanged; no Reference 2.1 headline verdict changed.** The new claims added by Studies 008–010 number 48 (15 + 17 + 16), tallying 24 / 9 / 12 / 3. Study 011's own boundary flags below stand as written and are not altered by this note.
 
@@ -78,7 +80,7 @@ Cross-walks grade inbox filings as ADDS / DUPLICATES / CONFLICTS. A cross-walk d
 
 | Set code | Set | Local ID form | Example |
 |---|---|---|---|
-| S001–S011 | Studies 001–011 | as printed in the study (L-, J-, U-, E-, M-, P-, C- series; Studies 001/002/004/006 are numbered in-study) | S010-P03 |
+| S001–S013 | Studies 001–013 | as printed in the study (L-, J-, U-, E-, M-, P-, C-, G- series; Studies 001/002/004/006 are numbered in-study) | S010-P03 |
 | R21 | Reference 2.1 headline cases | C1–C6 in § order (Jeremiah; Deut 32; 1 Sam 17–18; Mark; Pericope; Comma) | R21-C6 |
 | R22 | Reference 2.2 scorecard | claims 1–15 | R22-11 |
 | R23 | Reference 2.3 scorecard | claims 1–10 | R23-04 |
@@ -93,7 +95,7 @@ Cross-walks grade inbox filings as ADDS / DUPLICATES / CONFLICTS. A cross-walk d
 
 | Prefix / code | Namespace | Owner | Scope / status |
 |---|---|---|---|
-| S001–S011 | Study claim sets | Muse | In use (§6.1); further S-numbers reserved sequentially as studies are filed |
+| S001–S013 | Study claim sets | Muse | In use (§6.1); further S-numbers reserved sequentially as studies are filed |
 | R21 / R22 / R23 | Reference-base headline sets 2.1–2.3 | Muse | In use (§6.1) |
 | FND | Foundations bases (MP-12) | Muse | In use (§6.1) |
 | CW002 | Cross-Walk 002 candidate set | ChatGPT (filed) / Muse (register) | In use (§6.1) |
@@ -113,6 +115,8 @@ Cross-walks grade inbox filings as ADDS / DUPLICATES / CONFLICTS. A cross-walk d
 *Updated Dec 19, 2026 (MP-09 + MP-12 run): 8 study claim sets filed (83 claims — Studies 001–007 and 011; Studies 008–010 pending entry when the parallel run files them), 4 reference-base headline sets (40 claims/cases, with the notes above), 1 cross-walked candidate claim set (5 claims), and supplemental/infrastructure items as tabled. Project-wide filed total across study and reference-base headline sets: 123 graded claims/cases, subject to every restatement and subordinate-grade flag in this register.*
 
 *Updated Dec 19, 2026 (MP-06/07/08 run): Studies 008–010 entered above. 11 study claim sets filed (139 claims as printed; 131 with the eight [R] restatements in Studies 008–010 counted once only), 4 reference-base headline sets (40 claims/cases, with the notes above), 1 cross-walked candidate claim set (5 claims), and supplemental/infrastructure items as tabled. Project-wide filed total across study and reference-base headline sets: 179 graded claims/cases as printed, subject to every restatement and subordinate-grade flag in this register.*
+
+*Updated Dec 19, 2026 (Cross-Walk 026): Studies 012–013 entered above (both ordered by Calvin, Dec 19, 2026; graded in the studies as filed; canonical IDs and the counting-unit mapping at §7.12–§7.13 and `reference/claim-accounting/studies-012-013-counting-units.csv`). 13 study claim sets filed (**165 claims as printed; 157** with the eight [R] restatements counted once only — printed 56/39/56/14, corrected **55/37/54/11**, both recomputed from the studies' own rows at this filing), 4 reference-base headline sets (40 claims/cases, unchanged), 1 cross-walked candidate claim set (5 claims), and supplemental/infrastructure items as tabled. Project-wide filed total across study and reference-base headline sets: **205 graded claims/cases as printed**, subject to every restatement and subordinate-grade flag in this register. Study 013's local E-series collides with Study 008's E-series by letter only; canonical IDs (S013-E01… vs S008-E01…) are distinct, which is what the §6.1 scheme exists for. Study 013's Enoch/Jubilees contents claims (S013-E02) are adjacent to Study 001's canonicity claims but grade a different proposition (the contents of the 81-book list, not Enoch's status in it) — flagged here, not merged, and no dedup adjudication is claimed.*
 
 
 ---
@@ -321,6 +325,50 @@ Tally 7/2/5/1 — reconciles with §1.
 | R23-10 | §9 | The Judaism of Jesus's world was untouched by Greek culture | D | counts |
 
 Tally 0/5/5/0 — reconciles with §1. (The file prints local IDs C-01–C-10; canonical forms above.)
+
+### 7.12 Study 012 — The 1560 Geneva Bible (14 rows: 14 count)
+
+*Filed December 19, 2026, Cross-Walk 026. The study was ordered by Calvin the same day and carries its own G-series local IDs; the tally-bearing layer is the counting-unit mapping at `reference/claim-accounting/studies-012-013-counting-units.csv`, built from the study's rows, from which the table below is also drawn.*
+
+| ID | § | Claim (one line) | Verdict | Eligibility |
+|---|---|---|---|---|
+| S012-G01 | §1 | First complete English Bible printed in Geneva (1560), by Rowland Hall, produced by Marian exiles | H | counts |
+| S012-G02 | §1 | William Whittingham was its editor/principal translator | P | counts |
+| S012-G03 | §2 | First English Bible with numbered verses throughout | H | counts |
+| S012-G04 | §2 | First to use numbered chapters and verses in English | P | counts |
+| S012-G05 | §2 | First English Bible printed in Roman type | P | counts |
+| S012-G06 | §2 | First quarto study Bible, with extensive marginal notes | H | counts |
+| S012-G07 | §2 | The "Breeches Bible" — the name comes from Gen 3:7 | H | counts |
+| S012-G08 | §3 | James VI/I named the notes on Exod 1:19 and 2 Chron 15:16 as seditious | H | counts |
+| S012-G09 | §5.2 | "King James banned the Geneva Bible" | D | counts |
+| S012-G10 | §3 | The notes objection led directly to the KJV commission and its no-notes rule | H | counts |
+| S012-G11 | §5.1 | "The Bible of Shakespeare" | H | counts |
+| S012-G12 | §5.1 | "The Bible of the Pilgrims" | P | counts |
+| S012-G13 | §5.1 | The most popular English Bible until the KJV overtook it c. 1640s | P | counts |
+| S012-G14 | §4 | First English Bible printed in Scotland (1579) | H | counts |
+
+Tally 8/5/1/0 — reconciles with §1 and with the study's own closing tally line.
+
+### 7.13 Study 013 — The Ethiopian Bible and the 81-Book Canon (12 rows: 12 count)
+
+*Filed December 19, 2026, Cross-Walk 026. The study was ordered by Calvin the same day. Its local IDs are an E-series, colliding by letter with Study 008's E-series; the canonical forms below are the citations of record (§6.1). The tally-bearing layer is the same mapping file as §7.12.*
+
+| ID | § | Claim (one line) | Verdict | Eligibility |
+|---|---|---|---|---|
+| S013-E01 | §2 | The Ethiopian Orthodox canon counts 81 books (46 OT + 35 NT) | H | counts |
+| S013-E02 | §2 | The canon includes Enoch, Jubilees, 1–3 Meqabyan, Psalm 151, 4 Baruch, Josippon, and the church-order books (Sinodos, Covenant, Clement, Didascalia) | H | counts |
+| S013-E03 | §2 | The three books of Meqabyan are the books of Maccabees under another name | D | counts |
+| S013-E04 | §4 | "The Ethiopian Bible is the most complete Bible" | P | counts |
+| S013-E05 | §4 | "The Ethiopian Bible is the oldest Bible" | D | counts |
+| S013-E06 | §4 | The Garima Gospels are among the oldest illuminated Gospel books in the world | P | counts |
+| S013-E07 | §5.2 | "The Ethiopian canon was never changed by councils or Rome" | P | counts |
+| S013-E08 | §5.2 | "81 books against 66 or 73 means the other churches removed books" | D | counts |
+| S013-E09 | §3 | The Ge'ez Bible was translated from Greek in the Aksumite period | H | counts |
+| S013-E10 | §6 | "The 1840 BFBS Ethiopic Bible edited by Platt" | D | counts |
+| S013-E11 | §6 | "The 1961 Haile Selassie Bible is the ancient Ge'ez Bible in modern form" | D | counts |
+| S013-E12 | §7 | A complete official digital copy of the 81-book Ge'ez Bible is openly accessible online | CV | counts |
+
+Tally 3/3/5/1 — reconciles with §1 and with the study's own closing tally line. S013-E02 is adjacent to Study 001's Enoch-canonicity claims (it grades the contents of the 81-book list, not Enoch's status) — flagged at §1's update note, not merged, no dedup adjudication claimed.
 
 ### 7.11 M-17 semantic dedup pass over the backfilled sets — candidates flagged, nothing merged
 

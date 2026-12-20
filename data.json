@@ -12,21 +12,21 @@
       }
     },
     "studies_corrected": {
-      "claims": 131,
+      "claims": 157,
       "tally": {
-        "cant_verify": 10,
-        "doesnt_hold": 48,
-        "holds_up": 44,
-        "partly_holds": 29
+        "cant_verify": 11,
+        "doesnt_hold": 54,
+        "holds_up": 55,
+        "partly_holds": 37
       }
     },
     "studies_printed": {
-      "claims": 139,
+      "claims": 165,
       "tally": {
-        "cant_verify": 13,
-        "doesnt_hold": 50,
-        "holds_up": 45,
-        "partly_holds": 31
+        "cant_verify": 14,
+        "doesnt_hold": 56,
+        "holds_up": 56,
+        "partly_holds": 39
       }
     }
   },
@@ -175,6 +175,32 @@
       "title": "Canon lists in chronological order (C-01–C-12, MP-09 grading — approved Dec 19, 2026)"
     },
     {
+      "claims": 14,
+      "file": "studies/012-geneva-bible-1560.md",
+      "kind": "study",
+      "set": "S012",
+      "tally": {
+        "cant_verify": 0,
+        "doesnt_hold": 1,
+        "holds_up": 8,
+        "partly_holds": 5
+      },
+      "title": "The 1560 Geneva Bible (G-01–G-14; ordered by Calvin Dec 19, 2026)"
+    },
+    {
+      "claims": 12,
+      "file": "studies/013-ethiopian-bible-81-books.md",
+      "kind": "study",
+      "set": "S013",
+      "tally": {
+        "cant_verify": 1,
+        "doesnt_hold": 5,
+        "holds_up": 3,
+        "partly_holds": 3
+      },
+      "title": "The Ethiopian Bible and the 81-Book Canon (E-01–E-12; ordered by Calvin Dec 19, 2026)"
+    },
+    {
       "claims": 6,
       "file": "reference/2.1-textual-criticism.md` §§5–7",
       "kind": "reference-base",
@@ -255,11 +281,11 @@
   ],
   "generated": {
     "by": "site/code/sitebuild/build_data_json.py",
-    "generated_utc": "2026-12-19T23:37:37Z",
+    "generated_utc": "2026-12-20T01:30:28Z",
     "sources": {
-      "reference/claim-register.md": "9ba8410a867c4ba63752630ee8731f329ee542828ebb083f5dc36c5e007300ae",
+      "reference/claim-register.md": "b9c9344f08a47def95cee92dc555375512b7aef77e35b390a475566f9cc13739",
       "reference/corrections-register.md": "f167a81ea686e310baa90eed64a59d9df3a9519c934cb63fd69f0fa248fdded2",
-      "site/code/sitebuild/data_snapshot.json": "c0ac0c5ecb9c8728e62b11093943e5838937d4659b4d78e4692e94454f47e64a"
+      "site/code/sitebuild/data_snapshot.json": "44742c379ed6bec0d262fa4c434c041eee8c7be7b310c930b4ee6b1d3a4b1cfa"
     }
   },
   "predictions": [],
@@ -281,8 +307,8 @@
     "queue_file": "QUEUE.md (project record)",
     "rules_file": "PROJECT-RULES.md (project record; 44 rules, sections A–H)",
     "standing_verdict": null,
-    "standing_verdict_note": "131 unique graded study claims (44 hold up / 29 partly / 48 don't hold / 10 can't verify; 139 as printed, with the eight flagged restatements in Studies 008–010 counted once) across Studies 001–011, plus 40 reference-base headline claims/cases (12/12/15/1). Semantic deduplication is pending (MP-13): 131 is the claim register's corrected total, not an exhaustively deduplicated project-wide total.",
-    "status": "live — repos + both sites verified; Studies 001–011, reference base 2.1–2.3, the palaeography & codicology foundation, the claim and corrections registers, and the first-hand inspection dossiers filed (December 19, 2026)",
+    "standing_verdict_note": "157 unique graded study claims (55 hold up / 37 partly / 54 don't hold / 11 can't verify; 165 as printed, with the eight flagged restatements in Studies 008–010 counted once) across Studies 001–013, plus 40 reference-base headline claims/cases (12/12/15/1). Semantic deduplication is pending (MP-13): 157 is the claim register's corrected total, not an exhaustively deduplicated project-wide total.",
+    "status": "live — repos + both sites verified; Studies 001–013, reference base 2.1–2.3, the palaeography & codicology foundation, the claim and corrections registers, and the first-hand inspection dossiers filed (December 19, 2026)",
     "tagline": "Every reading collated. Every claim graded. Every correction on the record — including ours."
   },
   "reference_base": [

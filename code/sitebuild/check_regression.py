@@ -439,6 +439,19 @@ def check_search():
                              "(python + node harness, simulated execution)")
 
 
+def check_log_guard():
+    name = "17. Verification-log mirror-direction guard — ENG-R3-04 (tests/verification_log_guard.py)"
+    proc = subprocess.run(
+        [sys.executable, os.path.join(ROOT, "tests", "verification_log_guard.py")],
+        capture_output=True, text=True)
+    tail = proc.stdout.strip().splitlines()
+    summary = tail[-1] if tail else ""
+    if proc.returncode == 0:
+        report(name, "PASS", summary)
+    else:
+        report(name, "FAIL", f"guard exit {proc.returncode}: {summary}")
+
+
 def main():
     print("D-23 PRE-PUBLISH REGRESSION CHECKS — mechanically testable subset")
     print("(semantic accuracy is not machine-checkable; it stays with cross-walk review)\n")
@@ -463,6 +476,7 @@ def main():
     check_svg_text()
     check_claim_accounting()
     check_search()
+    check_log_guard()
     failed = [n for n, s in RESULTS if s == "FAIL"]
     print(f"\nSummary: {sum(1 for _, s in RESULTS if s == 'PASS')} PASS, "
           f"{len(failed)} FAIL, {sum(1 for _, s in RESULTS if s == 'SKIP')} SKIP")

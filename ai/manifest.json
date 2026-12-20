@@ -1,5 +1,5 @@
 {
-  "count": 141,
+  "count": 150,
   "files": [
     {
       "path": "CHATGPT-GITHUB-ACCESS.md",
@@ -33,8 +33,8 @@
     },
     {
       "path": "QUEUE.md",
-      "bytes": 103672,
-      "sha256": "d8bac56abdafc7ddba3191cfa14d5a7c7e417948e3a7f2d0843a3b47da28804b"
+      "bytes": 115576,
+      "sha256": "347b6c747e2d27d57672f711f45b7db63fa56f52630cbf8bb366d9d9581dfc1b"
     },
     {
       "path": "README.md",
@@ -97,6 +97,16 @@
       "sha256": "e9535bdb2f94830a461eecfefb176e005922fc5b1714822a4adb85c1ac50b560"
     },
     {
+      "path": "studies/012-geneva-bible-1560.md",
+      "bytes": 22549,
+      "sha256": "077f47e0cd8bb07bb6982fc6b77a85fce59fde15fa86d805bc4939100a125fce"
+    },
+    {
+      "path": "studies/013-ethiopian-bible-81-books.md",
+      "bytes": 28359,
+      "sha256": "39600e18dfb374f33573cceff32f5b80bd84a76f970a4f7019eb1bef67e7c292"
+    },
+    {
       "path": "studies/README.md",
       "bytes": 315,
       "sha256": "158f5bca353e481d8dbc6a770fc2544d85f421f28ebd284f0a75de0e91faf152"
@@ -133,13 +143,13 @@
     },
     {
       "path": "reference/approvals-record.md",
-      "bytes": 17100,
-      "sha256": "12b9442aff5d5772e98ca0fc94b1ce51d158d62488d56f4823656dfef4d18830"
+      "bytes": 22500,
+      "sha256": "50fe38924cde4edf6019ddfa1d49e60f7e5bdc45fa00b7d73a6d8cad339ea211"
     },
     {
       "path": "reference/claim-register.md",
-      "bytes": 48263,
-      "sha256": "9ba8410a867c4ba63752630ee8731f329ee542828ebb083f5dc36c5e007300ae"
+      "bytes": 53654,
+      "sha256": "b9c9344f08a47def95cee92dc555375512b7aef77e35b390a475566f9cc13739"
     },
     {
       "path": "reference/claude-research-ideas-001.md",
@@ -173,8 +183,13 @@
     },
     {
       "path": "reference/design-change-register.md",
-      "bytes": 70814,
-      "sha256": "38f93bcb02f988934279416a994af6bc8a8fc725794c4fc72995fd085f1e106e"
+      "bytes": 78435,
+      "sha256": "3fad964241d1710742791ade34b64aca99d4261fd529d6b9f4a13ed804940582"
+    },
+    {
+      "path": "reference/eng-r3-04-investigation.md",
+      "bytes": 4188,
+      "sha256": "c71bd64038e159717bfbbe7c435fa6cb09e4c3583c2a96c56a8c0006c0f4ebd4"
     },
     {
       "path": "reference/foundations-palaeography-codicology.md",
@@ -183,8 +198,18 @@
     },
     {
       "path": "reference/ga61-access-attempt-001.md",
-      "bytes": 8899,
-      "sha256": "2a6c2a8721fb6e286df52dd6b4ca85da90f8903add8bc07b7833b3f572efbcda"
+      "bytes": 12563,
+      "sha256": "7b6f451fb125e241fd95d4b0d992c35aa00950fd9066684ea854af5215436f0a"
+    },
+    {
+      "path": "reference/ga61-attempt-005-ntvmr.md",
+      "bytes": 7478,
+      "sha256": "39aeabbb757d5c1126a7cb538f3b554ebd9407a77284f8ea1faeaafb76858272"
+    },
+    {
+      "path": "reference/intf-expert-access-request.md",
+      "bytes": 1909,
+      "sha256": "3887d17756528b07ef803500ece5843fe7d2a67257a1ce8423948b1871e6a8e3"
     },
     {
       "path": "reference/master-plan-review.md",
@@ -283,13 +308,18 @@
     },
     {
       "path": "reference/claim-accounting/README.md",
-      "bytes": 14794,
-      "sha256": "f660dd2660ffdf03023312bb80c9f83cd3429a6030f44135058b64d58bac8a4b"
+      "bytes": 15675,
+      "sha256": "df2f96866b366da3abae7090686ba9305020c2e54e856cadba76b9fadb99f75f"
     },
     {
       "path": "reference/claim-accounting/studies-001-004-counting-units.csv",
       "bytes": 12227,
       "sha256": "88aadaf9d6af2ad2d5ea21590604a1d8bcea1d3793b9fb6b3e8481316bad897d"
+    },
+    {
+      "path": "reference/claim-accounting/studies-012-013-counting-units.csv",
+      "bytes": 5073,
+      "sha256": "3b47145b41a56fed48fc50db79e7aa4fb2550fc65cc12e91a4aa2733aacd09ee"
     },
     {
       "path": "reference/claim-accounting/study-002-alternative-mapping.csv",
@@ -572,9 +602,19 @@
       "sha256": "31d7e6ee0c69738abb6237a149ba5b778200eeab5752e2772d908464deaeb22a"
     },
     {
+      "path": "comms/to-chatgpt/BP-MSG-20261219-030.body.md",
+      "bytes": 10062,
+      "sha256": "5d73683e5c75c19d87d3197b14a5611f99002b89f60957b2ec7b04aa7cd63a3f"
+    },
+    {
+      "path": "comms/to-chatgpt/BP-MSG-20261219-030.json",
+      "bytes": 2451,
+      "sha256": "3a9e50002d4798e8b7538c6ebababe65f7c7b0c111bbe3749fc25d06d3500f4a"
+    },
+    {
       "path": "comms/to-chatgpt/manifest.json",
-      "bytes": 13178,
-      "sha256": "fd32fd062b58149a63eebc5de99080aec331cda698322a8bec6983aef462a9a3"
+      "bytes": 13696,
+      "sha256": "c126c9d79c2b834a16302e04ba0b502c0953f24b295ad554ebb43c953dea708a"
     },
     {
       "path": "cross-walks/005-chatgpt-master-plan.md",
@@ -685,6 +725,11 @@
       "path": "cross-walks/025-tinyfish-approval-and-cw024.md",
       "bytes": 20130,
       "sha256": "b8429436e286e44ab99c05f6d440ce4786a52ddff28f6946e5c7745b1a6ab8fd"
+    },
+    {
+      "path": "cross-walks/026-studies-012-013-ga61-giants.md",
+      "bytes": 20273,
+      "sha256": "e0edcddd5c212b04ddda409abe079f27fc3e3032bfadf16d3a605b87fc493189"
     },
     {
       "path": "evidence-images/README.md",
