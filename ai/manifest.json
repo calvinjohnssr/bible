@@ -1,5 +1,5 @@
 {
-  "count": 172,
+  "count": 174,
   "files": [
     {
       "path": "CHATGPT-GITHUB-ACCESS.md",
@@ -33,8 +33,8 @@
     },
     {
       "path": "QUEUE.md",
-      "bytes": 131959,
-      "sha256": "fb3017648b0a461227addec619b97f21c1fa3b87f13b09924e1c9de7b46b0dec"
+      "bytes": 134245,
+      "sha256": "9c02c265bc967a18904681a252bfba3e7033310f52a01bb24a6bac84f528232b"
     },
     {
       "path": "README.md",
@@ -143,13 +143,13 @@
     },
     {
       "path": "reference/approvals-record.md",
-      "bytes": 26543,
-      "sha256": "de9e241f60a477b9b14a882ded235e227b2d407eb786ad801276bc336581e7f6"
+      "bytes": 27807,
+      "sha256": "8b9bbace65426857c96ca67ff60c3ee82f56c54696cc69ae4b18dde05202d6af"
     },
     {
       "path": "reference/claim-register.md",
-      "bytes": 56595,
-      "sha256": "8c0b28bc46ef2e6c48901e2d282d422f8cb58e8fab42713c170fd5bdb206585f"
+      "bytes": 58685,
+      "sha256": "07b4a8c757a26adc5efb01d521dac98d584c8b752650c97895d4526def1480c2"
     },
     {
       "path": "reference/claude-research-ideas-001.md",
@@ -158,8 +158,8 @@
     },
     {
       "path": "reference/corrections-register.md",
-      "bytes": 40508,
-      "sha256": "2b6f90aa2f86b14bcd8ba9984a3a75e045cae67d268a095a7a6f7eab718fd2ca"
+      "bytes": 46457,
+      "sha256": "c49328a4d26d633e23e2251be7bb03a2d16b72559082e40bb4ae6e6afea9dbc2"
     },
     {
       "path": "reference/crosswalk-001-chatgpt-worker-infrastructure.md",
@@ -672,9 +672,19 @@
       "sha256": "fcade464e8fc41f2d418215b6aefc8e39ddd6fba38855be08a53280751293e74"
     },
     {
+      "path": "comms/to-chatgpt/BP-MSG-20261220-051.body.md",
+      "bytes": 4355,
+      "sha256": "c90b91fe40607287bca9ca6079cf045600f677982720194b075da41cd1062f25"
+    },
+    {
+      "path": "comms/to-chatgpt/BP-MSG-20261220-051.json",
+      "bytes": 916,
+      "sha256": "a4ba032b760494bdcb1924f5678e0a682c1f3d92b71a1ebc72d00357d2a91cbe"
+    },
+    {
       "path": "comms/to-chatgpt/manifest.json",
-      "bytes": 17610,
-      "sha256": "09d0352257d7099e3e9fd68c1052a6ddfb88d01765740dda0201e246e1a3ac56"
+      "bytes": 18159,
+      "sha256": "8bafb323f44711a49ea494060eaf67662038f98ec9bc7488815ae39d4c13425d"
     },
     {
       "path": "cross-walks/005-chatgpt-master-plan.md",

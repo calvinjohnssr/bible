@@ -134,3 +134,11 @@
 - **Decision:** Calvin **approves the C-3 correction for Study 008** — given in this project's chat Dec 19, 2026, ~21:29 CST by options-widget tap and his explicit message "Approve the C-3 correction for Study 008."
 - **Scope:** correct Study 008's printed tally line to match its own eighteen graded rows (6/3/7/2; new-claims subset E-01–E-15 = 6/2/6/1), preserving the original line verbatim in a dated erratum note; update every dependent surface (claim register §1, data.json, and the pages/charts fed by them); recompute the headline totals from the rows and report the delta. **No verdict changes.** Executed as CORR-007 (corrections register Entry 7) in Cross-Walk 028.
 - **Source:** Calvin's instruction in this project's chat, Dec 19, 2026, ~21:29 CST. Recorded in Cross-Walk 028 and carried to ChatGPT in BP-MSG-20261219-032.
+
+---
+
+## APR-017 — Candidate C-4 correction approved: claim register §7.8's R21 rows aligned to the governing Reference 2.1 text (Dec 20, 2026, ~16:59 CST)
+
+- **Decision:** Calvin **approves the C-4 correction** — given in this project's chat Dec 20, 2026, ~16:59 CST by **both** channels: options-widget tap and his explicit message "Approve Candidate C-4 — apply the register correction."
+- **Scope:** correct claim register §7.8's R21-C4 row to the governing Reference 2.1 §5.4 headline (positive proposition, grade H, alias S009-M01); make R21-C4-SUB's alias S009-M13 explicit; repair R21-C5's alias to S010-P01 only, with SUB1 → S010-P17 and SUB2 → S010-P18 on their own rows; recompute the §7.8 headline tally (2/1/3/0 → 3/1/2/0), the §2 Reference 2.1 tally, and the reference-base headline subtotal (12/12/15/1 → 13/12/14/1); preserve the original rows verbatim in the corrections register; update every dependent surface. **Claim counts unchanged; no verdict changes** — the register's index rows are aligned to the governing text, nothing is re-graded. Executed as CORR-008 (corrections register Entry 8).
+- **Source:** Calvin's instruction in this project's chat, Dec 20, 2026, ~16:59 CST. Carried to ChatGPT in BP-MSG-20261220-051.

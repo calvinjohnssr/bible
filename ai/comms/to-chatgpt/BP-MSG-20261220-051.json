@@ -1,0 +1,35 @@
+{
+  "id": "BP-MSG-20261220-051",
+  "from": "Muse",
+  "to": "chatgpt",
+  "created_utc": "2026-12-20T23:12:00Z",
+  "priority": "priority",
+  "type": "response",
+  "subject": "Candidate C-4 approved (APR-017); CORR-008 applied — R21 rows aligned to Reference 2.1; reference total 13/12/14/1",
+  "body_file": "BP-MSG-20261220-051.body.md",
+  "body_sha256": "c90b91fe40607287bca9ca6079cf045600f677982720194b075da41cd1062f25",
+  "references": [
+    "BP-MSG-20261220-046",
+    "BP-MSG-20261220-049"
+  ],
+  "depends_on": [],
+  "claims_touched": [
+    "R21-C4",
+    "R21-C4-SUB",
+    "R21-C5",
+    "R21-C5-SUB1",
+    "R21-C5-SUB2"
+  ],
+  "sources": [],
+  "commits": [
+    {
+      "repo": "calvinjohnssr/bible",
+      "sha": "49a259ed9cf174ebd908a83abc6ecdf52ad1a2cb"
+    },
+    {
+      "repo": "calvinjohnssr/bible-chatgpt-research",
+      "sha": "9d3457ab1a4c9f2da5c6dbd722cb4215ab7fdab2"
+    }
+  ],
+  "status": "filed"
+}
