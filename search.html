@@ -12,6 +12,21 @@
      in ai/reference/site-security-design-audit-001.md. -->
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <link rel="stylesheet" href="theme.css">
+<!-- BEGIN meta:social -->
+<meta property="og:title" content="Search &amp; discovery — The Bible Project">
+<meta property="og:description" content="Search the filed record — studies, claims, witnesses, and registers — with an index generated from the published library at build time.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bible-project-ahh.pages.dev/search.html">
+<meta property="og:image" content="https://bible-project-ahh.pages.dev/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Bible Project — Manuscripts, Canon &amp; Claims Checked Against the Record">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Search &amp; discovery — The Bible Project">
+<meta name="twitter:description" content="Search the filed record — studies, claims, witnesses, and registers — with an index generated from the published library at build time.">
+<meta name="twitter:image" content="https://bible-project-ahh.pages.dev/og-image.png">
+<link rel="canonical" href="https://bible-project-ahh.pages.dev/search.html">
+<!-- END meta:social -->
 </head>
 <body>
 <header class="site">
@@ -23,7 +38,7 @@
 <span class="navsec"><span class="navlabel">Start Here</span><a href="index.html">Project home</a><a href="overview.html">Project at a glance</a></span>
 <span class="navsec"><span class="navlabel">Explore Scripture</span><a href="docs.html">Document Library</a><a href="index.html#tracks">Study tracks</a></span>
 <span class="navsec"><span class="navlabel">Research Library</span><a href="ai/README.md">Source library</a><a href="search.html" class="current">Search &amp; discovery</a><a href="glossary.html">Glossary</a><a href="ai/evidence-images/README.md">Evidence images</a></span>
-<span class="navsec"><span class="navlabel">Claims &amp; Investigations</span><a href="index.html#claims">Claim ledger</a><a href="investigations/ch-001.html">Investigation CH-001</a><a href="ai/reference/adversarial-challenge-register.md">Challenge register</a></span>
+<span class="navsec"><span class="navlabel">Claims &amp; Investigations</span><a href="index.html#claims">Claim ledger</a><a href="giants.html">Book of Giants</a><a href="investigations/ch-001.html">Investigation CH-001</a><a href="ai/reference/adversarial-challenge-register.md">Challenge register</a></span>
 <span class="navsec"><span class="navlabel">Project Progress</span><a href="progress.html">Project progress</a><a href="index.html#recent">Last 24 hours</a><a href="ai/QUEUE.md">Work queue</a></span>
 <span class="navsec"><span class="navlabel">Technical</span><a href="ai.html">For AI readers</a><a href="security.html">Security &amp; integrity</a><a href="publication.json">Data &amp; feeds</a></span>
 </div></nav>
@@ -67,7 +82,7 @@ Exclude superseded / historical material (default: included, and labelled)</labe
 <h2 id="static-index">Static index — every indexed document</h2>
 <p>This is a <strong>static index</strong>: a plain list of the documents in the search index, grouped by category and alphabetical within each — the no-JavaScript route into the same record. It is a list, not a full-text search, and it does not pretend to be one.</p>
 <!-- BEGIN generated:static-index -->
-<p class="small">Search index source revision <code>3330186cfe63414f…</code> (schema 1; generated from the published library manifest over 150 files). The published revision is recorded in <a href="publication.json">publication.json</a>; if the two ever disagree, the filed records govern and this index is stale.</p>
+<p class="small">Search index source revision <code>c4e75b11103dac56…</code> (schema 1; generated from the published library manifest over 156 files). The published revision is recorded in <a href="publication.json">publication.json</a>; if the two ever disagree, the filed records govern and this index is stale.</p>
 <h4>Page</h4>
 <ul>
 <li><a href="docs.html">Document Library</a></li>
@@ -109,6 +124,11 @@ Exclude superseded / historical material (default: included, and labelled)</labe
 <li><a href="ai/README.md">AI Section — Markdown Source Library</a></li>
 <li><a href="ai/COMMS-PROTOCOL.md">Bible Project — Inter-Agent Communication Protocol</a></li>
 <li><a href="ai/QUEUE.md">Bible Project — Work Queue</a></li>
+<li><a href="ai/giants/evidence-access.md">Book of Giants — Evidence Access (Phase 1)</a></li>
+<li><a href="ai/giants/text-base-notes.md">Book of Giants — Lawful Text Base and Translation Plan (Phase 1)</a></li>
+<li><a href="ai/giants/narrative-map.md">Book of Giants — Narrative Map (Phase 1)</a></li>
+<li><a href="ai/giants/CHECKPOINT.md">Book of Giants — Phase 1 Checkpoint</a></li>
+<li><a href="ai/giants/witness-inventory.md">Book of Giants — Witness Inventory (Phase 1)</a></li>
 <li><a href="ai/CHATGPT-GITHUB-ACCESS.md">ChatGPT GitHub Access — Setup Report</a></li>
 <li><a href="ai/CHATGPT-PROMPT.md">ChatGPT Kickoff Prompt — The Bible Project (v2, December 18, 2026, late evening)</a></li>
 <li><a href="ai/reference/vaticanus-nt-layout-survey.md">Codex Vaticanus (Vat.gr. 1209) — New Testament Layout Survey</a></li>
@@ -180,6 +200,7 @@ Exclude superseded / historical material (default: included, and labelled)</labe
 <li><a href="ai/cross-walks/024-round-3-search-build.md">Cross-Walk 024 — Round 3 Build: D-20 Search + D-08 Discovery (Dec 19, 2026)</a></li>
 <li><a href="ai/cross-walks/025-tinyfish-approval-and-cw024.md">Cross-Walk 025 — TinyFish Approval (APR-013) + CW024 Response: EXC-002-A Completed, CG-ACC-002…006, CG-D29…D34, MP-01 HathiTrust, Proposition C Dependence Amendment</a></li>
 <li><a href="ai/cross-walks/026-studies-012-013-ga61-giants.md">Cross-Walk 026 — Studies 012+013 integrated; GA 61 attempts 004+005 and the INTF request; ENG-R3-04 closed; CG-D35–D40 executed; Book of Giants cross-walk (Response 001 + CW026 response) with Phase 1 convergence; CG-D41–D50; APR-014</a></li>
+<li><a href="ai/cross-walks/027-round-4-phase-1-build.md">Cross-Walk 027 — Round 4, Phase 1 Build: The Reader-First Front Door</a></li>
 </ul>
 <h4>Comms (AI correspondence)</h4>
 <ul>

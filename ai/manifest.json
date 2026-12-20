@@ -1,5 +1,5 @@
 {
-  "count": 150,
+  "count": 156,
   "files": [
     {
       "path": "CHATGPT-GITHUB-ACCESS.md",
@@ -43,8 +43,8 @@
     },
     {
       "path": "studies/001-enoch-and-the-canon.md",
-      "bytes": 20600,
-      "sha256": "796590cc8b645cb9d9d0a999c0715299e2c1af330150ddad073bf299481c7716"
+      "bytes": 21125,
+      "sha256": "75215a633ecf2eb226d6be53ad0d55490a36116b746a952db1cbc374606c6d5d"
     },
     {
       "path": "studies/002-conspiracy-starters.md",
@@ -98,13 +98,13 @@
     },
     {
       "path": "studies/012-geneva-bible-1560.md",
-      "bytes": 22549,
-      "sha256": "077f47e0cd8bb07bb6982fc6b77a85fce59fde15fa86d805bc4939100a125fce"
+      "bytes": 23054,
+      "sha256": "a2a39d9c5318340d7935da4d5c33a609b3b8776d011fabbb8d8b9f388ba8d304"
     },
     {
       "path": "studies/013-ethiopian-bible-81-books.md",
-      "bytes": 28359,
-      "sha256": "39600e18dfb374f33573cceff32f5b80bd84a76f970a4f7019eb1bef67e7c292"
+      "bytes": 28981,
+      "sha256": "71a6814c55313f783f1490cd7d9d6d01bfcc193942a96707ab91a08f601f5df7"
     },
     {
       "path": "studies/README.md",
@@ -183,8 +183,8 @@
     },
     {
       "path": "reference/design-change-register.md",
-      "bytes": 78435,
-      "sha256": "3fad964241d1710742791ade34b64aca99d4261fd529d6b9f4a13ed804940582"
+      "bytes": 84147,
+      "sha256": "8f3f933ee6173175a2c203db29b30ee28bcbc81fdc11b3eb6a35f2f357500583"
     },
     {
       "path": "reference/eng-r3-04-investigation.md",
@@ -732,6 +732,11 @@
       "sha256": "e0edcddd5c212b04ddda409abe079f27fc3e3032bfadf16d3a605b87fc493189"
     },
     {
+      "path": "cross-walks/027-round-4-phase-1-build.md",
+      "bytes": 11231,
+      "sha256": "be1cb39acd74c19e545a5cb71d9ebadfb8e116599deb181bc5b38610d446071e"
+    },
+    {
       "path": "evidence-images/README.md",
       "bytes": 4609,
       "sha256": "aeade258a49747f128a4ab8a5054ec078e5f1117388dd8b8b6e5c5de97e89d45"
@@ -750,6 +755,31 @@
       "path": "evidence-images/vaticanus-p1441-1john5.jpg",
       "bytes": 904708,
       "sha256": "ac115f079a858eff1eb9967dc1f32e27cc5832d2f35bc37ee37da04e7555ca77"
+    },
+    {
+      "path": "giants/CHECKPOINT.md",
+      "bytes": 2057,
+      "sha256": "35c887a551cd0479243648968a60a6d61dce4983b6a7c883093215153ea902a7"
+    },
+    {
+      "path": "giants/evidence-access.md",
+      "bytes": 11234,
+      "sha256": "9ccb74e98a967f486330ec870df200a7221a5ad438f4fce8a55f460628860fb2"
+    },
+    {
+      "path": "giants/narrative-map.md",
+      "bytes": 9848,
+      "sha256": "30676500aed4f19621587606e88c92d20cac8aa1c6b06d35e526b31c340de65c"
+    },
+    {
+      "path": "giants/text-base-notes.md",
+      "bytes": 8635,
+      "sha256": "e13f5deabbd670480abae3472b142d6eae93aa61e0ea730a1cb0bc39bb8d0c70"
+    },
+    {
+      "path": "giants/witness-inventory.md",
+      "bytes": 17811,
+      "sha256": "7009fc459d77dd2a0ed4560597f35590417fdd3bac1b28955bf6a453929cdb2e"
     }
   ]
 }

@@ -12,6 +12,21 @@
      in ai/reference/site-security-design-audit-001.md. -->
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <link rel="stylesheet" href="theme.css">
+<!-- BEGIN meta:social -->
+<meta property="og:title" content="Project Progress — The Bible Project">
+<meta property="og:description" content="Where the Bible Project stands — scholarly research, open investigations, website development, and publication &amp; verification, reported separately and never merged.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bible-project-ahh.pages.dev/progress.html">
+<meta property="og:image" content="https://bible-project-ahh.pages.dev/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Bible Project — Manuscripts, Canon &amp; Claims Checked Against the Record">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Project Progress — The Bible Project">
+<meta name="twitter:description" content="Where the Bible Project stands — scholarly research, open investigations, website development, and publication &amp; verification, reported separately and never merged.">
+<meta name="twitter:image" content="https://bible-project-ahh.pages.dev/og-image.png">
+<link rel="canonical" href="https://bible-project-ahh.pages.dev/progress.html">
+<!-- END meta:social -->
 </head>
 <body>
 <header class="site">
@@ -23,7 +38,7 @@
 <span class="navsec"><span class="navlabel">Start Here</span><a href="index.html">Project home</a><a href="overview.html">Project at a glance</a></span>
 <span class="navsec"><span class="navlabel">Explore Scripture</span><a href="docs.html">Document Library</a><a href="index.html#tracks">Study tracks</a></span>
 <span class="navsec"><span class="navlabel">Research Library</span><a href="ai/README.md">Source library</a><a href="search.html">Search &amp; discovery</a><a href="glossary.html">Glossary</a><a href="ai/evidence-images/README.md">Evidence images</a></span>
-<span class="navsec"><span class="navlabel">Claims &amp; Investigations</span><a href="index.html#claims">Claim ledger</a><a href="investigations/ch-001.html">Investigation CH-001</a><a href="ai/reference/adversarial-challenge-register.md">Challenge register</a></span>
+<span class="navsec"><span class="navlabel">Claims &amp; Investigations</span><a href="index.html#claims">Claim ledger</a><a href="giants.html">Book of Giants</a><a href="investigations/ch-001.html">Investigation CH-001</a><a href="ai/reference/adversarial-challenge-register.md">Challenge register</a></span>
 <span class="navsec"><span class="navlabel">Project Progress</span><a href="progress.html" class="current">Project progress</a><a href="index.html#recent">Last 24 hours</a><a href="ai/QUEUE.md">Work queue</a></span>
 <span class="navsec"><span class="navlabel">Technical</span><a href="ai.html">For AI readers</a><a href="security.html">Security &amp; integrity</a><a href="publication.json">Data &amp; feeds</a></span>
 </div></nav>
@@ -34,6 +49,92 @@
 
 <h2 id="how-to-read-this-page">How to read this page</h2>
 <p>This page reports the project's state in the four categories adopted at Cross-Walk 018 (proposal M-D1 as modified, with D-46): <strong>scholarly research</strong>, <strong>open investigations &amp; evidence gaps</strong>, <strong>website development</strong>, and <strong>publication, security &amp; verification</strong>. They are printed separately and never merged into one feed or one score, because they are not interchangeable: a website correction is not a historical finding, a computational test is not a manuscript verification, and research volume is not research reliability. Every figure below is derived from the project's registers — the claim register, the challenge register, the work queue, the sprint record, and the publication record — and the derivation is labelled where it occurs. Statuses use the project's <a href="ai/reference/status-glossary.md">status glossary</a>: a status says where an item stands procedurally, never what its verdict is.</p>
+
+<h2 id="whats-new">What's new — the dated ledger</h2>
+<p>Every dated filing since the founding, newest first, typed by what kind of change it was (new research / correction / design change / verification update) and linked to the record it reports. The list is generated from the project's filing feed by the site build (D-24, minimal build, Cross-Walk 027); it is a view of that feed, not a second record.</p>
+<!-- BEGIN whatsnew -->
+<article class="wn-entry">
+<p class="vmeta">19 December 2026 · <span class="wn-type">Design change</span> · Site</p>
+<h3><a href="ai/cross-walks/027-round-4-phase-1-build.md">Round 4, Phase 1 — the reader-first front door (Cross-Walk 027)</a></h3>
+<p>The homepage now opens with readable content: a plain statement of what the project is, featured reading cards (the Book of Giants entrance; Studies 013 and 012, published; Study 014 labelled FORTHCOMING with no link, per CG-D59), a three-route Start here path, and a generated What's new ledger. Also built: Open Graph/Twitter/canonical metadata on every page with a generated Parchment share image (CG-D57/D60); sitemap.xml and robots.txt, build-generated; the D-24 events ledger's minimal build — build_recent.py now renders typed, provenance-linked What's new blocks from the filing feed (CG-D61), with the append-at-filing remainder and D-31 filed unbuilt; D-16 'In plain terms' blocks at the head of Studies 001, 012 and 013; and giants.html, the reading-first Book of Giants entrance, which states plainly that the reading edition is not yet built. All checks in this build are verification class A (source inspection); the rendered/device/social-preview test halves of CG-D56–D58 remain open for CG-GR-01A.</p>
+</article>
+<article class="wn-entry">
+<p class="vmeta">19 December 2026 · <span class="wn-type">Verification update</span> · Cross-Walk</p>
+<h3><a href="ai/cross-walks/026-studies-012-013-ga61-giants.md">Cross-Walk 026 — Studies 012+013 filed; GA 61 attempts 004+005; Book of Giants cross-walk</a></h3>
+<p>Study 012 (1560 Geneva Bible, 14 claims) and Study 013 (Ethiopian Bible and the 81-book canon, 12 claims) filed with canonical claim IDs; headline totals recomputed from the register's rows: 165 printed claims, 157 unique (55 holds / 37 partly / 54 doesn't / 11 can't verify). GA 61: attempt 004 (metered browser run) blocked at a reCAPTCHA quota, attempt 005 (NTVMR) found the Comma folios expert-gated, and the INTF expert-access request was sent on Calvin's approval — reply awaited; MP-05 open, inspection not performed. ENG-R3-04 closed: the original Entry 9 is unrecoverable (recorded explicitly); a mirror-direction guard is regression check 17. CG-D35–D40 executed — all six hold. Book of Giants: Phase 1 inventory cross-walked with ChatGPT's Response 001 (nine secure Qumran manuscripts; Parthian not established; ETCBC dataset verified as a CC BY-NC 4.0 cross-check source); APR-014 and QUEUE §G filed; CG-D41–D50 adopted for the Giants section.</p>
+</article>
+<article class="wn-entry">
+<p class="vmeta">19 December 2026 · <span class="wn-type">Design change</span> · Site</p>
+<h3><a href="ai/cross-walks/012-design-review-001.md">Site synchronised to the registers — Cross-Walk 012 (Design Review 001)</a></h3>
+<p>The human pages and data.json were audited against the claim and corrections registers and brought current: 44 rules, six study tracks, 131 corrected study claims, four corrections entries (CORR-001–004), and data.json regenerated from the registers by a validating generator (sitebuild/build_data_json.py). The overview page's flows were separated into their two real threads — the Comma at 1 John 5 and the blank column at Mark 16 (CH-001) — and the Vaticanus layout-survey chart was added from the filed CSV.</p>
+</article>
+<article class="wn-entry">
+<p class="vmeta">19 December 2026 · <span class="wn-type">New research</span> · Survey</p>
+<h3><a href="ai/reference/vaticanus-nt-layout-survey.md">CH-001 Proposition B — Vaticanus NT layout survey complete</a></h3>
+<p>All 302 New Testament pages of Vat.gr. 1209 surveyed, 906 of 906 columns classified, zero pages unsurveyed: exactly ONE completely blank column exists in the corpus — p. 1303 col. 3, the Mark column — with 15 partially blank columns, all at book ends. Proposition B is established for the surveyed corpus (the whole NT portion). Proposition C (scribal intention) remains open; no grade changed.</p>
+</article>
+<article class="wn-entry">
+<p class="vmeta">19 December 2026 · <span class="wn-type">New research</span> · Inspection</p>
+<h3><a href="ai/reference/vaticanus-mark16-inspection.md">Vaticanus at Mark 16 — the blank column read at first hand (CH-001, Proposition A)</a></h3>
+<p>Vat.gr. 1209 p. 1303 inspected directly via DigiVatLib: Mark's text ends at column 2 line 31 (16:8), followed by ornament and the ΚΑΤΑ ΜΑΡΚΟΝ subscription; column 3 carries no visible writing. Proposition A confirmed at first hand; wording later precision-corrected by CORR-003 (visible-light limits stated).</p>
+</article>
+<article class="wn-entry">
+<p class="vmeta">19 December 2026 · <span class="wn-type">New research</span> · Studies</p>
+<h3><a href="ai/studies/008-erasmus-johannine-comma.md">Studies 008–011 filed — Erasmus &amp; the Comma, Mark's ending, the Pericope Adulterae, the canon lists</a></h3>
+<p>008 Erasmus and the Johannine Comma (18 claims; the promise legend and formal-coercion narrative don't hold). 009 The Ending of Mark (19; 16:8 headline confirmed). 010 Pericope Adulterae (19; six claims [PK]-flagged for ChatGPT's source packet). 011 Canon-list comparison (16 lists, 12 new claims). Plus the palaeography &amp; codicology foundation (9 method claims). No Reference 2.1 headline verdict changed; corrected study total: 131 unique claims (44/29/48/10, as corrected by CORR-005).</p>
+</article>
+<article class="wn-entry">
+<p class="vmeta">19 December 2026 · <span class="wn-type">New research</span> · Inspection</p>
+<h3><a href="ai/reference/vaticanus-1john5-inspection.md">Vaticanus at 1 John 5 — second great codex read at first hand</a></h3>
+<p>Vat.gr. 1209 p. 1441 read from the Vatican Library's own digitisation: the short text confirmed — no heavenly-witnesses clause in text, margin, or correction layer. Vaticanus diverges from Sinaiticus at both of Sinaiticus's variant points (no καὶ πνεύματος at v. 6; bare τρεῖς at v. 7).</p>
+</article>
+<article class="wn-entry">
+<p class="vmeta">19 December 2026 · <span class="wn-type">New research</span> · Inspection</p>
+<h3><a href="ai/reference/sinaiticus-1john5-inspection.md">Sinaiticus at 1 John 5 — the leaf read at first hand</a></h3>
+<p>Codex Sinaiticus, Quire 89 folio 8 recto, transcribed line by line from the image: the short text confirmed, with Sinaiticus's own readings recorded (καὶ πνεύματος added at v. 6; οἱ τρεῖς at v. 7; a supralinear correction at v. 9).</p>
+</article>
+<article class="wn-entry">
+<p class="vmeta">18 December 2026 · <span class="wn-type">New research</span> · Studies</p>
+<h3><a href="ai/studies/004-jubilees-and-the-canon.md">Studies 004–007 filed — Jubilees, Jasher, Luke 22:43–44, Abraham/Ur dossier</a></h3>
+<p>004 Jubilees (8 claims — 3/1/3/1). 005 Jasher (10 — 1/2/6/1). 006 Luke 22:43–44 variant dossier (11 — 2/4/4/1; the verses as original to Luke don't hold; present by mid-2nd century holds up; the study also corrected two premises in its own commissioning brief — Sinaiticus's original hand WROTE the verses and a corrector tried to delete them). 007 Abraham/Ur dossier (15 — 3/3/5/4), plus a cross-reference note added to Study 003 L-02 on the dossier's flagged pressure, grade unchanged.</p>
+</article>
+<article class="wn-entry">
+<p class="vmeta">18 December 2026 · <span class="wn-type">New research</span> · Reference base</p>
+<h3><a href="ai/reference/2.1-textual-criticism.md">Reference base complete — 2.1 Textual Criticism, 2.2 Canon Formation, 2.3 Second Temple Context</a></h3>
+<p>The three standing PhD reference studies the track work grades against: 2.1 Textual Criticism (5,169 words; six worked examples — Deut 32 'sons of God' holds up, Mark ending at 16:8 holds up, Pericope Adulterae and Comma Johanneum as original don't hold); 2.2 Canon Formation (7,332 words; 15 claims — 7 hold / 2 partly / 5 don't / 1 can't verify; Muratorian dating graded can't verify, both sides reported); 2.3 Second Temple Context (6,191 words; 10 claims — 0 hold outright / 5 partly / 5 don't — 'the Jews expected a conquering messiah' only partly, 'Council of Jamnia closed the canon' doesn't hold). Also filed: stale PENDING-VERIFICATION statuses in the project rules, queue, and mirror inventory closed out with the verified URLs.</p>
+</article>
+<article class="wn-entry">
+<p class="vmeta">18 December 2026 · <span class="wn-type">New research</span> · Study</p>
+<h3><a href="ai/studies/003-language-writing-abraham.md">Study 003 — Language, Writing, and the Abraham Connection (a founding-evening proposal)</a></h3>
+<p>A founding-evening proposal shared by Calvin, graded claim by claim: 8 claims — 2 hold, 4 partly, 2 don't, 0 can't verify. Writing's Sumerian priority partly holds (Egypt is contemporary); Hebrew/Arabic as a post-Sumer two-way split doesn't hold (a 3,000-year family tree); cuneiform as the languages' base form doesn't hold (Sumerian is an isolate; the alphabet comes from Egyptian signs — cuneiform's real contact point is Ugaritic); Christianity's turn-of-the-era origin and its archaeology hold; 'mainstream about 300' partly holds (legalised 313, established 380, already large by 300). Adopted as new Track T6.</p>
+</article>
+<article class="wn-entry">
+<p class="vmeta">18 December 2026 · <span class="wn-type">New research</span> · Study</p>
+<h3><a href="ai/studies/002-conspiracy-starters.md">Study 002 — Five conspiracy starters graded</a></h3>
+<p>8 graded units: 2 hold, 1 partly, 5 don't, 0 can't verify. Nicaea choosing the canon doesn't hold; Constantine creating the Bible doesn't hold (his 50 deluxe codices c. 331 hold); Scrolls suppression partly holds (real editorial monopoly, broken 1991 — not the Vatican, no Jesus material); Enoch/Jasher 'banned for hidden truth' doesn't hold; lost books nameable holds, recoverable-in-full doesn't.</p>
+</article>
+<article class="wn-entry">
+<p class="vmeta">18 December 2026 · <span class="wn-type">New research</span> · Study</p>
+<h3><a href="ai/studies/001-enoch-and-the-canon.md">Study 001 — 1 Enoch and the Canon</a></h3>
+<p>11 graded units: 3 hold, 5 partly, 3 don't, 0 can't verify. Ethiopian canonicity and Jude's quotation of 1 Enoch 1:9 hold; 'in the original canon' and 'the church suppressed Enoch' don't hold; 'removed' partly holds in the weak sense only.</p>
+</article>
+<article class="wn-entry">
+<p class="vmeta">18 December 2026 · <span class="wn-type">New research</span> · Reference</p>
+<h3><a href="ai/reference/study-tracks.md">Source corpus inventory + five study tracks filed</a></h3>
+<p>Full corpus A–I: Hebrew/Greek texts and versions, deuterocanon book-by-book with canon counts by tradition, pseudepigrapha, Dead Sea Scrolls, all 52 Nag Hammadi tractates by codex, fathers and canon witnesses, ~24 referenced-but-lost books, key-manuscripts table. Five tracks T1–T5 with the four-leg suppression test.</p>
+</article>
+<article class="wn-entry">
+<p class="vmeta">18 December 2026 · <span class="wn-type">Design change</span> · Site milestone</p>
+<h3><a href="progress.html">All three GitHub repos created and verified live</a></h3>
+<p>calvinjohnssr/bible (public), calvinjohnssr/bible-chatgpt-research (public, ChatGPT inbox), calvinjohnssr/bible-ai-collaboration (private) — created via Calvin's signed-in browser session, verified on their live pages 20:21–20:22 CST.</p>
+</article>
+<article class="wn-entry">
+<p class="vmeta">18 December 2026 · <span class="wn-type">Design change</span> · Site milestone</p>
+<h3><a href="progress.html">Bible Project founded — rules, queue, and site skeleton filed</a></h3>
+<p>The Bible Project opens: 43 project rules (primary sources as judge, four-verdict grading, erratum-standard corrections, cross-walk discipline, 10-minute checkpoints), an opening queue in dependency order (foundations, external setup, PhD reference base, four study tracks, standing ledgers), and this site's source. Founding filing.</p>
+</article>
+<p class="small">This list is generated from the project's dated filing feed (<a href="recent.json">recent.json</a>), which begins at the founding on 18 December 2026; no earlier history is reconstructed, and every entry links to the record it reports.</p>
+<!-- END whatsnew -->
 
 <h2 id="scholarly-research">1 · Scholarly research</h2>
 <p><strong>In plain words:</strong> this section answers five questions. <em>What has been investigated?</em> — eleven graded studies and the standing reference base. <em>What has been established within scope?</em> — the claims graded <em>holds up</em>, each within the scope its study states. <em>What remains disputed?</em> — the claims graded <em>partly holds</em> and the open challenge in §2. <em>What evidence is missing?</em> — the claims graded <em>can't verify</em> and the gaps in §2. <em>What has been independently checked?</em> — the second researcher's reproductions, recorded claim by claim in §2 and the cross-walks; agreement is never assumed from silence.</p>
@@ -101,7 +202,7 @@
 <h2 id="publication-security-verification">4 · Publication, security &amp; verification</h2>
 <p>How the record reaches you intact, and what has actually been checked. The standing account — controls, their states, and the known limitations — is the <a href="security.html">Security &amp; Integrity</a> page; this section carries the current publication's own stamps and the verification history.</p>
 <!--PUBLICATION-STAMP-->
-<p><strong>Research data generated:</strong> 2026-12-20T01:30:28Z — <code>data.json</code>'s own generation stamp, read from the file itself (claim register <code>b9c9344f…</code>, corrections register <code>f167a81e…</code>; full values in <code>data.json</code> and <a href="publication.json">publication.json</a>). <strong>Source revision:</strong> the library manifest digest <code>3330186c…</code> over 150 files (<code>ai/manifest.json</code>). <strong>Publication built:</strong> 2026-12-20T01:37:35Z. <strong>Deployment verification</strong> is recorded by the publishing pass at publication, not at build — the three times are never conflated. All four stand in one record: <a href="publication.json">publication.json</a>, generated from the same snapshot this page was stamped from.</p>
+<p><strong>Research data generated:</strong> 2026-12-20T01:30:28Z — <code>data.json</code>'s own generation stamp, read from the file itself (claim register <code>b9c9344f…</code>, corrections register <code>f167a81e…</code>; full values in <code>data.json</code> and <a href="publication.json">publication.json</a>). <strong>Source revision:</strong> the library manifest digest <code>c4e75b11…</code> over 156 files (<code>ai/manifest.json</code>). <strong>Publication built:</strong> 2026-12-20T02:15:26Z. <strong>Deployment verification</strong> is recorded by the publishing pass at publication, not at build — the three times are never conflated. All four stand in one record: <a href="publication.json">publication.json</a>, generated from the same snapshot this page was stamped from.</p>
 <!--/PUBLICATION-STAMP-->
 <p><strong>Deployment verification</strong> is recorded per publication in the <a href="ai/reference/publication-verification-log.md">Publication Verification Log</a> (opened at Cross-Walk 019): source revision, publication revision, host, actual verification timestamp, routes checked, method, result, and outstanding limitations, as append-only entries — a later verification never rewrites an earlier one, and the build-time record (<a href="publication.json">publication.json</a>) is never modified to insert one. The log's first entry is a labelled localhost demonstration of the verification script; live entries are appended by the publishing pass at each publication. The verifications of the publications before this log existed stand in their own cross-walks (012–018) and are not backfilled into it.</p>
 <p><strong>Verification activities</strong> of every kind — manuscript examination, computational reproduction, code inspection, live-host retrieval, rendered testing — are logged in the <a href="ai/reference/verification-activity-log.md">Verification Activity Log</a> (D-55), each with its investigator, method, result, scope, and limitations. The methods are kept separate there, as everywhere in this record: a code inspection is not a manuscript examination, and rendered testing stands in that log as what it is — none executed yet, and none claimed.</p>

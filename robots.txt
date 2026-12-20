@@ -1,0 +1,4 @@
+# The Bible Project — public research record.
+User-agent: *
+Allow: /
+Sitemap: https://bible-project-ahh.pages.dev/sitemap.xml

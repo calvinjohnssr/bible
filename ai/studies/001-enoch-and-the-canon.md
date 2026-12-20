@@ -5,6 +5,8 @@
 **Tracks:** T1 (Canon & lost books), T3 (Theology), T5 (Conspiracy vs. record)
 **Question:** What is 1 Enoch, how did it survive, why does Jude quote it, why is it canonical in Ethiopia and not elsewhere — and do the popular claims about its "removal" and "suppression" hold up?
 
+> **In plain terms.** 1 Enoch is an ancient Jewish work that survives complete only in Ethiopia, where the church counts it as scripture — that holds up. The New Testament letter of Jude really does quote it as prophecy. But Enoch was never in a single "original canon" — no such canon existed for it to be removed from — and the church did not suppress it: it stopped being copied in the Greek- and Latin-speaking churches while Ethiopia kept copying it. Eleven claims graded: 3 hold up, 5 partly hold, 3 don't hold.
+
 **Verdicts in brief**
 | Claim | Verdict |
 |---|---|

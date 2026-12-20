@@ -1,0 +1,236 @@
+#!/usr/bin/env python3
+"""build_meta.py — Round 4 sharing cluster (Cross-Walk 027, CG-D57/D60).
+
+Generates, for EVERY HTML page of the site:
+
+  * the social/sharing block inside <head>, between the markers
+        <!-- BEGIN meta:social --> ... <!-- END meta:social -->
+    carrying Open Graph (title, description, type, canonical url,
+    image + dimensions + alt), Twitter card fields, and the canonical
+    link. Any pre-existing hand-written og:/twitter:/canonical tags in
+    the head are removed first — the generated block is the only one.
+  * site/og-image.png — the Parchment Archive share image (1200x630),
+    drawn by this script from project text and the theme.css palette
+    only. No external image, no third-party art. Font: DejaVu Serif
+    (system font, free licence). Provenance is stated in the design
+    register (Cycle 17) and in this file.
+
+Accuracy discipline (CG-D60): every description below was written
+against the filed record and reviewed against the pages' own verdicts;
+nothing in the metadata announces work that is not published, and the
+Giants description states the reading edition is in preparation.
+Metadata correctness is what this build verifies (regression check 18);
+how Facebook or any other platform RENDERS the card is not tested here
+and is not claimed (CG-D57, second half — OPEN).
+
+Modes:
+  (default)  generate: rewrite pages whose block differs; write image.
+  --check    gate: exit 1 on any drift (wired into check_regression.py
+             as check 18). Generation is a fixed point, like build_site.
+"""
+import re
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+SITE = HERE.parents[1]
+BASE = "https://bible-project-ahh.pages.dev/"
+IMAGE = "og-image.png"
+
+M_START = "<!-- BEGIN meta:social -->"
+M_END = "<!-- END meta:social -->"
+
+# rel -> (og:type, plain-English description). Titles are taken from
+# each page's own <title> so the card can never drift from the page.
+META = {
+    "index.html": ("website",
+        "Ancient manuscripts, checked claim by claim. Read the studies — "
+        "Enoch, the Book of Giants, the Geneva and Ethiopian Bibles — with "
+        "every verdict graded against the primary record."),
+    "overview.html": ("website",
+        "The Bible Project at a glance: what has been investigated, what "
+        "the record shows, and what remains open — tallies, charts, and "
+        "routes into the evidence."),
+    "docs.html": ("website",
+        "Every study, reference work, and ledger of the Bible Project, "
+        "each with its status label — operative, fragmentary, superseded — "
+        "stated on the page."),
+    "ai.html": ("website",
+        "The Bible Project's whole record on one page for AI readers: "
+        "studies, registers, verdicts, and corrections, with statuses "
+        "that are part of the record."),
+    "security.html": ("website",
+        "How this site is built, checked, and published: security "
+        "headers, integrity verification, and the limits of what the "
+        "checks establish."),
+    "progress.html": ("website",
+        "Where the Bible Project stands — scholarly research, open "
+        "investigations, website development, and publication & "
+        "verification, reported separately and never merged."),
+    "glossary.html": ("website",
+        "The Bible Project's research terms and status words, defined in "
+        "plain language with examples from the filed record."),
+    "search.html": ("website",
+        "Search the filed record — studies, claims, witnesses, and "
+        "registers — with an index generated from the published library "
+        "at build time."),
+    "giants.html": ("article",
+        "The Book of Giants: what actually survives of the lost book — "
+        "nine Qumran manuscripts and a Manichaean retelling, the story "
+        "the fragments tell, and the gaps marked. The reading edition "
+        "is in preparation."),
+    "investigations/ch-001.html": ("article",
+        "Investigation CH-001: the blank column after Mark 16:8 in Codex "
+        "Vaticanus — what the page shows, what a survey of all 302 New "
+        "Testament pages found, and what remains open."),
+}
+
+# The page registry is build_site's — one registry, no second list.
+sys.path.insert(0, str(HERE))
+sys.dont_write_bytecode = True  # keep __pycache__ out of the published tree (S-05)
+import build_site  # noqa: E402
+
+PAGES = [rel for rel, _prefix, _cur, _trail in build_site.PAGES]
+
+
+def page_title(text, rel):
+    m = re.search(r"<title>(.*?)</title>", text, re.S)
+    if not m:
+        raise SystemExit(f"build_meta: {rel}: no <title> found")
+    return (m.group(1).replace("&amp;", "&").replace("&lt;", "<")
+            .replace("&gt;", ">").strip())
+
+
+def esc(s):
+    return (s.replace("&", "&amp;").replace('"', "&quot;")
+             .replace("<", "&lt;").replace(">", "&gt;"))
+
+
+def canonical(rel):
+    return BASE if rel == "index.html" else BASE + rel
+
+
+def render_block(rel, title):
+    ogtype, desc = META[rel]
+    url = canonical(rel)
+    img = BASE + IMAGE
+    lines = [
+        M_START,
+        f'<meta property="og:title" content="{esc(title)}">',
+        f'<meta property="og:description" content="{esc(desc)}">',
+        f'<meta property="og:type" content="{ogtype}">',
+        f'<meta property="og:url" content="{url}">',
+        f'<meta property="og:image" content="{img}">',
+        '<meta property="og:image:width" content="1200">',
+        '<meta property="og:image:height" content="630">',
+        '<meta property="og:image:alt" content="The Bible Project — '
+        'Manuscripts, Canon &amp; Claims Checked Against the Record">',
+        '<meta name="twitter:card" content="summary_large_image">',
+        f'<meta name="twitter:title" content="{esc(title)}">',
+        f'<meta name="twitter:description" content="{esc(desc)}">',
+        f'<meta name="twitter:image" content="{img}">',
+        f'<link rel="canonical" href="{url}">',
+        M_END,
+    ]
+    return "\n".join(lines)
+
+
+LEGACY = re.compile(
+    r'[ \t]*<meta (?:property="og:[^"]*"|name="twitter:[^"]*")[^>]*>\n?'
+    r'|[ \t]*<link rel="canonical"[^>]*>\n?', re.M)
+
+
+def transform(text, rel):
+    if rel not in META:
+        raise SystemExit(f"build_meta: {rel}: no META entry — add one "
+                         f"deliberately (fail-closed)")
+    head_end = text.index("</head>")
+    head, rest = text[:head_end], text[head_end:]
+    head = LEGACY.sub("", head)
+    title = page_title(text, rel)
+    block = render_block(rel, title)
+    if head.count(M_START) == 1 and head.count(M_END) == 1:
+        if head.index(M_END) < head.index(M_START):
+            raise SystemExit(f"build_meta: {rel}: meta markers REVERSED")
+        pre, tmp = head.split(M_START, 1)
+        _, post = tmp.split(M_END, 1)
+        head = pre + block + post
+    elif M_START in head or M_END in head:
+        raise SystemExit(f"build_meta: {rel}: unpaired meta markers")
+    else:
+        head = head.rstrip("\n") + "\n" + block + "\n"
+    return head + rest
+
+
+# ---------------------------------------------------------------- og image
+def og_image_bytes():
+    """The share image, drawn from project text + the theme.css palette
+    (--bg #e9ddba, --surface #fdf8ea, --line #b0965a, --acc #6e5316,
+    --ink #241a0d, --body #372a15). Deterministic for a given Pillow
+    version; --check compares bytes."""
+    from PIL import Image, ImageDraw, ImageFont
+    W, H = 1200, 630
+    img = Image.new("RGB", (W, H), (233, 221, 186))
+    d = ImageDraw.Draw(img)
+    d.rectangle([36, 36, W - 36, H - 36], fill=(253, 248, 234))
+    d.rectangle([36, 36, W - 36, H - 36], outline=(176, 150, 90), width=3)
+    d.rectangle([52, 52, W - 52, H - 52], outline=(110, 83, 22), width=1)
+
+    def font(size, bold=False):
+        name = "DejaVuSerif-Bold.ttf" if bold else "DejaVuSerif.ttf"
+        return ImageFont.truetype(f"/usr/share/fonts/truetype/dejavu/{name}",
+                                  size)
+
+    def centred(y, text, fnt, fill):
+        box = d.textbbox((0, 0), text, font=fnt)
+        d.text(((W - (box[2] - box[0])) / 2, y), text, font=fnt, fill=fill)
+
+    centred(150, "THE BIBLE PROJECT", font(72, bold=True), (36, 26, 13))
+    d.line([300, 268, W - 300, 268], fill=(176, 150, 90), width=3)
+    centred(300, "Manuscripts, Canon & Claims", font(40), (55, 42, 21))
+    centred(356, "Checked Against the Record", font(40), (55, 42, 21))
+    centred(478, "EVERY CLAIM GRADED  ·  EVERY CORRECTION ON THE RECORD",
+            font(21, bold=True), (110, 83, 22))
+    return img
+
+
+def main():
+    check = "--check" in sys.argv[1:]
+    drift = []
+    for rel in PAGES:
+        p = SITE / rel
+        if not p.exists():
+            if rel == "progress.html":
+                continue
+            raise SystemExit(f"build_meta: required page missing: {rel}")
+        before = p.read_text(encoding="utf-8")
+        after = transform(before, rel)
+        if after != before:
+            drift.append(rel)
+            if not check:
+                p.write_text(after, encoding="utf-8")
+    # og image
+    import io
+    buf = io.BytesIO()
+    og_image_bytes().save(buf, format="PNG")
+    want = buf.getvalue()
+    img_path = SITE / IMAGE
+    if not img_path.exists() or img_path.read_bytes() != want:
+        drift.append(IMAGE)
+        if not check:
+            img_path.write_bytes(want)
+    if check:
+        if drift:
+            print("DRIFT — social metadata/image differ from generated "
+                  "output: " + ", ".join(drift))
+            return 1
+        print("social metadata current on every page; og-image.png "
+              "matches the generated image")
+        return 0
+    print("generated: " + (", ".join(drift) if drift else
+                           "no change (idempotent)"))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

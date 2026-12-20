@@ -427,3 +427,43 @@ nav.crumbs .csep{color:var(--faint);padding:0 .15rem}
 .searchbox input[type="search"]:focus,.searchbox button:focus{outline:3px solid #b8860b;outline-offset:2px}
 #search-results{margin-top:1rem}
 #search-results li{margin-bottom:1rem}
+
+/* ---------- Round 4: reader-first front door (Cross-Walk 027) ----------
+   The front door leads with readable content: a plain statement, the
+   featured reading cards, a start-here path, and the generated What's
+   new ledger — all static HTML, no JavaScript required. */
+.fd-line{
+  font-family:var(--serif);font-size:1.28rem;line-height:1.45;color:var(--ink);
+  margin:.4rem 0 1rem;
+}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:.9rem;margin:1rem 0}
+.fcard{
+  background:var(--surface);border:1px solid var(--line-soft);border-left:3px solid var(--gold-soft);
+  border-radius:var(--radius);padding:1rem 1.15rem;margin:0;
+}
+.fcard h3{margin:.2rem 0 .45rem;font-size:1.12rem}
+.fcard p{margin:.4rem 0}
+.fcard .verdict-line{border-top:1px solid var(--line-soft);padding-top:.5rem;margin-top:.6rem}
+.fcard.forthcoming{border-style:dashed;background:var(--surface-2)}
+.startpath{
+  background:var(--surface-2);border:1px solid var(--line-soft);border-left:3px solid var(--gold);
+  border-radius:var(--radius);padding:.85rem 1.1rem;margin:1rem 0;
+}
+.startpath ol{margin:.4rem 0 .2rem 1.2rem;padding:0}
+.startpath li{margin:.3rem 0}
+/* What's new (D-24 minimal build): generated entries, typed per CG-D61 */
+.wn-entry{border-bottom:1px solid var(--line-soft);padding:.55rem 0}
+.wn-entry h3{margin:.15rem 0 .3rem;font-size:1.05rem}
+.wn-entry p{margin:.25rem 0}
+.wn-type{font-weight:700;color:var(--acc-deep)}
+/* Giants witness tags (CG-D43: the label is the meaning; colour is
+   never the only signal) */
+.tag{
+  display:inline-block;font-family:var(--mono);font-size:.68rem;font-weight:700;
+  letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--line);
+  border-radius:var(--radius);padding:.1rem .45rem;background:var(--surface);
+  color:var(--mut);vertical-align:middle;white-space:nowrap;
+}
+.tag-aram{color:var(--holds);border-color:var(--holds)}
+.tag-man{color:var(--partly);border-color:var(--partly)}
+.tag-inf{color:var(--cant);border-color:var(--cant)}

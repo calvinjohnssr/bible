@@ -72,6 +72,27 @@ built site tree, so a previously corrected condition cannot silently return:
      search logic (tests/search_fixtures.py for the Python builder,
      tests/search_harness.js for site/search.js under Node — simulated
      execution, not rendered-browser testing).
+ 17. Verification-log mirror-direction guard (Cross-Walk 026,
+     ENG-R3-04) — delegates to tests/verification_log_guard.py.
+ 18. Social/sharing metadata (Cross-Walk 027, CG-D57/D60) — every
+     page's generated OG/Twitter/canonical block is current and the
+     share image matches its generator (build_meta.py --check).
+     Metadata correctness only: platform preview rendering (class F)
+     is not tested here and is not claimed.
+ 19. Sitemap + robots (Cross-Walk 027, discovery cluster) — the
+     generated sitemap lists every public page and robots.txt
+     references it (build_sitemap.py --check).
+ 20. What's new currency + homepage first screen (Cross-Walk 027,
+     D-24/CG-D61 + CG-D56) — the generated ledger blocks match the
+     filing feed (build_recent.py --check), and the homepage's static
+     HTML carries the front-door statement, the featured titles, and
+     the publication-state labels; the D-16 pilot studies carry their
+     In plain terms blocks in the library mirrors.
+ 21. Two-tap path (Cross-Walk 027, CG-D56/D59) — a static link-graph
+     walk from index.html reaches the featured readable pages in at
+     most two taps, and no homepage link points at the unpublished
+     Study 014. Class A (source inspection): a link graph is not a
+     rendered task-completion test (CG-D58's test half stays open).
 
 Read-only property: every check in this suite only reads. A failed
 check blocks publication without touching the last verified version
@@ -186,7 +207,7 @@ STALE_PHRASES = [
     '"claims": []',        # CW012: empty generated arrays
     '"corrections": []',
 ]
-SWEEP_FILES = ["index.html", "overview.html", "docs.html", "ai.html", "security.html", "progress.html", "glossary.html", "data.json"]
+SWEEP_FILES = ["index.html", "overview.html", "docs.html", "ai.html", "security.html", "progress.html", "glossary.html", "giants.html", "data.json"]
 
 
 def check_terminology():
@@ -194,6 +215,13 @@ def check_terminology():
     hits = []
     for rel in SWEEP_FILES:
         text = open(os.path.join(SITE, rel), encoding="utf-8", errors="ignore").read()
+        # The generated What's new blocks (D-24, Cross-Walk 027) render the
+        # filed recent.json feed VERBATIM — dated historical record under
+        # CG-D61 provenance, like the ai/ mirrors, which this sweep has never
+        # covered. Editing history to satisfy a terminology sweep would
+        # falsify the record; the sweep governs the pages' own prose, so the
+        # marked generated blocks are excluded here (and only here).
+        text = re.sub(r"<!-- BEGIN whatsnew -->.*?<!-- END whatsnew -->", "", text, flags=re.S)
         for phrase in STALE_PHRASES:
             if phrase in text:
                 hits.append(f"{rel}: {phrase!r}")
@@ -206,6 +234,7 @@ def check_terminology():
 REQUIRED = ["index.html", "overview.html", "docs.html", "ai.html", "security.html",
             "progress.html", "glossary.html", "search.html", "search.js",
             "search-index.json", "investigations/ch-001.html", "theme.css",
+            "giants.html", "sitemap.xml", "robots.txt", "og-image.png",
             "data.json", "recent.json", "publication.json", "ai/manifest.json", "ai/QUEUE.md",
             "ai/reference/claim-register.md", "ai/reference/corrections-register.md",
             "ai/reference/adversarial-challenge-register.md"]
@@ -268,8 +297,11 @@ def check_credentials():
                "data.json carries no 'token' reference")
 
 
-ALLOW_TOP_NAMES = {"_headers", ".nojekyll"}
-ALLOW_TOP_EXTS = {".html", ".css", ".js", ".json", ".md"}
+# ".png" (the generated share image) and ".xml" (the generated sitemap)
+# added deliberately at Cross-Walk 027 (Round 4 sharing/discovery
+# clusters), with "sitemap.xml" and "robots.txt" as named files.
+ALLOW_TOP_NAMES = {"_headers", ".nojekyll", "sitemap.xml", "robots.txt"}
+ALLOW_TOP_EXTS = {".html", ".css", ".js", ".json", ".md", ".png", ".xml"}
 ALLOW_DIR_EXTS = {
     "ai": {".md", ".json", ".csv", ".jpg", ".jpeg", ".png"},
     # ".tmpl" added deliberately at Cross-Walk 019 (D-39): the shared
@@ -452,6 +484,117 @@ def check_log_guard():
         report(name, "FAIL", f"guard exit {proc.returncode}: {summary}")
 
 
+def _delegate(script, *args):
+    proc = subprocess.run([sys.executable, os.path.join(HERE, script), *args],
+                          capture_output=True, text=True)
+    out = (proc.stdout.strip().splitlines() or [""])[-1]
+    return proc.returncode, out
+
+
+def check_meta():
+    name = "18. Social/sharing metadata — CG-D57/D60 (build_meta.py --check)"
+    rc, out = _delegate("build_meta.py", "--check")
+    if rc == 0:
+        report(name, "PASS", out)
+    else:
+        report(name, "FAIL", out)
+
+
+def check_sitemap():
+    name = "19. Sitemap + robots — discovery cluster (build_sitemap.py --check)"
+    rc, out = _delegate("build_sitemap.py", "--check")
+    if rc == 0:
+        report(name, "PASS", out)
+    else:
+        report(name, "FAIL", out)
+
+
+def check_frontdoor():
+    name = ("20. What's new currency + homepage first screen — D-24/CG-D61, "
+            "CG-D56 (build_recent.py --check; static content)")
+    problems = []
+    rc, out = _delegate("build_recent.py", "--check")
+    if rc != 0:
+        problems.append("ledger drift: " + out)
+    index = open(os.path.join(SITE, "index.html"), encoding="utf-8").read()
+    for needle in ("This project checks what the Bible's oldest manuscripts "
+                   "actually say",
+                   "The Book of Giants — what survives of a lost book",
+                   "The Ethiopian Bible and the 81-Book Canon",
+                   "The 1560 Geneva Bible",
+                   "The Torah and Its Witnesses",
+                   "Forthcoming",
+                   "Start here"):
+        if needle not in index:
+            problems.append(f"homepage missing: {needle[:50]!r}")
+    for study in ("001-enoch-and-the-canon", "012-geneva-bible-1560",
+                  "013-ethiopian-bible-81-books"):
+        text = open(os.path.join(SITE, "ai", "studies", study + ".md"),
+                    encoding="utf-8").read()
+        if "In plain terms" not in text:
+            problems.append(f"D-16 block missing in ai/studies/{study}.md")
+    if problems:
+        report(name, "FAIL", "; ".join(problems))
+    else:
+        report(name, "PASS", "ledger blocks match the feed; the static "
+                             "homepage carries the front door; D-16 pilot "
+                             "blocks present in all three study mirrors")
+
+
+HREF = re.compile(r'href="([^"#]+)(?:#[^"]*)?"')
+
+
+def _local_links(rel):
+    p = os.path.join(SITE, rel)
+    if not os.path.exists(p) or not rel.endswith((".html", ".md")):
+        return []
+    text = open(p, encoding="utf-8", errors="ignore").read()
+    if rel.endswith(".md"):
+        raw = re.findall(r"\]\(([^)\s]+)\)", text) + HREF.findall(text)
+    else:
+        raw = HREF.findall(text)
+    out = []
+    base = os.path.dirname(rel)
+    for h in raw:
+        if h.startswith(("http://", "https://", "mailto:", "//")):
+            continue
+        t = os.path.normpath(os.path.join(base, h)) if base else h
+        out.append(t)
+    return out
+
+
+def check_two_tap():
+    name = ("21. Two-tap path — CG-D56/D59 (static link graph; class A, "
+            "not a rendered task test)")
+    targets = {"giants.html": None,
+               "ai/studies/001-enoch-and-the-canon.md": None,
+               "ai/studies/012-geneva-bible-1560.md": None,
+               "ai/studies/013-ethiopian-bible-81-books.md": None}
+    frontier = {"index.html": 0}
+    seen = dict(frontier)
+    for depth in (1, 2):
+        nxt = {}
+        for node in [n for n, d in seen.items() if d == depth - 1]:
+            for t in _local_links(node):
+                if t not in seen and os.path.exists(os.path.join(SITE, t)):
+                    nxt[t] = depth
+        seen.update(nxt)
+    problems = []
+    for t in targets:
+        if t not in seen:
+            problems.append(f"not reachable in ≤2 taps: {t}")
+    index = open(os.path.join(SITE, "index.html"), encoding="utf-8").read()
+    if "ai/studies/014" in index or "014-torah" in index:
+        problems.append("homepage links to the UNPUBLISHED Study 014 "
+                        "(CG-D59 violation)")
+    if problems:
+        report(name, "FAIL", "; ".join(problems))
+    else:
+        report(name, "PASS", "giants + Studies 001/012/013 reachable in "
+                             "≤2 taps from the homepage's static links; "
+                             "no link to unpublished Study 014")
+
+
 def main():
     print("D-23 PRE-PUBLISH REGRESSION CHECKS — mechanically testable subset")
     print("(semantic accuracy is not machine-checkable; it stays with cross-walk review)\n")
@@ -477,6 +620,10 @@ def main():
     check_claim_accounting()
     check_search()
     check_log_guard()
+    check_meta()
+    check_sitemap()
+    check_frontdoor()
+    check_two_tap()
     failed = [n for n, s in RESULTS if s == "FAIL"]
     print(f"\nSummary: {sum(1 for _, s in RESULTS if s == 'PASS')} PASS, "
           f"{len(failed)} FAIL, {sum(1 for _, s in RESULTS if s == 'SKIP')} SKIP")

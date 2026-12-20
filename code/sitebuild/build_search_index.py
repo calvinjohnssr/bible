@@ -97,6 +97,12 @@ def classify_ai(rel):
         return ("excluded", None)            # operational state, never indexed
     if parts[0] == "studies" and name.endswith(".md"):
         return ("index", "study")
+    if parts[0] == "giants" and name.endswith(".md"):
+        # Deliberate extension at Cross-Walk 027 (Round 4): the Book of
+        # Giants workstream files (witness inventory, evidence access,
+        # text-base notes, narrative map, checkpoint) are research
+        # records of the operative library.
+        return ("index", "reference")
     if parts[0] == "reference" and name.endswith(".md"):
         if name in EVIDENCE_FILES:
             return ("index", "primary evidence")

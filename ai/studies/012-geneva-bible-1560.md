@@ -5,6 +5,8 @@
 **Tracks:** T1 (Canon & lost books), T2 (Transmission & translation), T5 (Conspiracy vs. record)
 **Question:** What is the 1560 Geneva Bible, which of its famous "firsts" actually hold, why did a king object to its margins, was it banned — and where can a complete copy actually be read today?
 
+> **In plain terms.** The Geneva Bible of 1560 was produced in Geneva by English exiles fleeing Queen Mary — a household-sized Bible with numbered verses and dense notes in the margins. Most of its famous "firsts" hold up, and King James really did name two of its notes as seditious; that objection helped produce the King James Bible, whose rules banned notes. But James never banned the Geneva Bible — no ban exists in the record. Fourteen claims graded: 8 hold up, 5 partly hold, 1 doesn't hold.
+
 **Witness relied on for the text itself:** Internet Archive item `1560-geneva-bible` (https://archive.org/details/1560-geneva-bible), an unrestricted scan whose leaf 1 is the original 1560 title page and whose text was spot-checked at Gen 3:7, Exod 1:19 (with its note), 1 Kings 15:13, and 2 Chron 15:16 (with its note) on 2026-12-19. Provenance caveat in §7 — it matters. The edition itself is STC 2093: *The Bible and Holy Scriptures conteyned in the Olde and Newe Testament* (Geneva: Rowland Hall, 1560). The 1560 edition survives complete in many copies; nothing in this study turns on a fragmentary witness. The fragmentary-status statement for this study is therefore about the *digital copy*, not the edition: see §7.
 
 **Verdicts in brief**

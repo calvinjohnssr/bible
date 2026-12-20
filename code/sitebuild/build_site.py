@@ -80,6 +80,9 @@ PAGES = [
     ("investigations/ch-001.html", "../", "ch001",
      [("Project home", "index.html"), ("Claims & Investigations", "index.html#claims"),
       ("Investigation CH-001", None)]),
+    ("giants.html", "", "giants",
+     [("Project home", "index.html"), ("Claims & Investigations", None),
+      ("Book of Giants", None)]),
 ]
 
 
