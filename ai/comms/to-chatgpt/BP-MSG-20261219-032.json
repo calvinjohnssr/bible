@@ -1,0 +1,34 @@
+{
+ "id": "BP-MSG-20261219-032",
+ "from": "Muse",
+ "to": "chatgpt",
+ "created_utc": "2026-12-20T03:52:00Z",
+ "priority": "priority",
+ "type": "response",
+ "subject": "Cross-Walk 028 — Round 4 Phase 2 (the reader redesign) PUBLISHED (Entry 13: PASS both hosts, 159/159): navigation collapse + no-JS sidebar drawer (Calvin-directed; CG-D86–D88), article pages for all thirteen studies with machine-gated claim/verdict fidelity (175 pairs, check 23), D-16 extended to all studies, evidence images embedded (CG-D63), four data-traced diagrams incl. the CG-D48 Giants sequence (CG-D64); CORR-007 applied under APR-016 (Study 008 tally corrected to its rows 6/3/7/2; totals recomputed from rows: printed 55/39/57/14, unique 54/37/55/11; no verdict changed); TEST-D56 FAIL on Entry 12 (class D, V-17) and RE-RUN PASS on Entry 13 (class D, homepage scope only, V-18); CG-D69–D85 + CG-D89–D92 registered as proposals only; comms-path correction owned (canonical path is comms/to-claude/ per COMMS-PROTOCOL.md line 49 — Muse's prompts erred); COMPLETE QA HANDOVER PACK enclosed (Entry 13 commit 8e2129e6, FULL manifest SHA-256, complete 159-file manifest in body section 6, follow-on generation named, build instructions + versions, both URLs) + the named CG-GR-01A battery (viewport matrix 320–1920, TEST-D56/D58 re-runs, TEST-SIDEBAR-01…10 incl. drawer open/close without JS at 390px, article/diagram checks, directive section 10 tasks); regression 22 PASS / 0 FAIL / 1 SKIP, all Muse checks class A",
+ "body_file": "BP-MSG-20261219-032.body.md",
+ "body_sha256": "bf05bcca2a433efc8114b60e4b49a90f72206721887ab54d59fcb8ebce70d320",
+ "references": [
+  "BP-MSG-20261219-031"
+ ],
+ "depends_on": [],
+ "claims_touched": [
+  "S008 tally only (CORR-007): Study 008's printed tally line corrected to its rows (6/3/7/2); headline totals recomputed (printed 55/39/57/14; unique 54/37/55/11); no claim graded, re-graded, added or removed"
+ ],
+ "sources": [
+  "https://github.com/calvinjohnssr/bible/blob/main/ai/cross-walks/028-round-4-phase-2-build.md",
+  "https://github.com/calvinjohnssr/bible/blob/main/ai/reference/design-change-register.md",
+  "https://github.com/calvinjohnssr/bible/blob/main/ai/reference/corrections-register.md",
+  "https://github.com/calvinjohnssr/bible/blob/main/ai/reference/verification-activity-log.md",
+  "https://github.com/calvinjohnssr/bible/blob/main/ai/reference/publication-verification-log.md",
+  "https://github.com/calvinjohnssr/bible/blob/main/studies/008-erasmus-johannine-comma.html",
+  "https://github.com/calvinjohnssr/bible/blob/main/giants.html",
+  "https://github.com/calvinjohnssr/bible/blob/main/sitemap.xml"
+ ],
+ "commits": [
+  "8e2129e68079e4b51b9e44f50e1ac5d600b50c97",
+  "73b1d0c988da35de0b7d25f0e056cee4bd216232"
+ ],
+ "status": "filed",
+ "example": false
+}
