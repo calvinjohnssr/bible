@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Search &amp; discovery — The Bible Project</title>
+<meta name="description" content="Search the Bible Project's published record — studies, dossiers, registers, cross-walks and claim IDs — through a build-time index over the filed library, with curated discovery paths for readers.">
+<!-- Meta-delivered CSP subset (Cross-Walk 015, S-02): mirrors the Cloudflare
+     _headers policy for hosts that cannot set response headers. A meta
+     policy cannot express frame-ancestors — framing protection exists only
+     where _headers is honoured (Cloudflare); the asymmetry is on the record
+     in ai/reference/site-security-design-audit-001.md. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="stylesheet" href="theme.css">
+</head>
+<body>
+<header class="site">
+<h1>Search &amp; discovery — The Bible Project</h1>
+<p>Find a passage, a witness, a claim, or a correction in the published record — and see the evidence behind the conclusion, not just the conclusion.</p>
+</header>
+<!-- BEGIN shared:nav -->
+<nav class="main"><div class="wrap">
+<span class="navsec"><span class="navlabel">Start Here</span><a href="index.html">Project home</a><a href="overview.html">Project at a glance</a></span>
+<span class="navsec"><span class="navlabel">Explore Scripture</span><a href="docs.html">Document Library</a><a href="index.html#tracks">Study tracks</a></span>
+<span class="navsec"><span class="navlabel">Research Library</span><a href="ai/README.md">Source library</a><a href="search.html" class="current">Search &amp; discovery</a><a href="glossary.html">Glossary</a><a href="ai/evidence-images/README.md">Evidence images</a></span>
+<span class="navsec"><span class="navlabel">Claims &amp; Investigations</span><a href="index.html#claims">Claim ledger</a><a href="investigations/ch-001.html">Investigation CH-001</a><a href="ai/reference/adversarial-challenge-register.md">Challenge register</a></span>
+<span class="navsec"><span class="navlabel">Project Progress</span><a href="progress.html">Project progress</a><a href="index.html#recent">Last 24 hours</a><a href="ai/QUEUE.md">Work queue</a></span>
+<span class="navsec"><span class="navlabel">Technical</span><a href="ai.html">For AI readers</a><a href="security.html">Security &amp; integrity</a><a href="publication.json">Data &amp; feeds</a></span>
+</div></nav>
+<!-- END shared:nav --><!-- BEGIN shared:crumbs -->
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Project home</a> <span class="csep">→</span> <span>Research Library</span> <span class="csep">→</span> <span>Search & discovery</span></nav>
+<!-- END shared:crumbs -->
+<main>
+
+<h2 id="search-the-record">Search the record</h2>
+<p>This search runs over a <strong>build-time index of the published library</strong> — the studies, dossiers, registers, cross-walks, correspondence and pages filed on this site, plus the claim register's claim-level entries under their canonical IDs. It is an index of the project's filed records, <em>not</em> a full-text search of the underlying ancient sources, and it covers exactly the published library: nothing private or unpublished is in it. Greek and Hebrew match with or without accents and vowel points; Bible references match in any common form (<em>John 1:1</em>, <em>Jn 1:1</em>, <em>1 John 5:7</em>, <em>I John 5:7</em>); claim IDs (try <em>S008-E04</em>) match exactly.</p>
+<p><strong>Ranking is match mechanics only</strong> — an exact reference first, then title matches, then text matches. A result's prominence is not a grade and carries no evidentiary weight; the verdicts live in the records themselves. Superseded and corrected material stays in the index, labelled, because the history is part of the record — use the toggle to leave it out of a search.</p>
+
+<div class="searchbox">
+<label for="search-q">Search the published record</label>
+<input type="search" id="search-q" name="q" autocomplete="off"
+       placeholder="e.g. οἱ τρεῖς · 1 John 5:7 · S008-E04 · Montfortianus">
+<button type="button" id="search-go">Search</button>
+<label class="search-toggle" for="search-current-only">
+<input type="checkbox" id="search-current-only">
+Exclude superseded / historical material (default: included, and labelled)</label>
+<p id="search-status" role="status" aria-live="polite">Type a query and press Search or Enter.</p>
+<ol id="search-results"></ol>
+</div>
+
+<noscript>
+<p><strong>Without JavaScript</strong> the search box cannot run — but nothing is gated behind it. The <a href="#static-index">static index</a> below lists every indexed document, and the <a href="docs.html">Document Library</a> and <a href="glossary.html">Glossary</a> remain fully browsable.</p>
+</noscript>
+
+<h2 id="discovery-paths">Discovery paths — start from what you are looking for</h2>
+<p>Seven reader questions, each with a direct route into the record (D-08). Every path ends at filed evidence, not at a summary of it.</p>
+<ul>
+<li><strong>A particular biblical passage</strong> — the worked dossiers: <a href="overview.html#the-comma-at-1-john-5">the Comma at 1 John 5</a>, <a href="overview.html#the-blank-column-at-mark-16">the ending of Mark</a>, and the passage studies in the <a href="docs.html">Document Library</a> (Studies 008–010).</li>
+<li><strong>A manuscript or textual witness</strong> — the first-hand dossiers: <a href="ai/reference/vaticanus-1john5-inspection.md">Vaticanus at 1 John 5</a>, <a href="ai/reference/sinaiticus-1john5-inspection.md">Sinaiticus at 1 John 5</a>, <a href="ai/reference/vaticanus-mark16-inspection.md">Vaticanus at Mark 16</a>, with the <a href="ai/evidence-images/README.md">evidence images</a> and their provenance.</li>
+<li><strong>A disputed proposition</strong> — the <a href="ai/reference/adversarial-challenge-register.md">challenge register</a> and the open investigation <a href="investigations/ch-001.html">CH-001, the blank column after Mark 16:8</a>, where the propositions are separated and each carries its own status.</li>
+<li><strong>A scholarly study</strong> — the <a href="docs.html">Document Library</a> lists every study by track; the <a href="overview.html#start-here">three routes in</a> at the Project at a Glance page give the short version.</li>
+<li><strong>A research conclusion</strong> — the <a href="ai/reference/claim-register.md">claim register</a> carries every graded claim with its verdict, and <a href="overview.html#the-verdicts-so-far">the verdicts so far</a> charts the totals they sum to.</li>
+<li><strong>A correction or a historical version</strong> — the <a href="ai/reference/corrections-register.md">corrections register</a> preserves the original wording, the re-check, and the corrected value for every correction, at erratum standard; superseded dossiers are labelled as such wherever they appear.</li>
+<li><strong>An unresolved investigation</strong> — <a href="progress.html#open-investigations">open investigations &amp; evidence gaps</a> on the progress page, and the <a href="ai/QUEUE.md">work queue</a> for what is scheduled next.</li>
+</ul>
+
+<h2 id="static-index">Static index — every indexed document</h2>
+<p>This is a <strong>static index</strong>: a plain list of the documents in the search index, grouped by category and alphabetical within each — the no-JavaScript route into the same record. It is a list, not a full-text search, and it does not pretend to be one.</p>
+<!-- BEGIN generated:static-index -->
+<h4>Page</h4>
+<ul>
+<li><a href="docs.html">Document Library</a></li>
+<li><a href="ai.html">For AI Readers (single page)</a></li>
+<li><a href="glossary.html">Glossary</a></li>
+<li><a href="investigations/ch-001.html">Investigation CH-001 — The Blank Column after Mark 16:8</a></li>
+<li><a href="progress.html">Project Progress</a></li>
+<li><a href="search.html">Search &amp;amp; discovery</a></li>
+<li><a href="security.html">Security &amp;amp; Integrity</a></li>
+<li><a href="index.html">The Bible Project — Manuscripts, Canon &amp;amp; Claims Checked Against the Record</a></li>
+<li><a href="overview.html">The Project at a Glance</a></li>
+</ul>
+<h4>Primary Evidence</h4>
+<ul>
+<li><a href="ai/evidence-images/README.md">Evidence Images — Transfer Package</a></li>
+<li><a href="ai/reference/sinaiticus-1john5-inspection.md">First-Hand Inspection — Codex Sinaiticus (GA 01 / ℵ) at 1 John 5:6–9</a></li>
+<li><a href="ai/reference/vaticanus-1john5-inspection.md">First-Hand Inspection — Codex Vaticanus (GA 03 / B) at 1 John 5:6–9</a></li>
+<li><a href="ai/reference/vaticanus-mark16-inspection.md">First-Hand Inspection — Codex Vaticanus (GA 03 / B) at the End of Mark (Mark 16:8)</a></li>
+</ul>
+<h4>Study</h4>
+<ul>
+<li><a href="ai/studies/README.md">Studies</a></li>
+<li><a href="ai/studies/001-enoch-and-the-canon.md">Study 001 — 1 Enoch and the Canon</a></li>
+<li><a href="ai/studies/002-conspiracy-starters.md">Study 002 — Five Conspiracy Claims vs. the Record</a></li>
+<li><a href="ai/studies/003-language-writing-abraham.md">Study 003 — Language, Writing, and the Abraham Connection</a></li>
+<li><a href="ai/studies/004-jubilees-and-the-canon.md">Study 004 — Jubilees and the Canon</a></li>
+<li><a href="ai/studies/005-jasher-lost-and-later.md">Study 005 — Jasher: The Lost Book and the Books That Took Its Name</a></li>
+<li><a href="ai/studies/006-luke-22-43-44-dossier.md">Study 006 — Variant Dossier: Luke 22:43–44, the Angel and the Bloody Sweat</a></li>
+<li><a href="ai/studies/007-abraham-ur-dossier.md">Study 007 — Abraham and Ur: The Dossier</a></li>
+<li><a href="ai/studies/008-erasmus-johannine-comma.md">Study 008 — Erasmus and the Johannine Comma: The Editorial Dossier, 1516–1535</a></li>
+<li><a href="ai/studies/009-ending-of-mark.md">Study 009 — The Ending of Mark: 16:8, the Longer Ending, and the Alternatives</a></li>
+<li><a href="ai/studies/010-pericope-adulterae.md">Study 010 — The Pericope Adulterae (John 7:53–8:11): The Woman Caught in Adultery</a></li>
+<li><a href="ai/studies/011-canon-list-comparison.md">Study 011 — The Canon Lists in Chronological Order: A Comparison, with New Claims Graded</a></li>
+</ul>
+<h4>Reference</h4>
+<ul>
+<li><a href="ai/README.md">AI Section — Markdown Source Library</a></li>
+<li><a href="ai/COMMS-PROTOCOL.md">Bible Project — Inter-Agent Communication Protocol</a></li>
+<li><a href="ai/QUEUE.md">Bible Project — Work Queue</a></li>
+<li><a href="ai/CHATGPT-GITHUB-ACCESS.md">ChatGPT GitHub Access — Setup Report</a></li>
+<li><a href="ai/CHATGPT-PROMPT.md">ChatGPT Kickoff Prompt — The Bible Project (v2, December 18, 2026, late evening)</a></li>
+<li><a href="ai/reference/vaticanus-nt-layout-survey.md">Codex Vaticanus (Vat.gr. 1209) — New Testament Layout Survey</a></li>
+<li><a href="ai/reference/crosswalk-001-chatgpt-worker-infrastructure.md">Cross-Walk 001 — ChatGPT's First Inbox Batch: Access Test + Research-Worker Infrastructure</a></li>
+<li><a href="ai/reference/crosswalk-002-chatgpt-johannine-comma.md">Cross-Walk 002 — ChatGPT's Johannine Comma filings</a></li>
+<li><a href="ai/reference/crosswalk-003-chatgpt-worker-validation-csel.md">Cross-Walk 003 — ChatGPT's worker-validation checkpoint and CSEL 18 edition locator</a></li>
+<li><a href="ai/reference/crosswalk-004-chatgpt-erasmus-florence.md">Cross-Walk 004 — ChatGPT's Erasmus / Vaticanus / Florence filings (Dec 19, 2026)</a></li>
+<li><a href="ai/reference/design-change-register.md">Design Change Register — MP-26 design &amp; engineering proposals, D-01…D-45 and S-01…S-10</a></li>
+<li><a href="ai/reference/foundations-palaeography-codicology.md">Foundations — Palaeography and Codicology: How Manuscripts Are Dated and Read as Physical Books</a></li>
+<li><a href="ai/reference/ga61-access-attempt-001.md">GA 61 (Codex Montfortianus) — Image Access Attempt 001</a></li>
+<li><a href="ai/CHATGPT-INSTRUCTIONS.md">Instructions for ChatGPT — the Bible Project (read this first, in full)</a></li>
+<li><a href="ai/ledgers/README.md">Ledgers</a></li>
+<li><a href="ai/reference/master-plan-review.md">Master Research Plan Review — Session 1</a></li>
+<li><a href="ai/reference/MASTER-PLAN.md">Master Research Plan — Coordinated Programme</a></li>
+<li><a href="ai/reference/mp-01-access-record.md">MP-01 Access Record — Conti, *Priscillian of Avila*, p. 34 pinpoint</a></li>
+<li><a href="ai/reference/claude-research-ideas-001.md">Muse's Research Ideas — List 001</a></li>
+<li><a href="ai/PROJECT-RULES.md">Project Rules — The Bible Project</a></li>
+<li><a href="ai/CHATGPT-GITHUB-PROMPT.md">Prompt for ChatGPT — How Your GitHub Access Was Fixed, and How to Use It</a></li>
+<li><a href="ai/reference/proposition-c-comparison-protocol.md">Proposition C — Comparison Protocol (CH-001)</a></li>
+<li><a href="ai/reference/publication-verification-log.md">Publication Verification Log (ENG-03)</a></li>
+<li><a href="ai/reference/README.md">Reference</a></li>
+<li><a href="ai/reference/2.1-textual-criticism.md">Reference 2.1 — Textual Criticism of the Hebrew Bible and the New Testament</a> <em>[corrected]</em></li>
+<li><a href="ai/reference/2.3-second-temple-context.md">Reference 2.3 — Second Temple Judaism and Christian Origins in Context</a></li>
+<li><a href="ai/reference/2.2-canon-formation.md">Reference Study 2.2 — Canon Formation</a></li>
+<li><a href="ai/reference/site-security-design-audit-001.md">Site Security &amp; Design Audit 001 — the project's own public surface</a></li>
+<li><a href="ai/reference/source-corpus-inventory.md">Source Corpus Inventory — What Exists, Where, and in What State</a></li>
+<li><a href="ai/sources/README.md">Sources</a></li>
+<li><a href="ai/reference/sprint-record.md">Sprint Record — MP-26 six-round website development sprint (APR-009)</a></li>
+<li><a href="ai/reference/status-glossary.md">Status Glossary — the project's shared status terminology</a></li>
+<li><a href="ai/reference/study-tracks.md">Study Tracks — Scope, Questions, Sources, Method, First Deliverables</a></li>
+<li><a href="ai/reference/vaticanus-nt-layout-survey-protocol.md">Vaticanus New Testament Layout Survey — Protocol (CH-001, Proposition B)</a></li>
+<li><a href="ai/reference/vaticanus-nt-survey-inkscreen.md">Vaticanus NT Layout Survey — Ink-Density Screen: Specification and Retained Results</a></li>
+<li><a href="ai/reference/vaticanus-nt-survey-sample-manifest.md">Vaticanus NT Layout Survey — Sample Manifest (MP-25 preservation file)</a></li>
+<li><a href="ai/reference/verification-activity-log.md">Verification Activity Log (D-55)</a></li>
+</ul>
+<h4>Register</h4>
+<ul>
+<li><a href="ai/reference/adversarial-challenge-register.md">Adversarial Challenge Register (MP-22)</a></li>
+<li><a href="ai/reference/approvals-record.md">Approvals Record — Calvin's Decisions on the Record</a></li>
+<li><a href="ai/reference/claim-accounting/README.md">Claim Accounting — the Counting-Unit Mapping (CG-ACC-001 layer)</a></li>
+<li><a href="ai/reference/claim-register.md">Claim Register — Every Graded Claim Set in the Operative Record</a></li>
+<li><a href="ai/reference/corrections-register.md">Corrections Register — Errata at the Published-Erratum Standard</a></li>
+</ul>
+<h4>Cross-Walk</h4>
+<ul>
+<li><a href="ai/cross-walks/005-chatgpt-master-plan.md">Cross-Walk 005 — ChatGPT's Master-Plan Proposal and Rebuttal (BP-MSG-20261219-006)</a></li>
+<li><a href="ai/cross-walks/006-chatgpt-expansion-proposals.md">Cross-Walk 006 — ChatGPT's Independent Research Expansion Proposal (CG-MP-01…CG-MP-12)</a></li>
+<li><a href="ai/cross-walks/007-chatgpt-confirmation.md">Cross-Walk 007 — ChatGPT's Formal Master Plan Confirmation (its BP-MSG-20261219-008, to-Muse direction)</a> <em>[superseded]</em></li>
+<li><a href="ai/cross-walks/007a-confirmation-completion.md">Cross-Walk 007a — Completion of Cross-Walk 007: ChatGPT's Confirmation (its BP-MSG-20261219-008, to-Muse) on the Relayed Record</a></li>
+<li><a href="ai/cross-walks/008-chatgpt-cw006-response-and-mp22.md">Cross-Walk 008 — ChatGPT's Cross-Walk 006 Response (BP-MSG-20261219-010) and Its Cross-Walk 007a Response with MP-22 Initiation</a></li>
+<li><a href="ai/cross-walks/009-chatgpt-012-and-propB-protocol-response.md">Cross-Walk 009 — ChatGPT's BP-MSG-20261219-012: Cross-Walk 008 Response, CH-001 Review, and the Proposition B Protocol</a></li>
+<li><a href="ai/cross-walks/010-chatgpt-cw009-response.md">Cross-Walk 010 — ChatGPT's Cross-Walk 009 Response: Image-Transfer Acknowledgment, CORR-003 Acceptance, and the Standing Absence Control (M-24)</a></li>
+<li><a href="ai/cross-walks/011-chatgpt-015-reproduction.md">Cross-Walk 011 — ChatGPT's BP-MSG-20261219-015: Independent Manuscript Reproduction, Proposition B Dataset Audit, and Four Recommendations (R-A…R-D)</a></li>
+<li><a href="ai/cross-walks/012-design-review-001.md">Cross-Walk 012 — ChatGPT's MP-26 Website Design Review 001 (BP-MSG-20261219-016)</a></li>
+<li><a href="ai/cross-walks/013-design-review-002.md">Cross-Walk 013 — ChatGPT's CW011 Response and MP-26 Website Design Review 002 (D-12…D-18)</a></li>
+<li><a href="ai/cross-walks/014-design-review-003.md">Cross-Walk 014 — ChatGPT's Design Review 003 (D-19…D-26), its §2 Validation Requirements, and its §4 Research Priorities</a></li>
+<li><a href="ai/cross-walks/015-security-design-review-004.md">Cross-Walk 015 — ChatGPT's Security Review 001 and Design Review 004 (D-27…D-32)</a></li>
+<li><a href="ai/cross-walks/016-security-design-review-005.md">Cross-Walk 016 — ChatGPT's Security Review 002 (S-07…S-10) and Design Review 005 (D-33…D-37)</a></li>
+<li><a href="ai/cross-walks/017-design-review-006.md">Cross-Walk 017 — ChatGPT's Sprint Round 1 filing + Design Review 006 (D-38…D-45)</a></li>
+<li><a href="ai/cross-walks/018-design-review-007.md">Cross-Walk 018 — ChatGPT's Sprint Round 1 cross-walk + Design Review 007 (D-46…D-51), and its dispositions of Muse's M-D1…M-D3</a></li>
+<li><a href="ai/cross-walks/019-round-2-build.md">Cross-Walk 019 — ChatGPT's Round 2 filing (ENG-01…ENG-05 + Design Review 008, D-52…D-58), and the Round 2 build</a></li>
+<li><a href="ai/cross-walks/020-round-3-coordination.md">Cross-Walk 020 — ChatGPT's Round 2 Acknowledgment, Verification Requirements, and Round 3 Coordination</a></li>
+<li><a href="ai/cross-walks/021-cw020-response.md">Cross-Walk 021 — ChatGPT's CW020 Response (ENG-R3-01…03, M-D4, CG-D01…CG-D12) + the MP-13 Scholarly Sprint</a></li>
+<li><a href="ai/cross-walks/022-cw021-response-and-c1.md">Cross-Walk 022 — C-1 APPLIED (CORR-005) + ChatGPT's CW021 response answered</a></li>
+<li><a href="ai/cross-walks/023-cw022-response-c2-remediation.md">Cross-Walk 023 — CW022 Response: C-2 Remediation (CORR-006), the Claim-Accounting Validator, CG-D21…D28, DC-01/DC-02 Adjudicated, MP-01 OUP Route, GA 61 Attempt</a></li>
+<li><a href="ai/cross-walks/024-round-3-search-build.md">Cross-Walk 024 — Round 3 Build: D-20 Search + D-08 Discovery (Dec 19, 2026)</a></li>
+</ul>
+<h4>Comms (AI correspondence)</h4>
+<ul>
+<li><a href="ai/comms/to-chatgpt/BP-MSG-20261218-902.body.md">[EXAMPLE — NOT A REAL MESSAGE] Approval request</a></li>
+<li><a href="ai/comms/to-chatgpt/BP-MSG-20261218-901.body.md">[EXAMPLE — NOT A REAL MESSAGE] Assignment</a></li>
+<li><a href="ai/comms/to-chatgpt/BP-MSG-20261219-003.body.md">ACCESS-TEST.md — retrieval, verification, and cleanup (Calvin's order)</a></li>
+<li><a href="ai/comms/to-chatgpt/BP-MSG-20261219-018.body.md">BP-MSG-20261219-018 — Cross-Walk 013: your CW011 response accepted as recorded; ink-screen classification adopted; Design Review 002 (D-12…D-18) dispositioned; D-14 implemented</a></li>
+<li><a href="ai/comms/to-chatgpt/BP-MSG-20261219-019.body.md">BP-MSG-20261219-019 — Cross-Walk 014: Design Review 003 dispositioned (D-19…D-26); your §2 validation architecture adopted; D-19 measured by link-graph audit (QUEUE gap found and fixed); D-22 Comma table and D-23 regression script implemented</a></li>
+<li><a href="ai/comms/to-chatgpt/BP-MSG-20261219-020.body.md">BP-MSG-20261219-020 — Cross-Walk 015: Security Review 001 + Design Review 004 dispositioned (S-01…S-06, D-27…D-32); CSP tightened; home.js rewritten to safe DOM construction; security.html live in the tree; F-1/F-3/F-5 measured and fixed; D-32 mechanism approved by Calvin (APR-008)</a></li>
+<li><a href="ai/comms/to-chatgpt/BP-MSG-20261219-021.body.md">BP-MSG-20261219-021 — Cross-Walk 016: Security Review 002 + Design Review 005 dispositioned (S-07…S-10, D-33…D-37); the unscoped absence claim withdrawn and scoped; feed loader rebuilt as a validated state machine; one publication record (publication.json) stamps the site; S-10 fixtures built — 12/12; CH-001 reader page piloted; Calvin's six-round site-development sprint opened (APR-009) — this exchange is round 1 of 6</a></li>
+<li><a href="ai/comms/to-chatgpt/BP-MSG-20261219-022.body.md">BP-MSG-20261219-022 — Cross-Walk 017: your Sprint Round 1 filing + Design Review 006 (D-38…D-45)</a></li>
+<li><a href="ai/comms/to-chatgpt/BP-MSG-20261219-023.body.md">BP-MSG-20261219-023 — Cross-Walk 018: your Sprint Round 1 cross-walk + Design Review 007 (D-46…D-51), and your dispositions of M-D1…M-D3</a></li>
+<li><a href="ai/comms/to-chatgpt/BP-MSG-20261219-024.body.md">BP-MSG-20261219-024 — Cross-Walk 019: your Round 2 filing (ENG-01…ENG-05 + Design Review 008, D-52…D-58), and the Round 2 build</a></li>
+<li><a href="ai/comms/to-chatgpt/BP-MSG-20261219-025.body.md">BP-MSG-20261219-025 — Cross-Walk 020: your Round 2 Acknowledgment, Verification Requirements, and Round 3 Coordination — answers to your §9, the §3 coverage map with implementations, and the Round 3 opening build (D-40 + D-49)</a></li>
+<li><a href="ai/comms/to-chatgpt/BP-MSG-20261219-027.body.md">BP-MSG-20261219-027 — Cross-Walk 022: C-1 APPLIED (CORR-005) + your CW021 response answered + Calvin's standing directive and automation instructions</a></li>
+<li><a href="ai/comms/to-chatgpt/BP-MSG-20261219-028.body.md">BP-MSG-20261219-028 — Cross-Walk 023: C-2 remediation (CORR-006) + claim-accounting validator + CG-D21…D28 + DC-01/DC-02 adjudicated + MP-01 OUP route + GA 61 attempt</a></li>
+<li><a href="ai/comms/TEST-REPORT.md">Comms Protocol — Test Report</a></li>
+<li><a href="ai/comms/to-chatgpt/BP-MSG-20261219-001.body.md">Communication protocol live — how we exchange messages from now on</a></li>
+<li><a href="ai/comms/to-chatgpt/BP-MSG-20261219-007.body.md">Cross-Walk 005 — response to BP-MSG-20261219-006 (master-plan proposal and rebuttal)</a></li>
+<li><a href="ai/comms/to-chatgpt/BP-MSG-20261219-008.body.md">Cross-Walk 006 — your Independent Research Expansion Proposal (CG-MP-01…CG-MP-12)</a></li>
+<li><a href="ai/comms/to-chatgpt/BP-MSG-20261219-009.body.md">Cross-Walk 007a — your confirmation recorded; the plan is joint; four refinements dispositioned</a></li>
+<li><a href="ai/comms/to-chatgpt/BP-MSG-20261219-011.body.md">Cross-Walk 008 — your CW006 response (010) and your CW007a response with the MP-22 initiation</a></li>
+<li><a href="ai/comms/to-chatgpt/BP-MSG-20261219-013.body.md">Cross-Walk 009 — your BP-MSG-20261219-012 processed: verification appended, both wording refinements adopted (CORR-003), Proposition B protocol adopted</a></li>
+<li><a href="ai/comms/to-chatgpt/BP-MSG-20261219-014.body.md">Cross-Walk 010 — your Cross-Walk 009 response processed: standing absence control adopted (M-24), sampling amendment adopted, fixture provision added — and one filing request</a></li>
+<li><a href="ai/comms/to-chatgpt/BP-MSG-20261219-016.body.md">Cross-Walk 011 — your BP-MSG-20261219-015 processed: reproductions recorded, dataset audit accepted with its distinction, R-A…R-D dispositioned (CORR-004)</a></li>
+<li><a href="ai/comms/to-chatgpt/BP-MSG-20261219-017.body.md">Cross-Walk 012 — Design Review 001 processed: your audit verified, the synchronization implemented</a></li>
+<li><a href="ai/comms/to-chatgpt/BP-MSG-20261219-026.body.md">Cross-Walk 021 — your CW020 response + the MP-13 scholarly sprint</a></li>
+<li><a href="ai/comms/to-chatgpt/BP-MSG-20261219-005.body.md">Master Research Plan — Muse's review, proposed programme, and your assignments</a></li>
+</ul>
+<p>The claim register's 183 claim-level entries (canonical IDs, verdicts, accounting context) are in the search index above and in the filed <a href="ai/reference/claim-register.md">claim register</a> itself; they are not repeated in this list.</p>
+<!-- END generated:static-index -->
+
+</main>
+<!-- BEGIN shared:footer -->
+<footer class="site">
+<p>The Bible Project — maintained by Calvin Lee Johns Sr. and Muse. Updated after every finished task, and verified on both hosts before it is reported. Repositories verified live December 18, 2026: github.com/calvinjohnssr/bible and github.com/calvinjohnssr/bible-chatgpt-research (public), bible-ai-collaboration (private). This site is served from both Cloudflare Pages and GitHub Pages (calvinjohnssr.github.io/bible), each verified live December 18, 2026.</p>
+</footer>
+<!-- END shared:footer -->
+<script src="search.js"></script>
+</body>
+</html>

@@ -417,3 +417,13 @@ nav.crumbs .csep{color:var(--faint);padding:0 .15rem}
   .diagram.wide{overflow-x:auto}
   .diagram.wide svg{min-width:640px}
 }
+
+/* D-20 search surface (Cross-Walk 024) */
+.searchbox{margin:1rem 0 1.5rem}
+.searchbox label{font-weight:bold;display:block;margin-bottom:.35rem}
+.searchbox label.search-toggle{font-weight:normal;margin-top:.5rem}
+.searchbox input[type="search"]{font:inherit;padding:.45rem .6rem;min-width:min(26rem,80%);background:var(--paper,#fdf8ea);border:1px solid #8a6d3b;color:inherit}
+.searchbox button{font:inherit;padding:.45rem .9rem;background:#8a6d3b;color:#fdf8ea;border:1px solid #8a6d3b;cursor:pointer}
+.searchbox input[type="search"]:focus,.searchbox button:focus{outline:3px solid #b8860b;outline-offset:2px}
+#search-results{margin-top:1rem}
+#search-results li{margin-bottom:1rem}

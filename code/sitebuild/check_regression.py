@@ -62,6 +62,16 @@ built site tree, so a previously corrected condition cannot silently return:
      canonical security header. Delegates to
      tests/verify_publication_fixtures.py. Fixture execution against
      localhost — not live-host verification (check 8's province).
+ 14. SVG text-extraction integrity (Cross-Walk 022, CG-D15) — delegates
+     to tests/svg_text_check.py.
+ 15. Claim-accounting validator (Cross-Walk 023, CG-ACC-001) — delegates
+     to tests/claim_accounting_check.py.
+ 16. Search index and fixtures (Cross-Walk 024, D-20) — the index must
+     be current against ai/manifest.json (stale detection), and the
+     CG-D09 fixture sets must pass on both implementations of the
+     search logic (tests/search_fixtures.py for the Python builder,
+     tests/search_harness.js for site/search.js under Node — simulated
+     execution, not rendered-browser testing).
 
 Read-only property: every check in this suite only reads. A failed
 check blocks publication without touching the last verified version
@@ -194,7 +204,8 @@ def check_terminology():
 
 
 REQUIRED = ["index.html", "overview.html", "docs.html", "ai.html", "security.html",
-            "progress.html", "glossary.html", "investigations/ch-001.html", "theme.css",
+            "progress.html", "glossary.html", "search.html", "search.js",
+            "search-index.json", "investigations/ch-001.html", "theme.css",
             "data.json", "recent.json", "publication.json", "ai/manifest.json", "ai/QUEUE.md",
             "ai/reference/claim-register.md", "ai/reference/corrections-register.md",
             "ai/reference/adversarial-challenge-register.md"]
@@ -395,6 +406,39 @@ def check_claim_accounting():
         report(name, "FAIL", f"claim accounting exit {proc.returncode}: {summary}")
 
 
+def check_search():
+    name = "16. Search index + fixtures — D-20 (build_search_index.py --check; tests/search_fixtures.py; tests/search_harness.js)"
+    problems = []
+    proc = subprocess.run(
+        [sys.executable, os.path.join(HERE, "build_search_index.py"), "--check"],
+        capture_output=True, text=True)
+    if proc.returncode != 0:
+        problems.append("index stale: " + (proc.stdout.strip().splitlines() or [""])[0])
+    proc = subprocess.run(
+        [sys.executable, os.path.join(ROOT, "tests", "search_fixtures.py")],
+        capture_output=True, text=True)
+    if proc.returncode != 0:
+        tail = [l for l in proc.stdout.strip().splitlines() if "FAIL" in l]
+        problems.append("python fixtures: " + "; ".join(tail[:3]))
+    node = subprocess.run(["node", "--version"], capture_output=True, text=True)
+    if node.returncode != 0:
+        report(name, "SKIP" if not problems else "FAIL",
+               "node unavailable for the JS harness" +
+               ("; " + "; ".join(problems) if problems else ""))
+        return
+    proc = subprocess.run(
+        ["node", os.path.join(ROOT, "tests", "search_harness.js")],
+        capture_output=True, text=True)
+    if proc.returncode != 0:
+        tail = [l for l in proc.stdout.strip().splitlines() if "FAIL" in l]
+        problems.append("node harness: " + "; ".join(tail[:3]))
+    if problems:
+        report(name, "FAIL", "; ".join(problems))
+    else:
+        report(name, "PASS", "index current vs manifest; CG-D09 fixtures pass "
+                             "(python + node harness, simulated execution)")
+
+
 def main():
     print("D-23 PRE-PUBLISH REGRESSION CHECKS — mechanically testable subset")
     print("(semantic accuracy is not machine-checkable; it stays with cross-walk review)\n")
@@ -418,6 +462,7 @@ def main():
     check_verify_fixtures()
     check_svg_text()
     check_claim_accounting()
+    check_search()
     failed = [n for n, s in RESULTS if s == "FAIL"]
     print(f"\nSummary: {sum(1 for _, s in RESULTS if s == 'PASS')} PASS, "
           f"{len(failed)} FAIL, {sum(1 for _, s in RESULTS if s == 'SKIP')} SKIP")
