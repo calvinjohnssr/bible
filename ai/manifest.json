@@ -33,8 +33,8 @@
     },
     {
       "path": "QUEUE.md",
-      "bytes": 117146,
-      "sha256": "448ed9e8790289d25616dc6e469de9277b55172de3d9bfcfa84e1b2233289ca4"
+      "bytes": 117362,
+      "sha256": "15603db16edcee7859c4e8c75d401f7ed9626366663f4e88c43960df82dd4d0f"
     },
     {
       "path": "README.md",
@@ -78,8 +78,8 @@
     },
     {
       "path": "studies/008-erasmus-johannine-comma.md",
-      "bytes": 19174,
-      "sha256": "e50b3e29cc58a017fa7eec70e2a08eea63d6c0582d93dcc30afb9f0a1f8b9f56"
+      "bytes": 19981,
+      "sha256": "aa9e0ebf9cae2c26d8d38dd2da5d0a2386c0dd82c3fc3f48a07d8b83fe51d8ad"
     },
     {
       "path": "studies/009-ending-of-mark.md",
@@ -143,13 +143,13 @@
     },
     {
       "path": "reference/approvals-record.md",
-      "bytes": 25573,
-      "sha256": "f4e799200e49df557354cdd30aba5d1ecb0cc25821ce07920c81368720f8dfa5"
+      "bytes": 26543,
+      "sha256": "de9e241f60a477b9b14a882ded235e227b2d407eb786ad801276bc336581e7f6"
     },
     {
       "path": "reference/claim-register.md",
-      "bytes": 53654,
-      "sha256": "b9c9344f08a47def95cee92dc555375512b7aef77e35b390a475566f9cc13739"
+      "bytes": 55491,
+      "sha256": "c41c824fd67619dc4ddeb457efcddbe06d9ccc79738077f23e9be52f921e1dab"
     },
     {
       "path": "reference/claude-research-ideas-001.md",
@@ -158,8 +158,8 @@
     },
     {
       "path": "reference/corrections-register.md",
-      "bytes": 29071,
-      "sha256": "dd35d174ee27e720da6552607bb302f0a4dfda2bcebd8e77a7370f6a68f0afd5"
+      "bytes": 33023,
+      "sha256": "6679ac7a6f9d80ad31cf23b0c14ea6133cd5ced8e23d0f6b41755f153afb1a34"
     },
     {
       "path": "reference/crosswalk-001-chatgpt-worker-infrastructure.md",
@@ -183,8 +183,8 @@
     },
     {
       "path": "reference/design-change-register.md",
-      "bytes": 94782,
-      "sha256": "20426d17efd25a512fa7f7e47445c88bc5306565388c1d7feebcc919ecaf6b66"
+      "bytes": 95316,
+      "sha256": "dbcc386e5c243ccbff97c81cf8d1979912120578f6a51834b7144f0a948a4984"
     },
     {
       "path": "reference/eng-r3-04-investigation.md",
@@ -228,8 +228,8 @@
     },
     {
       "path": "reference/publication-verification-log.md",
-      "bytes": 40276,
-      "sha256": "edefd5a7faa5d5d64b3d6fb94476bd5e8a8b3b5995cf5644055f7d81a17b04d1"
+      "bytes": 42868,
+      "sha256": "47151ac7164e832c1e908cba05511e8a447b81ca6fa45b03154bc2ccea069202"
     },
     {
       "path": "reference/sinaiticus-1john5-inspection.md",
@@ -303,8 +303,8 @@
     },
     {
       "path": "reference/verification-activity-log.md",
-      "bytes": 17996,
-      "sha256": "116accb4e7645ef0fb439f8d5b99ade885313129231f6f13990ca9838b68c466"
+      "bytes": 19282,
+      "sha256": "b47c28ff73e0c708ed3704f8e8f6d555f6e9a3fbfd1efcd934f50dd489a0442f"
     },
     {
       "path": "reference/claim-accounting/README.md",
@@ -748,8 +748,8 @@
     },
     {
       "path": "cross-walks/028-round-4-phase-2-build.md",
-      "bytes": 13249,
-      "sha256": "16978444eb3d937c265da4e3e742c79e3afb28b616bfff689606d3806fbce211"
+      "bytes": 15612,
+      "sha256": "66b2c7276493259cfd72a43a92ea6e6df0d5a948a309b4108c189f88d51c9476"
     },
     {
       "path": "evidence-images/README.md",

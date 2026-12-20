@@ -117,5 +117,12 @@
   "timestamp": "2026-12-19T21:25:00-06:00",
   "summary": "The site is rebuilt around reading. One slim header with a slide-in catalogue sidebar (works with JavaScript disabled) replaces the two stacked navigation systems that buried the content on a phone — TEST-D56 against the previous generation is recorded FAIL on Calvin's own device inspection, and this build is the correction. Every published study (001–013) is now a readable article page with a plain-terms opening, verdict tables intact, and machine-checked claim fidelity (175 claim/verdict pairs match the governing record exactly); the three manuscript evidence images are embedded where they are evidence, with captions stating what each does and does not show; four new diagrams (how a claim gets graded; how the Comma reached print; the Book of Giants narrative sequence with the Manichaean material in its own lane; the sixteen canon lists in order) are drawn from the filed records with text equivalents. The build's fidelity check also caught a real defect in the record itself — Study 008's printed tally line contradicts its own rows — filed as corrections Candidate C-3 for Calvin's decision; no verdict or tally was changed. All checks in this build are verification class A; the rendered re-tests (TEST-D56/D58, the sidebar battery, the viewport matrix) are handed to ChatGPT's CG-GR-01A execution, and Calvin's device findings remain authoritative.",
   "link": "ai/cross-walks/028-round-4-phase-2-build.md"
+ },
+ {
+  "kind": "Correction",
+  "title": "CORR-007 — Study 008's tally line corrected to its own rows (Candidate C-3, approved by Calvin)",
+  "timestamp": "2026-12-19T21:29:00-06:00",
+  "summary": "The article-fidelity check built in Cross-Walk 028 caught Study 008's printed tally line (7 hold up / 3 partly / 6 don't / 2 can't) disagreeing with its own eighteen graded rows (6 / 3 / 7 / 2). Calvin approved the correction (APR-016); the tally line now matches the rows, the original line is preserved verbatim in an erratum note inside the study, and the headline totals are recomputed from the rows: 165 printed claims now grade 55 / 39 / 57 / 14, and the corrected unique total of 157 grades 54 / 37 / 55 / 11 — exactly one claim moving from holds-up to doesn't-hold in each total. No verdict changed.",
+  "link": "ai/reference/corrections-register.md"
  }
 ]

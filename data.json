@@ -15,8 +15,8 @@
       "claims": 157,
       "tally": {
         "cant_verify": 11,
-        "doesnt_hold": 54,
-        "holds_up": 55,
+        "doesnt_hold": 55,
+        "holds_up": 54,
         "partly_holds": 37
       }
     },
@@ -24,8 +24,8 @@
       "claims": 165,
       "tally": {
         "cant_verify": 14,
-        "doesnt_hold": 56,
-        "holds_up": 56,
+        "doesnt_hold": 57,
+        "holds_up": 55,
         "partly_holds": 39
       }
     }
@@ -129,8 +129,8 @@
       "set": "S008",
       "tally": {
         "cant_verify": 2,
-        "doesnt_hold": 6,
-        "holds_up": 7,
+        "doesnt_hold": 7,
+        "holds_up": 6,
         "partly_holds": 3
       },
       "title": "Erasmus and the Johannine Comma dossier (E-01–E-18; MP-06 grading — approved Dec 19, 2026)"
@@ -277,14 +277,18 @@
     {
       "id": "CORR-006",
       "title": "Claim register §7.1–§7.4 re-scoped; counting-unit mapping built for Studies 001–004 (CORR-006)"
+    },
+    {
+      "id": "CORR-007",
+      "title": "Study 008's printed tally line corrected to its own claim rows (CORR-007)"
     }
   ],
   "generated": {
     "by": "site/code/sitebuild/build_data_json.py",
-    "generated_utc": "2026-12-20T01:30:28Z",
+    "generated_utc": "2026-12-20T03:33:33Z",
     "sources": {
-      "reference/claim-register.md": "b9c9344f08a47def95cee92dc555375512b7aef77e35b390a475566f9cc13739",
-      "reference/corrections-register.md": "f167a81ea686e310baa90eed64a59d9df3a9519c934cb63fd69f0fa248fdded2",
+      "reference/claim-register.md": "c41c824fd67619dc4ddeb457efcddbe06d9ccc79738077f23e9be52f921e1dab",
+      "reference/corrections-register.md": "6679ac7a6f9d80ad31cf23b0c14ea6133cd5ced8e23d0f6b41755f153afb1a34",
       "site/code/sitebuild/data_snapshot.json": "44742c379ed6bec0d262fa4c434c041eee8c7be7b310c930b4ee6b1d3a4b1cfa"
     }
   },

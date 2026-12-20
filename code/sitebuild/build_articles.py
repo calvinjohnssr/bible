@@ -270,7 +270,7 @@ STUDIES = [
       ]),
     S("008", "008-erasmus-johannine-comma",
       "Erasmus and the Johannine Comma, 1516–1535", "Study 008",
-      (7, 3, 6, 2),
+      (6, 3, 7, 2),  # CORR-007 (CW028): corrected to the study's rows
       plain="The Johannine Comma — “there are three that bear witness in "
             "heaven, the Father, the Word, and the Holy Spirit” (1 John "
             "5:7) — is missing from the earliest Greek manuscripts, "

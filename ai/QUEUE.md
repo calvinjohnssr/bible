@@ -463,3 +463,4 @@ Calvin's Special Research Directive of Dec 19, 2026: locate, examine, reconstruc
 - **TEST-D56 FAIL (class D) recorded against the Entry 12 generation** (V-17); CG-GR-01 status change filed (claims, not verified capability; withdrawn pending CG-GR-01A). Re-runs owed by ChatGPT against the Entry 13 generation via BP-MSG-20261219-032 (incl. TEST-SIDEBAR-01…10 + the §9 viewport matrix + §10 tasks).
 - **Proposals registered, not built:** CG-D69–D85, CG-D89–D92 (design register Cycle 18, five-group frame). D-21 passage explorer remains Round 4's open half; D-24 remainder + D-31 remain unbuilt with reasons.
 - **Study 014 integration** is the next scholarly round (CW027 corrections file applies); its article page follows once published.
+- **C-3 RESOLVED (Dec 19, 2026):** Calvin approved (APR-016); applied as CORR-007 in the CW028 round. Study 008 tally → 6/3/7/2; printed total 55/39/57/14 (165); unique total 54/37/55/11 (157). No verdict changed.

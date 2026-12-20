@@ -61,3 +61,16 @@ Full suite on the published tree: **22 PASS / 0 FAIL / 1 SKIP** (check 8 is the 
 ## 8. Publication
 
 Published as publication-verification **Entry 13** (ENG-03 log): both hosts PASS, full check, on the generation whose manifest SHA-256 and commit are carried in BP-MSG-20261219-032's generation pack. Per the self-reference rule (ENG-R3-03), Entry 13 examines the generation that precedes the log's own republication; the log-sync generation that carries Entry 13 (and this cross-walk's final form) is verified by the next entry.
+
+## 9. Addendum (Dec 19, 2026, 21:29 CST) — Candidate C-3 approved and applied as CORR-007
+
+Calvin approved the C-3 correction (APR-016, Dec 19, 2026, ~21:29 CST). It is applied in this same round, riding the publication generation that follows Entry 13:
+
+- **Study 008's tally line is corrected to its rows** — 18 claims: **6 hold up / 3 partly hold / 7 don't hold / 2 can't verify** (new-claims subset E-01–E-15: 6/2/6/1) — with the original line preserved verbatim in a dated erratum note inside the study. **No verdict changed.**
+- **Headline totals recomputed from the studies' rows** (all thirteen sets, from the governing sources named in §3): **printed total 165 claims — 56/39/56/14 → 55/39/57/14; corrected unique total 157 claims — 55/37/54/11 → 54/37/55/11.** The delta is exactly one claim from holds-up to doesn't-hold in each total, wholly accounted for by Study 008's line. The Cross-Walk 026 totals had inherited the tally-line figures through claim register §1 and data.json; §1 and data.json are corrected, the register carries a CORR-007 note plus a dated addendum on the CW026 update, and the supersession note's Studies 008–010 new-claims figure is corrected (24/9/12/3 → 23/9/13/3).
+- **The fidelity check's standing-discrepancy record is converted** to a resolved-correction record citing CORR-007: check 23 now asserts Study 008's rows and data.json both stand at 6/3/7/2 and fails if either side moves again.
+- Full record: corrections register Entry 7 (CORR-007); approval: APR-016.
+
+## 10. Addendum (Dec 19, 2026, ~21:41 CST) — TEST-D56 re-run on the Entry 13 generation: PASS (class D, homepage scope)
+
+Calvin re-inspected the live homepage on his iPhone (screenshot, Dec 19, 2026, ~21:41 CST): the slim topbar with its single Menu button, the plain-English one-liner immediately below it in full, the Book of Giants card (OPEN) readable, and the Study 013 card (FILED) beginning on the same first screen. **TEST-D56 re-run = PASS**, evidence class D, scoped to homepage first-screen visibility — the exact point the Entry 12 generation failed (V-17). Recorded as verification-activity log V-18. Scope limits stand as filed: drawer behaviour, article pages, TEST-D58, TEST-SIDEBAR-01…10 and the rest of the §9/§10 battery remain open for CG-GR-01A execution; no other test is upgraded on this evidence.

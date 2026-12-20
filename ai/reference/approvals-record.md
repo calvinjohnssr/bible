@@ -126,3 +126,11 @@
 - **Comms-through-protocol requirement (§12 of the directive):** substantive inter-agent exchange goes through the hash-sealed comms protocol; relayed text is a fallback, not the channel of record.
 - **Free-resources rule restated:** no new credentials, permissions, expenditures, or unreviewed code without Calvin's explicit approval (Master Plan §6 discipline stands).
 - **Source:** Calvin's written directive and sidebar addendum, this project's chat, Dec 19, 2026, 20:56 CST. Recorded in Cross-Walk 028 and carried to ChatGPT in BP-MSG-20261219-032.
+
+---
+
+## APR-016 — Candidate C-3 correction approved: Study 008's tally line corrected to its rows (Dec 19, 2026, ~21:29 CST)
+
+- **Decision:** Calvin **approves the C-3 correction for Study 008** — given in this project's chat Dec 19, 2026, ~21:29 CST by options-widget tap and his explicit message "Approve the C-3 correction for Study 008."
+- **Scope:** correct Study 008's printed tally line to match its own eighteen graded rows (6/3/7/2; new-claims subset E-01–E-15 = 6/2/6/1), preserving the original line verbatim in a dated erratum note; update every dependent surface (claim register §1, data.json, and the pages/charts fed by them); recompute the headline totals from the rows and report the delta. **No verdict changes.** Executed as CORR-007 (corrections register Entry 7) in Cross-Walk 028.
+- **Source:** Calvin's instruction in this project's chat, Dec 19, 2026, ~21:29 CST. Recorded in Cross-Walk 028 and carried to ChatGPT in BP-MSG-20261219-032.
