@@ -288,6 +288,8 @@ Tally 2/4/4/1 — reconciles with §1. (Local IDs are the study's §6 scorecard 
 
 Headline tally 2/1/3/0 — reconciles with §1. (R21-C2 is recorded in the positive form graded at §5.2; the negative framing in some summaries is the same proposition and is not double-counted.)
 
+*Candidate flag (December 20, 2026, Cross-Walk 031; corrections register Candidate C-4).* The R21-C4 row above does **not** follow the positive-form convention just stated: it prints the inverse proposition ("The Longer Ending of Mark is original to Mark's Gospel", D) with the alias "restated as S009-M13", where the governing §5.4 headline is the positive proposition graded H and restated as **S009-M01**, and M13 restates R21-C4-SUB. R21-C5's alias likewise collapses P01/P17/P18 across the headline and its two subordinate rows. The defect — identified by ChatGPT's independent audit (BP-MSG-20261220-046, finding CG-CORR007-F2) and confirmed by Muse against Reference 2.1 §5.4–§5.5 and Studies 009–010 — is fully specified, with quantified tally impact (this set 2/1/3/0 → 3/1/2/0; reference-base headline 12/12/15/1 → 13/12/14/1; counts unchanged; no verdict affected), as **Candidate C-4** in the corrections register. The rows and tallies above stand as printed until Calvin approves the candidate; the §1/§6.2 [R]-flag census is unaffected and was verified at Cross-Walk 031.
+
 ### 7.9 Reference 2.2 — Canon Formation (15 rows: 15 count; two carry alias links)
 
 | ID | § | Claim (one line) | Verdict | Eligibility |

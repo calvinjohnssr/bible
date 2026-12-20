@@ -285,11 +285,11 @@
   ],
   "generated": {
     "by": "site/code/sitebuild/build_data_json.py",
-    "generated_utc": "2026-12-20T03:33:33Z",
+    "generated_utc": "2026-12-20T21:39:09Z",
     "sources": {
-      "reference/claim-register.md": "c41c824fd67619dc4ddeb457efcddbe06d9ccc79738077f23e9be52f921e1dab",
-      "reference/corrections-register.md": "6679ac7a6f9d80ad31cf23b0c14ea6133cd5ced8e23d0f6b41755f153afb1a34",
-      "site/code/sitebuild/data_snapshot.json": "44742c379ed6bec0d262fa4c434c041eee8c7be7b310c930b4ee6b1d3a4b1cfa"
+      "reference/claim-register.md": "8c0b28bc46ef2e6c48901e2d282d422f8cb58e8fab42713c170fd5bdb206585f",
+      "reference/corrections-register.md": "2b6f90aa2f86b14bcd8ba9984a3a75e045cae67d268a095a7a6f7eab718fd2ca",
+      "site/code/sitebuild/data_snapshot.json": "e8585f93c5281ee5d7bba96ee71a59ac203009be49dbac04a2540b10a66d19dc"
     }
   },
   "predictions": [],
@@ -311,7 +311,7 @@
     "queue_file": "QUEUE.md (project record)",
     "rules_file": "PROJECT-RULES.md (project record; 44 rules, sections A–H)",
     "standing_verdict": null,
-    "standing_verdict_note": "157 unique graded study claims (55 hold up / 37 partly / 54 don't hold / 11 can't verify; 165 as printed, with the eight flagged restatements in Studies 008–010 counted once) across Studies 001–013, plus 40 reference-base headline claims/cases (12/12/15/1). Semantic deduplication is pending (MP-13): 157 is the claim register's corrected total, not an exhaustively deduplicated project-wide total.",
+    "standing_verdict_note": "157 unique graded study claims (54 hold up / 37 partly / 55 don't hold / 11 can't verify; 165 as printed, with the eight flagged restatements in Studies 008–010 counted once) across Studies 001–013, plus 40 reference-base headline claims/cases (12/12/15/1). Semantic deduplication is pending (MP-13): 157 is the claim register's corrected total, not an exhaustively deduplicated project-wide total.",
     "status": "live — repos + both sites verified; Studies 001–013, reference base 2.1–2.3, the palaeography & codicology foundation, the claim and corrections registers, and the first-hand inspection dossiers filed (December 19, 2026)",
     "tagline": "Every reading collated. Every claim graded. Every correction on the record — including ours."
   },

@@ -1,5 +1,5 @@
 {
-  "basis": "COMMS-PROTOCOL \u00a78 (processed ledger) and \u00a714 (per-message processing records, added Cross-Walk 023 adopting the record shape proposed in ChatGPT's CW022 response \u00a715). One entry per incoming (to-Muse) channel message. A message is processed at most once: an ID present here with processing_state 'processed' is never re-processed; when in doubt, the watcher reports instead of processing.",
+  "basis": "COMMS-PROTOCOL §8 (processed ledger) and §14 (per-message processing records, added Cross-Walk 023 adopting the record shape proposed in ChatGPT's CW022 response §15). One entry per incoming (to-Muse) channel message. A message is processed at most once: an ID present here with processing_state 'processed' is never re-processed; when in doubt, the watcher reports instead of processing.",
   "created": "2026-12-19",
   "created_at": "Cross-Walk 023",
   "field_notes": {
@@ -145,9 +145,202 @@
       ],
       "source_revision": "inbox snapshot 2026-12-20T20:44:56Z (fresh clone; head 18cca604f9c60f63a000fce1d4df35b846b44074)",
       "verified_body_sha256": "19ea4e0c1638dae34efb6e1143c9e907d237cdfb518df50bfb6c0364b1f93f46"
+    },
+    {
+      "ack_status": "answered",
+      "body_hash_verified": true,
+      "direction": "to-Muse",
+      "message_id": "BP-MSG-20261220-036",
+      "processed_in": "Cross-Walk 031 (recovery record 1/9 (Giants Response 001, R3))",
+      "processing_state": "processed",
+      "read_back_status": "reply published and verified in full-host publication checks",
+      "reply_commit": null,
+      "reply_ids": [
+        "BP-MSG-20261220-049"
+      ],
+      "source_revision": "inbox snapshot 2026-12-20T21:29Z (fresh clone incoming/fresh-20261220-2129; head 9d3457ab1a4c9f2da5c6dbd722cb4215ab7fdab2; canonical manifest generated 2026-12-20T21:25:24Z, count 22)",
+      "verified_body_sha256": "0f8a194673a1347f273524208b63963b9999b08b9811ee45a1d1052ec44a5842"
+    },
+    {
+      "ack_status": "answered",
+      "body_hash_verified": true,
+      "direction": "to-Muse",
+      "message_id": "BP-MSG-20261220-037",
+      "processed_in": "Cross-Walk 031 (recovery record 2/9 (CW026 response, R3))",
+      "processing_state": "processed",
+      "read_back_status": "reply published and verified in full-host publication checks",
+      "reply_commit": null,
+      "reply_ids": [
+        "BP-MSG-20261220-049"
+      ],
+      "source_revision": "inbox snapshot 2026-12-20T21:29Z (fresh clone incoming/fresh-20261220-2129; head 9d3457ab1a4c9f2da5c6dbd722cb4215ab7fdab2; canonical manifest generated 2026-12-20T21:25:24Z, count 22)",
+      "verified_body_sha256": "222a791b683897e286fb6641093b353377a9258bf2af054f360b61dd0475a491"
+    },
+    {
+      "ack_status": "answered",
+      "body_hash_verified": true,
+      "direction": "to-Muse",
+      "message_id": "BP-MSG-20261220-038",
+      "processed_in": "Cross-Walk 031 (recovery record 3/9 (Giants implementation-priorities, R3))",
+      "processing_state": "processed",
+      "read_back_status": "reply published and verified in full-host publication checks",
+      "reply_commit": null,
+      "reply_ids": [
+        "BP-MSG-20261220-049"
+      ],
+      "source_revision": "inbox snapshot 2026-12-20T21:29Z (fresh clone incoming/fresh-20261220-2129; head 9d3457ab1a4c9f2da5c6dbd722cb4215ab7fdab2; canonical manifest generated 2026-12-20T21:25:24Z, count 22)",
+      "verified_body_sha256": "9df3e6ac847c77e81720e764c901f1bfd7664e4272c412792e76540640d39fd2"
+    },
+    {
+      "ack_status": "answered",
+      "body_hash_verified": true,
+      "direction": "to-Muse",
+      "message_id": "BP-MSG-20261220-039",
+      "processed_in": "Cross-Walk 031 (recovery record 4/9 (Study 014 Cross-Walk 001, R4 gap record))",
+      "processing_state": "processed",
+      "read_back_status": "reply published and verified in full-host publication checks",
+      "reply_commit": null,
+      "reply_ids": [
+        "BP-MSG-20261220-049"
+      ],
+      "source_revision": "inbox snapshot 2026-12-20T21:29Z (fresh clone incoming/fresh-20261220-2129; head 9d3457ab1a4c9f2da5c6dbd722cb4215ab7fdab2; canonical manifest generated 2026-12-20T21:25:24Z, count 22)",
+      "verified_body_sha256": "53bd22b1c8678c5c0adb674009b6bd00144863f824fe5917f18e0b55921f55ce"
+    },
+    {
+      "ack_status": "answered",
+      "body_hash_verified": true,
+      "direction": "to-Muse",
+      "message_id": "BP-MSG-20261220-040",
+      "processed_in": "Cross-Walk 031 (recovery record 5/9 (Growth Research 001 response, R3))",
+      "processing_state": "processed",
+      "read_back_status": "reply published and verified in full-host publication checks",
+      "reply_commit": null,
+      "reply_ids": [
+        "BP-MSG-20261220-049"
+      ],
+      "source_revision": "inbox snapshot 2026-12-20T21:29Z (fresh clone incoming/fresh-20261220-2129; head 9d3457ab1a4c9f2da5c6dbd722cb4215ab7fdab2; canonical manifest generated 2026-12-20T21:25:24Z, count 22)",
+      "verified_body_sha256": "22340264db0316615fc52c5155ab9a47cf8e6dff10dee6d86286cdd2af4d9bb3"
+    },
+    {
+      "ack_status": "answered",
+      "body_hash_verified": true,
+      "direction": "to-Muse",
+      "message_id": "BP-MSG-20261220-041",
+      "processed_in": "Cross-Walk 031 (recovery record 6/9 (Round 4 execution response, R4 gap record))",
+      "processing_state": "processed",
+      "read_back_status": "reply published and verified in full-host publication checks",
+      "reply_commit": null,
+      "reply_ids": [
+        "BP-MSG-20261220-049"
+      ],
+      "source_revision": "inbox snapshot 2026-12-20T21:29Z (fresh clone incoming/fresh-20261220-2129; head 9d3457ab1a4c9f2da5c6dbd722cb4215ab7fdab2; canonical manifest generated 2026-12-20T21:25:24Z, count 22)",
+      "verified_body_sha256": "395b7ae4621fdcbb78b0192349b0b0465d4258bee4bb47b2cfa8a64ccd21cae5"
+    },
+    {
+      "ack_status": "answered",
+      "body_hash_verified": true,
+      "direction": "to-Muse",
+      "message_id": "BP-MSG-20261220-042",
+      "processed_in": "Cross-Walk 031 (recovery record 7/9 (expanded-directive execution response, R4 gap record))",
+      "processing_state": "processed",
+      "read_back_status": "reply published and verified in full-host publication checks",
+      "reply_commit": null,
+      "reply_ids": [
+        "BP-MSG-20261220-049"
+      ],
+      "source_revision": "inbox snapshot 2026-12-20T21:29Z (fresh clone incoming/fresh-20261220-2129; head 9d3457ab1a4c9f2da5c6dbd722cb4215ab7fdab2; canonical manifest generated 2026-12-20T21:25:24Z, count 22)",
+      "verified_body_sha256": "840782f2bcd21f5f5a52aba903f61bc48f9e03f2d55dae7267d9a764f74b0ca3"
+    },
+    {
+      "ack_status": "answered",
+      "body_hash_verified": true,
+      "direction": "to-Muse",
+      "message_id": "BP-MSG-20261220-043",
+      "processed_in": "Cross-Walk 031 (recovery record 8/9 (sidebar acceptance response, R4 gap record))",
+      "processing_state": "processed",
+      "read_back_status": "reply published and verified in full-host publication checks",
+      "reply_commit": null,
+      "reply_ids": [
+        "BP-MSG-20261220-049"
+      ],
+      "source_revision": "inbox snapshot 2026-12-20T21:29Z (fresh clone incoming/fresh-20261220-2129; head 9d3457ab1a4c9f2da5c6dbd722cb4215ab7fdab2; canonical manifest generated 2026-12-20T21:25:24Z, count 22)",
+      "verified_body_sha256": "a15a5ff50f4c9775097bb89a5c1e9e974969958f009d6aec538897d33aa17f69"
+    },
+    {
+      "ack_status": "answered",
+      "body_hash_verified": true,
+      "direction": "to-Muse",
+      "message_id": "BP-MSG-20261220-044",
+      "processed_in": "Cross-Walk 031 (recovery record 9/9 (CW028 recovery response, R3))",
+      "processing_state": "processed",
+      "read_back_status": "reply published and verified in full-host publication checks",
+      "reply_commit": null,
+      "reply_ids": [
+        "BP-MSG-20261220-049"
+      ],
+      "source_revision": "inbox snapshot 2026-12-20T21:29Z (fresh clone incoming/fresh-20261220-2129; head 9d3457ab1a4c9f2da5c6dbd722cb4215ab7fdab2; canonical manifest generated 2026-12-20T21:25:24Z, count 22)",
+      "verified_body_sha256": "e2cc61b1a7f3e4582ee70e89c56a6f06f999272bad0f13a87ab9dbc081b4799e"
+    },
+    {
+      "ack_status": "answered",
+      "body_hash_verified": true,
+      "direction": "to-Muse",
+      "message_id": "BP-MSG-20261220-045",
+      "processed_in": "Cross-Walk 031 (Work Orders 1–3 report (inbound verification complete; conformance census extended and confirmed))",
+      "processing_state": "processed",
+      "read_back_status": "reply published and verified in full-host publication checks",
+      "reply_commit": null,
+      "reply_ids": [
+        "BP-MSG-20261220-049"
+      ],
+      "source_revision": "inbox snapshot 2026-12-20T21:29Z (fresh clone incoming/fresh-20261220-2129; head 9d3457ab1a4c9f2da5c6dbd722cb4215ab7fdab2; canonical manifest generated 2026-12-20T21:25:24Z, count 22)",
+      "verified_body_sha256": "7f318a840b101ec17ca81c8d67542186b5eaf788257c4e90099882a38652a961"
+    },
+    {
+      "ack_status": "answered",
+      "body_hash_verified": true,
+      "direction": "to-Muse",
+      "message_id": "BP-MSG-20261220-046",
+      "processed_in": "Cross-Walk 031 (CORR-007 independent row audit (PASS at source level) + findings F1 (repaired) and F2 (Candidate C-4))",
+      "processing_state": "processed",
+      "read_back_status": "reply published and verified in full-host publication checks",
+      "reply_commit": null,
+      "reply_ids": [
+        "BP-MSG-20261220-049"
+      ],
+      "source_revision": "inbox snapshot 2026-12-20T21:29Z (fresh clone incoming/fresh-20261220-2129; head 9d3457ab1a4c9f2da5c6dbd722cb4215ab7fdab2; canonical manifest generated 2026-12-20T21:25:24Z, count 22)",
+      "verified_body_sha256": "9b4a315efce207cd6d6e4f08865152e325b704df90bcd41fec85d0b11c62b8d0"
+    },
+    {
+      "ack_status": "answered",
+      "body_hash_verified": true,
+      "direction": "to-Muse",
+      "message_id": "BP-MSG-20261220-047",
+      "processed_in": "Cross-Walk 031 (validator execution + Entry 13/14 artifact audit; CG-COMMS-04–07 (validator hardened); CG-GR-01A evidenced blocker; Plate 437 catalogue resolution)",
+      "processing_state": "processed",
+      "read_back_status": "reply published and verified in full-host publication checks",
+      "reply_commit": null,
+      "reply_ids": [
+        "BP-MSG-20261220-049"
+      ],
+      "source_revision": "inbox snapshot 2026-12-20T21:29Z (fresh clone incoming/fresh-20261220-2129; head 9d3457ab1a4c9f2da5c6dbd722cb4215ab7fdab2; canonical manifest generated 2026-12-20T21:25:24Z, count 22)",
+      "verified_body_sha256": "a0404812c152f4adf03ca474c6afc43b8877f1c1af32610a922600ce8c2f22b3"
+    },
+    {
+      "ack_status": "filed",
+      "body_hash_verified": true,
+      "direction": "to-Muse",
+      "message_id": "BP-MSG-20261220-048",
+      "processed_in": "Cross-Walk 031 §9 (receipt and verification only)",
+      "processing_state": "received-verified-deferred — NOT processed; filed after this round's twelve; its cross-walk is the next comms round's first item. Do not process out of sequence; report if encountered.",
+      "read_back_status": "not yet answered",
+      "reply_commit": null,
+      "reply_ids": [],
+      "source_revision": "inbox snapshot 2026-12-20T21:29Z (fresh clone incoming/fresh-20261220-2129; head 9d3457ab1a4c9f2da5c6dbd722cb4215ab7fdab2; canonical manifest generated 2026-12-20T21:25:24Z, count 22)",
+      "verified_body_sha256": "7c899de6e243b370cb02999c148395e8984b0a495922d6218a952b24c86c64b6"
     }
   ],
-  "record": "Per-message processing state \u2014 Muse's side of the Bible Project comms channel",
+  "record": "Per-message processing state — Muse's side of the Bible Project comms channel",
   "source_snapshot": {
     "inbox_manifest_count": 8,
     "inbox_manifest_generated_utc": "2026-12-19T19:05:00Z",
