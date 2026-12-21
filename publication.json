@@ -9,10 +9,10 @@
   "source_revision": {
     "kind": "ai-library manifest digest (SHA-256 of ai/manifest.json; a consistency fingerprint, not authentication \u2014 Audit 001 \u00a78.2)",
     "manifest_file": "ai/manifest.json",
-    "manifest_sha256": "57d2b6dc0e868e6a912b1025328b6c6121260cd57dba825a3d49fa27de60920f",
-    "manifest_file_count": 178
+    "manifest_sha256": "7323cb09edb82e222cd35450684d072ef12f8056d09de729b35284bfefb72a44",
+    "manifest_file_count": 179
   },
-  "publication_built_utc": "2026-12-21T02:22:12Z",
+  "publication_built_utc": "2026-12-21T22:16:10Z",
   "deployment_verified_utc": null,
   "deployment_verification_note": "Recorded by the publishing pass at publication (Rule 38; check_regression check 8 live variant). Not a build-time value; never stamped by this script."
 }

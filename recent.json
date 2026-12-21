@@ -166,5 +166,12 @@
   "timestamp": "2026-12-20T20:15:00-06:00",
   "summary": "Round 5 of the design sprint (evidence presentation), built on Calvin's approval: three D-17 evidence pages — Codex Sinaiticus at 1 John 5, Codex Vaticanus at 1 John 5 (p. 1441), and Codex Vaticanus at the end of Mark (p. 1303) — each presenting the manuscript image large and first, then the filed dossier in labelled layers (plain terms; primary text; translation; the witness; assessment; reconstruction — none involved, stated; interpretation; competing views; confidence and limits; corrections, with CORR-003's wording verbatim on the Mark page). Two D-21 passage explorers (1 John 5:6–10; Mark 16) gather the passage text, the witnesses examined at first hand, and the graded claims that bear on each passage — 18 (claim, verdict) pairs, machine-checked against the governing scorecards by new regression check 25. The drawer gains an Evidence section; Studies 008 and 009 link to their evidence and explorer pages and back; the homepage gains an evidence entry point below the hero, the verified front-door order undisturbed. All checks this round are verification class A (source/static); the rendered battery for the new pages remains open for Round 6 (CG-GR-01A/01B). No claim graded or changed.",
   "link": "ai/cross-walks/035-round-5-evidence-presentation.md"
+ },
+ {
+  "kind": "Site",
+  "title": "Homepage audit fixes — one h1, a skip link, a favicon, and a styled 404 (Cross-Walk 036)",
+  "timestamp": "2026-12-21T16:15:00-06:00",
+  "summary": "Four fixes from the Dec 21, 2026 homepage audit, approved by Calvin and applied at the generators so no rebuild can drop them. The homepage now has exactly one h1 — its masthead brand, wrapped by the site builder on that page only, the topbar's appearance unchanged. Every page opens with a skip-to-content link (first focusable element, hidden until keyboard focus) whose target is the page's main landmark. The homepage head carries a favicon — drawn by the metadata builder from the Parchment palette, the share image's identity at icon size — and a theme colour matching the parchment desk. A styled 404 page now stands at the site root with the full navigation, a plain statement that the page does not exist, and links home and to the Document Library; it is deliberately absent from the sitemap and the search index. A new regression check (26) guards all four. The audit's fifth item (structured data) was not approved and is not built. No claim graded or changed.",
+  "link": "ai/cross-walks/036-homepage-audit-fixes.md"
  }
 ]

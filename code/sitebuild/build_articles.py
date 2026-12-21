@@ -818,7 +818,7 @@ def build_article(study):
     parts.append("<body>")
     parts.append("<!-- BEGIN shared:nav -->\n<!-- END shared:nav -->")
     parts.append("<!-- BEGIN shared:crumbs -->\n<!-- END shared:crumbs -->")
-    parts.append('<main class="article-main">')
+    parts.append('<main class="article-main" id="content" tabindex="-1">')
     parts.append('<article class="study">')
     parts.append('<header class="art-head">')
     filed = "18 December 2026" if int(study["num"]) <= 7 \

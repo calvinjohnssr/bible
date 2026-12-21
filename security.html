@@ -30,6 +30,7 @@
 </head>
 <body>
 <!-- BEGIN shared:nav -->
+<a class="skip-link" href="#content">Skip to content</a>
 <input class="bp-menu-check" type="checkbox" id="bp-menu" aria-label="Full site menu — open or close the catalogue drawer">
 <header class="topbar"><div class="wrap">
 <a class="brand" href="index.html">The Bible Project</a>
@@ -139,7 +140,7 @@
 <!-- END shared:nav --><!-- BEGIN shared:crumbs -->
 <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Project home</a> <span class="csep">→</span> <span>Technical</span> <span class="csep">→</span> <span>Security & integrity</span></nav>
 <!-- END shared:crumbs -->
-<main>
+<main id="content" tabindex="-1">
 
 <h2>What this page is</h2>
 <p>This site is a research record before it is a website: graded claims, corrections, and manuscript dossiers that other work will cite. Its security goal is therefore narrow and specific — that what you read here is what the record actually says, that changes to it are visible, and that nothing private rides along with the public files. This page describes the machinery, its verification scope, and its known limitations. It publishes no credentials, no operational detail, and nothing a reader would need to take on trust that they cannot check.</p>
@@ -174,7 +175,7 @@
 <h2>Revisions</h2>
 <p><strong>One publication record.</strong> The structured data and every revision stamp displayed on this site are generated from a single record — <a href="publication.json">publication.json</a> — so a displayed stamp can never quietly drift from the data it describes. (The defect this replaced: a generation stamp hardcoded in this page's text, correct the day it was typed and wrong forever after.) The record distinguishes three times and never conflates them: when the research data was generated from the registers, what the source revision is, and when this publication was built. Deployment verification is a fourth time, recorded by the publishing pass at publication — it is not a build value and is never stamped at build.</p>
 <!--PUBLICATION-STAMP-->
-<p><strong>Research data generated:</strong> 2026-12-20T23:08:51Z — <code>data.json</code>'s own generation stamp, read from the file itself (claim register <code>07b4a8c7…</code>, corrections register <code>c49328a4…</code>; full values in <code>data.json</code> and <a href="publication.json">publication.json</a>). <strong>Source revision:</strong> the library manifest digest <code>57d2b6dc…</code> over 178 files (<code>ai/manifest.json</code>). <strong>Publication built:</strong> 2026-12-21T02:22:12Z. <strong>Deployment verification</strong> is recorded by the publishing pass at publication, not at build — the three times are never conflated. All four stand in one record: <a href="publication.json">publication.json</a>, generated from the same snapshot this page was stamped from.</p>
+<p><strong>Research data generated:</strong> 2026-12-20T23:08:51Z — <code>data.json</code>'s own generation stamp, read from the file itself (claim register <code>07b4a8c7…</code>, corrections register <code>c49328a4…</code>; full values in <code>data.json</code> and <a href="publication.json">publication.json</a>). <strong>Source revision:</strong> the library manifest digest <code>7323cb09…</code> over 179 files (<code>ai/manifest.json</code>). <strong>Publication built:</strong> 2026-12-21T22:16:10Z. <strong>Deployment verification</strong> is recorded by the publishing pass at publication, not at build — the three times are never conflated. All four stand in one record: <a href="publication.json">publication.json</a>, generated from the same snapshot this page was stamped from.</p>
 <!--/PUBLICATION-STAMP-->
 <p><strong>Publication practice.</strong> The site is republished as a whole after every finished task and verified on both hosts before the work is reported; the security state described here was filed as Cross-Walk 015 on December 19, 2026, with the publication record added at Cross-Walk 016, and the full audit it rests on is <a href="ai/reference/site-security-design-audit-001.md">Audit 001</a> in the library.</p>
 

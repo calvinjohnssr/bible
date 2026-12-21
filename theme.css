@@ -70,6 +70,26 @@ body{
 ::selection{background:rgba(160,125,44,.30);color:var(--ink)}
 :focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 
+/* ---------- skip link (Cross-Walk 036, homepage audit fix 2) ----------
+   The first focusable element on every page: visually hidden until it
+   receives keyboard focus, then a parchment chip fixed at the top-left
+   above the topbar, in the site's :focus-visible gold. Its target is
+   each page's <main id="content" tabindex="-1">. */
+.skip-link{
+  position:absolute;width:1px;height:1px;margin:-1px;padding:0;
+  overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);
+  white-space:nowrap;border:0;
+}
+.skip-link:focus-visible{
+  position:fixed;top:.6rem;left:.6rem;z-index:120;
+  width:auto;height:auto;margin:0;padding:.6rem 1rem;overflow:visible;
+  clip:auto;clip-path:none;white-space:normal;
+  background:var(--surface);color:var(--ink);
+  font-family:var(--mono);font-size:.78rem;font-weight:700;
+  text-transform:uppercase;letter-spacing:.1em;text-decoration:none;
+  border:1px solid var(--line);
+}
+
 /* ---------- header: ONE slim topbar + the catalogue drawer ----------
    Round 4 Phase 2 (design register Cycle 18; Calvin-directed mobile
    sidebar, Dec 19, 2026; CG-D86/D87/D88). The old masthead and the two
@@ -100,6 +120,10 @@ body{
   font-family:var(--serif);font-weight:700;font-size:1.14rem;
   color:var(--ink);text-decoration:none;padding:.55rem 0;white-space:nowrap;
 }
+/* Homepage only (Cross-Walk 036, audit fix 1): the brand is the page's
+   one <h1>. The wrapper is style-neutral — the anchor keeps the exact
+   .brand treatment, so the masthead's appearance does not change. */
+.topbar .brand-title{margin:0;padding:0;display:flex;align-items:center}
 .topbar .quick{display:flex;margin-left:auto}
 .topbar .quick a{
   font-family:var(--mono);font-size:.72rem;line-height:1.3;

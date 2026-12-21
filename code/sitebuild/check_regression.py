@@ -103,6 +103,18 @@ built site tree, so a previously corrected condition cannot silently return:
      schema conformance and body integrity reported separately.
      Delegates to tests/comms_validator_fixtures.py. Fixture execution
      against synthetic temp-dir envelopes — not a live-channel check.
+ 25. Evidence pages & passage explorers (Cross-Walk 035, Round 5) —
+     delegates to tests/evidence_pages_check.py.
+ 26. Homepage audit fixes (Cross-Walk 036) — the four Calvin-approved
+     fixes from the Dec 21, 2026 homepage audit hold at source level:
+     exactly one h1 on the homepage (the topbar brand), the skip link
+     first-focusable with its main target on every shell page, the
+     favicon link + theme-color in the homepage head, and the styled
+     404.html present and unlisted. Delegates to
+     tests/homepage_audit_check.py. Source-level (class A); the live
+     serving of the 404 and the favicon is the publishing pass's
+     verification, and the rendered focus behaviour belongs to the
+     CG-GR-01B battery.
 
 Read-only property: every check in this suite only reads. A failed
 check blocks publication without touching the last verified version
@@ -270,7 +282,10 @@ REQUIRED = ["index.html", "overview.html", "docs.html", "ai.html", "security.htm
             "evidence/vaticanus-1john5.html",
             "evidence/vaticanus-mark16.html",
             "evidence/1john5-explorer.html",
-            "evidence/mark16-explorer.html"]
+            "evidence/mark16-explorer.html",
+            # Homepage audit fixes (Cross-Walk 036): the styled error
+            # page and the build-generated browser icon.
+            "404.html", "favicon.png"]
 
 
 def check_pages():
@@ -798,6 +813,22 @@ def check_evidence_pages():
                f"evidence pages exit {proc.returncode}: {summary}")
 
 
+def check_homepage_audit():
+    name = ("26. Homepage audit fixes — Cross-Walk 036 "
+            "(tests/homepage_audit_check.py; class A)")
+    proc = subprocess.run(
+        [sys.executable,
+         os.path.join(ROOT, "tests", "homepage_audit_check.py")],
+        capture_output=True, text=True)
+    tail = proc.stdout.strip().splitlines()
+    summary = tail[-1] if tail else ""
+    if proc.returncode == 0:
+        report(name, "PASS", summary)
+    else:
+        report(name, "FAIL",
+               f"homepage audit exit {proc.returncode}: {summary}")
+
+
 def main():
     print("D-23 PRE-PUBLISH REGRESSION CHECKS — mechanically testable subset")
     print("(semantic accuracy is not machine-checkable; it stays with cross-walk review)\n")
@@ -831,6 +862,7 @@ def main():
     check_article_fidelity()
     check_comms_validator()
     check_evidence_pages()
+    check_homepage_audit()
     failed = [n for n, s in RESULTS if s == "FAIL"]
     print(f"\nSummary: {sum(1 for _, s in RESULTS if s == 'PASS')} PASS, "
           f"{len(failed)} FAIL, {sum(1 for _, s in RESULTS if s == 'SKIP')} SKIP")

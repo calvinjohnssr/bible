@@ -1,5 +1,5 @@
 {
-  "count": 178,
+  "count": 179,
   "files": [
     {
       "path": "CHATGPT-GITHUB-ACCESS.md",
@@ -845,6 +845,11 @@
       "path": "cross-walks/035-round-5-evidence-presentation.md",
       "bytes": 13374,
       "sha256": "38f1610bad15ef174777c8703486b415d43ba44827c8a38bd426e27b22c09b43"
+    },
+    {
+      "path": "cross-walks/036-homepage-audit-fixes.md",
+      "bytes": 9489,
+      "sha256": "37d8ec8079a5e31809852d5e4b18e1cf675809ce17f8b9f5ee02243510ecc091"
     },
     {
       "path": "evidence-images/README.md",

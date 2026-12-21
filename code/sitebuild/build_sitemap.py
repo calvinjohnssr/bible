@@ -28,7 +28,11 @@ sys.path.insert(0, str(HERE))
 sys.dont_write_bytecode = True  # keep __pycache__ out of the published tree (S-05)
 import build_site  # noqa: E402
 
-PAGES = [rel for rel, _prefix, _cur, _trail in build_site.PAGES]
+# The 404 error page is in build_site's registry (it carries the site
+# shell) but is never a sitemap destination: it is served for paths
+# that do not exist, not listed as a page that does (Cross-Walk 036).
+PAGES = [rel for rel, _prefix, _cur, _trail in build_site.PAGES
+         if rel != "404.html"]
 
 
 def sitemap_xml():

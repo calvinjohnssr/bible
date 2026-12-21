@@ -14,6 +14,8 @@ Generates, for EVERY HTML page of the site:
     only. No external image, no third-party art. Font: DejaVu Serif
     (system font, free licence). Provenance is stated in the design
     register (Cycle 17) and in this file.
+  * site/favicon.png — the browser icon (96x96), the same identity at
+    icon size, drawn by this script the same way (Cross-Walk 036).
 
 Accuracy discipline (CG-D60): every description below was written
 against the filed record and reviewed against the pages' own verdicts;
@@ -47,6 +49,9 @@ META = {
         "Ancient manuscripts, checked claim by claim. Read the studies — "
         "Enoch, the Book of Giants, the Geneva and Ethiopian Bibles — with "
         "every verdict graded against the primary record."),
+    "404.html": ("website",
+        "That page is not in the Bible Project's published record. "
+        "Return to the homepage, or browse the Document Library."),
     "overview.html": ("website",
         "The Bible Project at a glance: what has been investigated, what "
         "the record shows, and what remains open — tallies, charts, and "
@@ -232,6 +237,32 @@ def transform(text, rel):
     return head + rest
 
 
+# ---------------------------------------------------------------- favicon
+FAVICON = "favicon.png"
+
+
+def favicon_bytes():
+    """The browser icon (96x96 PNG), drawn by this script from the
+    theme.css palette only — the og image's identity at icon size: a
+    pale folio leaf, the antique-gold double frame, and the ink
+    initial. No external image, no third-party art (Cross-Walk 036,
+    audit fix 3). Deterministic for a given Pillow version; --check
+    compares bytes, like the og image."""
+    from PIL import Image, ImageDraw, ImageFont
+    S = 96
+    img = Image.new("RGB", (S, S), (253, 248, 234))
+    d = ImageDraw.Draw(img)
+    d.rectangle([3, 3, S - 4, S - 4], outline=(176, 150, 90), width=3)
+    d.rectangle([9, 9, S - 10, S - 10], outline=(110, 83, 22), width=1)
+    fnt = ImageFont.truetype(
+        "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf", 56)
+    box = d.textbbox((0, 0), "B", font=fnt)
+    d.text(((S - (box[2] - box[0])) / 2 - box[0],
+            (S - (box[3] - box[1])) / 2 - box[1]),
+           "B", font=fnt, fill=(36, 26, 13))
+    return img
+
+
 # ---------------------------------------------------------------- og image
 def og_image_bytes():
     """The share image, drawn from project text + the theme.css palette
@@ -279,23 +310,24 @@ def main():
             drift.append(rel)
             if not check:
                 p.write_text(after, encoding="utf-8")
-    # og image
+    # og image + favicon (both build-generated; --check compares bytes)
     import io
-    buf = io.BytesIO()
-    og_image_bytes().save(buf, format="PNG")
-    want = buf.getvalue()
-    img_path = SITE / IMAGE
-    if not img_path.exists() or img_path.read_bytes() != want:
-        drift.append(IMAGE)
-        if not check:
-            img_path.write_bytes(want)
+    for name, draw in ((IMAGE, og_image_bytes), (FAVICON, favicon_bytes)):
+        buf = io.BytesIO()
+        draw().save(buf, format="PNG")
+        want = buf.getvalue()
+        img_path = SITE / name
+        if not img_path.exists() or img_path.read_bytes() != want:
+            drift.append(name)
+            if not check:
+                img_path.write_bytes(want)
     if check:
         if drift:
             print("DRIFT — social metadata/image differ from generated "
                   "output: " + ", ".join(drift))
             return 1
-        print("social metadata current on every page; og-image.png "
-              "matches the generated image")
+        print("social metadata current on every page; og-image.png and "
+              "favicon.png match the generated images")
         return 0
     print("generated: " + (", ".join(drift) if drift else
                            "no change (idempotent)"))

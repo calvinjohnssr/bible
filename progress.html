@@ -30,6 +30,7 @@
 </head>
 <body>
 <!-- BEGIN shared:nav -->
+<a class="skip-link" href="#content">Skip to content</a>
 <input class="bp-menu-check" type="checkbox" id="bp-menu" aria-label="Full site menu — open or close the catalogue drawer">
 <header class="topbar"><div class="wrap">
 <a class="brand" href="index.html">The Bible Project</a>
@@ -139,7 +140,7 @@
 <!-- END shared:nav --><!-- BEGIN shared:crumbs -->
 <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Project home</a> <span class="csep">→</span> <span>Project Progress</span> <span class="csep">→</span> <span>Project progress</span></nav>
 <!-- END shared:crumbs -->
-<main>
+<main id="content" tabindex="-1">
 
 <h2 id="how-to-read-this-page">How to read this page</h2>
 <p>This page reports the project's state in the four categories adopted at Cross-Walk 018 (proposal M-D1 as modified, with D-46): <strong>scholarly research</strong>, <strong>open investigations &amp; evidence gaps</strong>, <strong>website development</strong>, and <strong>publication, security &amp; verification</strong>. They are printed separately and never merged into one feed or one score, because they are not interchangeable: a website correction is not a historical finding, a computational test is not a manuscript verification, and research volume is not research reliability. Every figure below is derived from the project's registers — the claim register, the challenge register, the work queue, the sprint record, and the publication record — and the derivation is labelled where it occurs. Statuses use the project's <a href="ai/reference/status-glossary.md">status glossary</a>: a status says where an item stands procedurally, never what its verdict is.</p>
@@ -147,6 +148,11 @@
 <h2 id="whats-new">What's new — the dated ledger</h2>
 <p>Every dated filing since the founding, newest first, typed by what kind of change it was (new research / correction / design change / verification update) and linked to the record it reports. The list is generated from the project's filing feed by the site build (D-24, minimal build, Cross-Walk 027); it is a view of that feed, not a second record.</p>
 <!-- BEGIN whatsnew -->
+<article class="wn-entry">
+<p class="vmeta">21 December 2026 · <span class="wn-type">Design change</span> · Site</p>
+<h3><a href="ai/cross-walks/036-homepage-audit-fixes.md">Homepage audit fixes — one h1, a skip link, a favicon, and a styled 404 (Cross-Walk 036)</a></h3>
+<p>Four fixes from the Dec 21, 2026 homepage audit, approved by Calvin and applied at the generators so no rebuild can drop them. The homepage now has exactly one h1 — its masthead brand, wrapped by the site builder on that page only, the topbar's appearance unchanged. Every page opens with a skip-to-content link (first focusable element, hidden until keyboard focus) whose target is the page's main landmark. The homepage head carries a favicon — drawn by the metadata builder from the Parchment palette, the share image's identity at icon size — and a theme colour matching the parchment desk. A styled 404 page now stands at the site root with the full navigation, a plain statement that the page does not exist, and links home and to the Document Library; it is deliberately absent from the sitemap and the search index. A new regression check (26) guards all four. The audit's fifth item (structured data) was not approved and is not built. No claim graded or changed.</p>
+</article>
 <article class="wn-entry">
 <p class="vmeta">20 December 2026 · <span class="wn-type">Design change</span> · Site</p>
 <h3><a href="ai/cross-walks/035-round-5-evidence-presentation.md">Round 5 — the evidence pages and passage explorers (Cross-Walk 035)</a></h3>
@@ -336,7 +342,7 @@
 <h2 id="publication-security-verification">4 · Publication, security &amp; verification</h2>
 <p>How the record reaches you intact, and what has actually been checked. The standing account — controls, their states, and the known limitations — is the <a href="security.html">Security &amp; Integrity</a> page; this section carries the current publication's own stamps and the verification history.</p>
 <!--PUBLICATION-STAMP-->
-<p><strong>Research data generated:</strong> 2026-12-20T23:08:51Z — <code>data.json</code>'s own generation stamp, read from the file itself (claim register <code>07b4a8c7…</code>, corrections register <code>c49328a4…</code>; full values in <code>data.json</code> and <a href="publication.json">publication.json</a>). <strong>Source revision:</strong> the library manifest digest <code>57d2b6dc…</code> over 178 files (<code>ai/manifest.json</code>). <strong>Publication built:</strong> 2026-12-21T02:22:12Z. <strong>Deployment verification</strong> is recorded by the publishing pass at publication, not at build — the three times are never conflated. All four stand in one record: <a href="publication.json">publication.json</a>, generated from the same snapshot this page was stamped from.</p>
+<p><strong>Research data generated:</strong> 2026-12-20T23:08:51Z — <code>data.json</code>'s own generation stamp, read from the file itself (claim register <code>07b4a8c7…</code>, corrections register <code>c49328a4…</code>; full values in <code>data.json</code> and <a href="publication.json">publication.json</a>). <strong>Source revision:</strong> the library manifest digest <code>7323cb09…</code> over 179 files (<code>ai/manifest.json</code>). <strong>Publication built:</strong> 2026-12-21T22:16:10Z. <strong>Deployment verification</strong> is recorded by the publishing pass at publication, not at build — the three times are never conflated. All four stand in one record: <a href="publication.json">publication.json</a>, generated from the same snapshot this page was stamped from.</p>
 <!--/PUBLICATION-STAMP-->
 <p><strong>Deployment verification</strong> is recorded per publication in the <a href="ai/reference/publication-verification-log.md">Publication Verification Log</a> (opened at Cross-Walk 019): source revision, publication revision, host, actual verification timestamp, routes checked, method, result, and outstanding limitations, as append-only entries — a later verification never rewrites an earlier one, and the build-time record (<a href="publication.json">publication.json</a>) is never modified to insert one. The log's first entry is a labelled localhost demonstration of the verification script; live entries are appended by the publishing pass at each publication. The verifications of the publications before this log existed stand in their own cross-walks (012–018) and are not backfilled into it.</p>
 <p><strong>Verification activities</strong> of every kind — manuscript examination, computational reproduction, code inspection, live-host retrieval, rendered testing — are logged in the <a href="ai/reference/verification-activity-log.md">Verification Activity Log</a> (D-55), each with its investigator, method, result, scope, and limitations. The methods are kept separate there, as everywhere in this record: a code inspection is not a manuscript examination, and rendered testing stands in that log as what it is — none executed yet, and none claimed.</p>

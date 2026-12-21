@@ -56,6 +56,12 @@ M_FOOTER = ("<!-- BEGIN shared:footer -->", "<!-- END shared:footer -->")
 # Breadcrumb entries: (label, href-or-None); hrefs take the page prefix.
 PAGES = [
     ("index.html", "", "home", None),
+    # The styled error page (Cross-Walk 036, audit fix 4): a real page
+    # of the site shell (shared blocks + social metadata apply), served
+    # by both hosts for paths that do not exist. Deliberately EXCLUDED
+    # from the sitemap (build_sitemap.py) and the search index — an
+    # error page is served, never listed.
+    ("404.html", "", "notfound", None),
     ("overview.html", "", "overview",
      [("Project home", "index.html"), ("Start Here", None),
       ("Project at a glance", None)]),
@@ -125,6 +131,14 @@ PAGES = [
 def render_nav(prefix, current):
     tmpl = (TEMPLATES / "nav.tmpl").read_text(encoding="utf-8").rstrip("\n")
     out = tmpl.replace("{{PREFIX}}", prefix)
+    # The brand is the shared masthead on every page; on the homepage
+    # only it is also the page's single <h1> (Cross-Walk 036, audit
+    # fix 1). The .brand-title wrapper is style-neutral (theme.css),
+    # so the topbar's appearance is identical on every page.
+    brand = f'<a class="brand" href="{prefix}index.html">The Bible Project</a>'
+    if current == "home":
+        brand = f'<h1 class="brand-title">{brand}</h1>'
+    out = out.replace("{{BRAND}}", brand)
     out = re.sub(r"\{\{CUR:([a-z0-9]+)\}\}",
                  lambda m: ' class="current" aria-current="page"'
                  if m.group(1) == current else "",
