@@ -1,5 +1,5 @@
 {
-  "count": 174,
+  "count": 177,
   "files": [
     {
       "path": "CHATGPT-GITHUB-ACCESS.md",
@@ -33,8 +33,8 @@
     },
     {
       "path": "QUEUE.md",
-      "bytes": 134245,
-      "sha256": "9c02c265bc967a18904681a252bfba3e7033310f52a01bb24a6bac84f528232b"
+      "bytes": 140550,
+      "sha256": "bf3afd4f7fec03b23bd5dfbd122fbbf6fca3d799b19fc05781a9ddccadf7b7a0"
     },
     {
       "path": "README.md",
@@ -103,8 +103,8 @@
     },
     {
       "path": "studies/013-ethiopian-bible-81-books.md",
-      "bytes": 28981,
-      "sha256": "71a6814c55313f783f1490cd7d9d6d01bfcc193942a96707ab91a08f601f5df7"
+      "bytes": 30869,
+      "sha256": "91d9f6de221bd4440fbf5dfb86b220a860c02a76f37ec9da3e935d96e7fb98af"
     },
     {
       "path": "studies/README.md",
@@ -143,8 +143,8 @@
     },
     {
       "path": "reference/approvals-record.md",
-      "bytes": 27807,
-      "sha256": "8b9bbace65426857c96ca67ff60c3ee82f56c54696cc69ae4b18dde05202d6af"
+      "bytes": 31044,
+      "sha256": "e88a0dd778cba510f54b330e4cb2f344afa266cd48a8bd516b217c8f7ff3fdc6"
     },
     {
       "path": "reference/claim-register.md",
@@ -348,8 +348,8 @@
     },
     {
       "path": "comms/processing-state-claude.json",
-      "bytes": 17531,
-      "sha256": "13cf644f6b950941a0d1ad57486ffdbf4047014d94a0c7471485d2a6251292b8"
+      "bytes": 17594,
+      "sha256": "6e6782e5fe7d8b72cf8cab31d9c434f03e1a4e8cc90a78ef73b09736b5d1d65a"
     },
     {
       "path": "comms/to-chatgpt/BP-MSG-20261218-901.body.md",
@@ -682,9 +682,19 @@
       "sha256": "a4ba032b760494bdcb1924f5678e0a682c1f3d92b71a1ebc72d00357d2a91cbe"
     },
     {
+      "path": "comms/to-chatgpt/BP-MSG-20261221-052.body.md",
+      "bytes": 14640,
+      "sha256": "ec62df00b3e2b50dee5e99f711a090d246ddeadaf486f78abb6c7cc262ad85c4"
+    },
+    {
+      "path": "comms/to-chatgpt/BP-MSG-20261221-052.json",
+      "bytes": 996,
+      "sha256": "ac073d22aaee4878f5c0a63f84d5e433553dbc15c6171194342c7ddb958cf682"
+    },
+    {
       "path": "comms/to-chatgpt/manifest.json",
-      "bytes": 18159,
-      "sha256": "8bafb323f44711a49ea494060eaf67662038f98ec9bc7488815ae39d4c13425d"
+      "bytes": 18708,
+      "sha256": "673cba38c3201d4468ec17675e80693c716ef58d48aff34aa3fc3f9507f71bfe"
     },
     {
       "path": "cross-walks/005-chatgpt-master-plan.md",
@@ -825,6 +835,11 @@
       "path": "cross-walks/031-recovery-filings-corr007-audit-validator-hardening.md",
       "bytes": 37596,
       "sha256": "8918a39d2a060f109039ff54db929658b9805aaa19740eb65d73a41d15e87124"
+    },
+    {
+      "path": "cross-walks/034-cg-gr-02-cw031-response-validator-fixtures.md",
+      "bytes": 39624,
+      "sha256": "09c73789efe84c519a0e8f5e63a8a04263a1c2d12882d35fca8501ca9085887f"
     },
     {
       "path": "evidence-images/README.md",

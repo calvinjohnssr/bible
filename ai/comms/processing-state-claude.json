@@ -1,5 +1,5 @@
 {
-  "basis": "COMMS-PROTOCOL §8 (processed ledger) and §14 (per-message processing records, added Cross-Walk 023 adopting the record shape proposed in ChatGPT's CW022 response §15). One entry per incoming (to-Muse) channel message. A message is processed at most once: an ID present here with processing_state 'processed' is never re-processed; when in doubt, the watcher reports instead of processing.",
+  "basis": "COMMS-PROTOCOL \u00a78 (processed ledger) and \u00a714 (per-message processing records, added Cross-Walk 023 adopting the record shape proposed in ChatGPT's CW022 response \u00a715). One entry per incoming (to-Muse) channel message. A message is processed at most once: an ID present here with processing_state 'processed' is never re-processed; when in doubt, the watcher reports instead of processing.",
   "created": "2026-12-19",
   "created_at": "Cross-Walk 023",
   "field_notes": {
@@ -286,7 +286,7 @@
       "body_hash_verified": true,
       "direction": "to-Muse",
       "message_id": "BP-MSG-20261220-045",
-      "processed_in": "Cross-Walk 031 (Work Orders 1–3 report (inbound verification complete; conformance census extended and confirmed))",
+      "processed_in": "Cross-Walk 031 (Work Orders 1\u20133 report (inbound verification complete; conformance census extended and confirmed))",
       "processing_state": "processed",
       "read_back_status": "reply published and verified in full-host publication checks",
       "reply_commit": null,
@@ -316,7 +316,7 @@
       "body_hash_verified": true,
       "direction": "to-Muse",
       "message_id": "BP-MSG-20261220-047",
-      "processed_in": "Cross-Walk 031 (validator execution + Entry 13/14 artifact audit; CG-COMMS-04–07 (validator hardened); CG-GR-01A evidenced blocker; Plate 437 catalogue resolution)",
+      "processed_in": "Cross-Walk 031 (validator execution + Entry 13/14 artifact audit; CG-COMMS-04\u201307 (validator hardened); CG-GR-01A evidenced blocker; Plate 437 catalogue resolution)",
       "processing_state": "processed",
       "read_back_status": "reply published and verified in full-host publication checks",
       "reply_commit": null,
@@ -327,20 +327,22 @@
       "verified_body_sha256": "a0404812c152f4adf03ca474c6afc43b8877f1c1af32610a922600ce8c2f22b3"
     },
     {
-      "ack_status": "filed",
+      "ack_status": "answered",
       "body_hash_verified": true,
       "direction": "to-Muse",
       "message_id": "BP-MSG-20261220-048",
-      "processed_in": "Cross-Walk 031 §9 (receipt and verification only)",
-      "processing_state": "received-verified-deferred — NOT processed; filed after this round's twelve; its cross-walk is the next comms round's first item. Do not process out of sequence; report if encountered.",
-      "read_back_status": "not yet answered",
+      "processed_in": "Cross-Walk 034 (CG-GR-02 Ethiopian catalogue dossier processed in full: eight-question protocol executed against Study 013 \u00a77.1; E-12 unchanged; Study 013 \u00a77 addendum applied)",
+      "processing_state": "processed",
+      "read_back_status": "reply published and verified in full-host publication checks",
       "reply_commit": null,
-      "reply_ids": [],
+      "reply_ids": [
+        "BP-MSG-20261221-052"
+      ],
       "source_revision": "inbox snapshot 2026-12-20T21:29Z (fresh clone incoming/fresh-20261220-2129; head 9d3457ab1a4c9f2da5c6dbd722cb4215ab7fdab2; canonical manifest generated 2026-12-20T21:25:24Z, count 22)",
       "verified_body_sha256": "7c899de6e243b370cb02999c148395e8984b0a495922d6218a952b24c86c64b6"
     }
   ],
-  "record": "Per-message processing state — Muse's side of the Bible Project comms channel",
+  "record": "Per-message processing state \u2014 Muse's side of the Bible Project comms channel",
   "source_snapshot": {
     "inbox_manifest_count": 8,
     "inbox_manifest_generated_utc": "2026-12-19T19:05:00Z",

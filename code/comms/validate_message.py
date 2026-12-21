@@ -52,6 +52,41 @@ trailing-newline acceptance, and manifest linkage that never compared
 body hashes. All are closed above and covered by fixtures in
 tests/comms_validator_fixtures.py.
 
+Cross-Walk 034 executed ChatGPT's seventeen proposed adversarial
+fixtures (relayed with its CW031 response) against this validator
+before repair and confirmed a second defect set, CG-COMMS-08–11,
+reproduced first and then closed here:
+
+  CG-COMMS-08 — an enum field carrying an unhashable value (a list or
+    object for from / to / priority / type / status) raised TypeError
+    out of validate() instead of reporting a conformance failure. Enum
+    membership is now tested only for string values; anything else is
+    a controlled conformance error.
+  CG-COMMS-09 — a body_file naming a directory (or an otherwise
+    unreadable body path) raised OSError out of the integrity channel.
+    The body read is now guarded: an unreadable body is a controlled
+    integrity failure, never an exception.
+  CG-COMMS-10 — manifest binding gaps: an id listed twice in a
+    supplied manifest under the same file passed silently; an
+    envelope absent from a supplied manifest passed silently (the
+    binding sub-check now reports NOT TESTED in that case — an absent
+    manifest FILE remains the deliberate pre-filing mode and runs no
+    binding at all); the envelope's from/to direction was never
+    compared with its manifest entry; and the envelope's own filename
+    was never compared with its id. All four are now checked: the
+    filename convention (envelope file named <id>.json) is a
+    conformance rule of this channel's filing discipline, and the
+    manifest checks are integrity rules.
+  CG-COMMS-11 — body canonical form was unchecked: an empty body, a
+    body that is not valid UTF-8, a body carrying a UTF-8 BOM, and a
+    body with CRLF line endings all passed when self-hashed. Bodies
+    on this channel are Markdown text filed byte-exactly by both
+    sides' tooling; the integrity channel now requires a non-empty
+    body that decodes as UTF-8, carries no BOM, and uses LF endings.
+    (Verified at adoption: all 55 filed bodies — 33 to-chatgpt,
+    22 to-claude — already satisfy the canonical form, so no filed
+    message's result changes.)
+
 An envelope with "example": true is reported EXCLUDED and never validated
 for processing (schema: examples are never processed as real messages).
 
@@ -137,8 +172,14 @@ def validate(path, manifest_path=None):
     if "id" in env and not m:
         conf.append(f"id fails pattern BP-MSG-YYYYMMDD-NNN: {mid!r}")
     for f, allowed in ENUMS.items():
-        if f in env and env[f] not in allowed:
+        if f in env and not (isinstance(env[f], str) and env[f] in allowed):
             conf.append(f"{f} not in {sorted(allowed)}: {env[f]!r}")
+    if isinstance(mid, str) and m:
+        base = os.path.basename(path)
+        if base != mid + ".json":
+            conf.append(f"envelope filename {base!r} does not equal "
+                        f"<id>.json ({mid}.json) — channel filing "
+                        f"convention (CG-COMMS-10)")
     if env.get("from") is not None and env.get("from") == env.get("to"):
         conf.append("from and to are the same agent (sender equals recipient)")
     parsed = None
@@ -220,21 +261,55 @@ def validate(path, manifest_path=None):
         body = os.path.join(os.path.dirname(os.path.abspath(path)), bfile)
         if not os.path.exists(body):
             integ.append(f"body file not found: {bfile}")
-        elif SHA_RE.fullmatch(bsha):
-            actual = hashlib.sha256(open(body, "rb").read()).hexdigest()
-            if actual != bsha:
-                integ.append(f"body hash mismatch: envelope {bsha[:12]}… "
-                             f"actual {actual[:12]}…")
+        else:
+            try:
+                raw = open(body, "rb").read()
+            except Exception as e:
+                integ.append(f"body file unreadable: {bfile} ({e})")
+                raw = None
+            if raw is not None:
+                if SHA_RE.fullmatch(bsha):
+                    actual = hashlib.sha256(raw).hexdigest()
+                    if actual != bsha:
+                        integ.append(f"body hash mismatch: envelope "
+                                     f"{bsha[:12]}… actual {actual[:12]}…")
+                # canonical form (CG-COMMS-11): a filed body is
+                # non-empty UTF-8 Markdown text, no BOM, LF endings.
+                if len(raw) == 0:
+                    integ.append("body file is empty (canonical-form "
+                                 "failure, CG-COMMS-11)")
+                else:
+                    if raw.startswith(b"\xef\xbb\xbf"):
+                        integ.append("body carries a UTF-8 BOM "
+                                     "(canonical-form failure, CG-COMMS-11)")
+                    try:
+                        raw.decode("utf-8")
+                    except UnicodeDecodeError:
+                        integ.append("body is not valid UTF-8 "
+                                     "(canonical-form failure, CG-COMMS-11)")
+                    if b"\r\n" in raw:
+                        integ.append("body contains CRLF line endings; "
+                                     "this channel files LF bodies "
+                                     "(canonical-form failure, CG-COMMS-11)")
     if manifest_path and os.path.exists(manifest_path):
         try:
             man = json.load(open(manifest_path))
         except Exception as e:
             integ.append(f"manifest does not parse: {e}")
             man = None
-        if isinstance(man, dict):
-            for entry in man.get("messages", []):
-                if not isinstance(entry, dict) or entry.get("id") != mid:
-                    continue
+        if isinstance(man, dict) and isinstance(mid, str):
+            entries = man.get("messages", [])
+            matches = [e for e in entries if isinstance(e, dict)
+                       and e.get("id") == mid] \
+                if isinstance(entries, list) else []
+            if isinstance(entries, list) and not matches:
+                integ.append(NOT_TESTED + "id absent from the supplied "
+                                          "manifest; envelope/manifest "
+                                          "binding not tested (CG-COMMS-10)")
+            if len(matches) > 1:
+                integ.append(f"duplicate id in manifest: {len(matches)} "
+                             f"entries carry this id (CG-COMMS-10)")
+            for entry in matches:
                 if entry.get("file") != os.path.basename(path):
                     integ.append(f"duplicate id in manifest under another "
                                  f"file: {entry.get('file')}")
@@ -244,6 +319,15 @@ def validate(path, manifest_path=None):
                     integ.append("manifest body_sha256 does not match the "
                                  "envelope for this id/file (envelope/body/"
                                  "manifest binding failure)")
+                for df in ("from", "to"):
+                    if entry.get(df) is not None and \
+                            env.get(df) is not None and \
+                            entry.get(df) != env.get(df):
+                        integ.append(f"manifest {df} ({entry.get(df)!r}) "
+                                     f"does not match the envelope "
+                                     f"({env.get(df)!r}) for this id/file "
+                                     f"(direction binding failure, "
+                                     f"CG-COMMS-10)")
     return conf, integ, False
 
 
