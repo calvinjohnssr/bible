@@ -263,7 +263,14 @@ REQUIRED = ["index.html", "overview.html", "docs.html", "ai.html", "security.htm
             "studies/010-pericope-adulterae.html",
             "studies/011-canon-list-comparison.html",
             "studies/012-geneva-bible-1560.html",
-            "studies/013-ethiopian-bible-81-books.html"]
+            "studies/013-ethiopian-bible-81-books.html",
+            # Round 5 (Cross-Walk 035): the D-17 evidence pages and
+            # the D-21 passage explorers.
+            "evidence/sinaiticus-1john5.html",
+            "evidence/vaticanus-1john5.html",
+            "evidence/vaticanus-mark16.html",
+            "evidence/1john5-explorer.html",
+            "evidence/mark16-explorer.html"]
 
 
 def check_pages():
@@ -340,6 +347,10 @@ ALLOW_DIR_EXTS = {
     # Deliberate extension at Cross-Walk 028 (Round 4 Phase 2): the
     # readable article pages live under studies/ as .html only.
     "studies": {".html"},
+    # Deliberate extension at Cross-Walk 035 (Round 5): the D-17
+    # evidence pages and D-21 passage explorers live under evidence/
+    # as .html only.
+    "evidence": {".html"},
 }
 
 
@@ -615,6 +626,10 @@ def check_two_tap():
                "studies/001-enoch-and-the-canon.html": None,
                "studies/012-geneva-bible-1560.html": None,
                "studies/013-ethiopian-bible-81-books.html": None,
+               # Round 5 (CW035): the evidence entry point on the
+               # homepage puts the D-17/D-21 pages within two taps.
+               "evidence/vaticanus-mark16.html": None,
+               "evidence/1john5-explorer.html": None,
                "ai/studies/001-enoch-and-the-canon.md": None}
     frontier = {"index.html": 0}
     seen = dict(frontier)
@@ -655,7 +670,14 @@ ARTICLE_SLUGS = ["001-enoch-and-the-canon", "002-conspiracy-starters",
                  "012-geneva-bible-1560", "013-ethiopian-bible-81-books"]
 ALL_PAGES = (["index.html", "overview.html", "docs.html", "ai.html",
               "security.html", "progress.html", "glossary.html",
-              "search.html", "giants.html", "investigations/ch-001.html"]
+              "search.html", "giants.html", "investigations/ch-001.html",
+              # Round 5 (Cross-Walk 035): D-17 evidence pages + D-21
+              # passage explorers carry the same shell discipline.
+              "evidence/sinaiticus-1john5.html",
+              "evidence/vaticanus-1john5.html",
+              "evidence/vaticanus-mark16.html",
+              "evidence/1john5-explorer.html",
+              "evidence/mark16-explorer.html"]
              + [f"studies/{s}.html" for s in ARTICLE_SLUGS])
 # First-heading budget: measured on the built tree at CW028 — the worst
 # page (index.html) reaches its first heading (h1–h3) at element 8 of
@@ -709,14 +731,19 @@ def check_nav_sidebar():
                      "ai.html", "security.html", "ai/README.md",
                      "ai/QUEUE.md", "investigations/ch-001.html",
                      "studies/001-enoch-and-the-canon.html",
-                     "studies/013-ethiopian-bible-81-books.html"):
+                     "studies/013-ethiopian-bible-81-books.html",
+                     "evidence/sinaiticus-1john5.html",
+                     "evidence/vaticanus-1john5.html",
+                     "evidence/vaticanus-mark16.html",
+                     "evidence/1john5-explorer.html",
+                     "evidence/mark16-explorer.html"):
             if dest not in drawer:
                 problems.append(f"{rel}: drawer missing destination "
                                 f"{dest}")
     if problems:
         report(name, "FAIL", "; ".join(problems[:8]))
     else:
-        report(name, "PASS", "one slim topbar before main on all 23 "
+        report(name, "PASS", "one slim topbar before main on all 28 "
                              "pages; the full catalogue sits inside the "
                              "closed-by-default drawer; no legacy nav or "
                              "masthead remains; first heading within "
@@ -755,6 +782,22 @@ def check_comms_validator():
         report(name, "FAIL", f"validator fixtures exit {proc.returncode}: {summary}")
 
 
+def check_evidence_pages():
+    name = ("25. Evidence pages & passage explorers — Round 5 / CW035 "
+            "(tests/evidence_pages_check.py; class A)")
+    proc = subprocess.run(
+        [sys.executable,
+         os.path.join(ROOT, "tests", "evidence_pages_check.py")],
+        capture_output=True, text=True)
+    tail = proc.stdout.strip().splitlines()
+    summary = tail[-1] if tail else ""
+    if proc.returncode == 0:
+        report(name, "PASS", summary)
+    else:
+        report(name, "FAIL",
+               f"evidence pages exit {proc.returncode}: {summary}")
+
+
 def main():
     print("D-23 PRE-PUBLISH REGRESSION CHECKS — mechanically testable subset")
     print("(semantic accuracy is not machine-checkable; it stays with cross-walk review)\n")
@@ -787,6 +830,7 @@ def main():
     check_nav_sidebar()
     check_article_fidelity()
     check_comms_validator()
+    check_evidence_pages()
     failed = [n for n, s in RESULTS if s == "FAIL"]
     print(f"\nSummary: {sum(1 for _, s in RESULTS if s == 'PASS')} PASS, "
           f"{len(failed)} FAIL, {sum(1 for _, s in RESULTS if s == 'SKIP')} SKIP")

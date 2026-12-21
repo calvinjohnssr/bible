@@ -83,6 +83,23 @@ PAGES = [
     ("giants.html", "", "giants",
      [("Project home", "index.html"), ("Claims & Investigations", None),
       ("Book of Giants", None)]),
+    # Round 5 (Cross-Walk 035, D-17/D-21): the evidence pages and the
+    # passage explorers, hand-built reader pages under evidence/.
+    ("evidence/sinaiticus-1john5.html", "../", "evsin",
+     [("Project home", "index.html"), ("Ancient Manuscripts", None),
+      ("Evidence — Sinaiticus at 1 John 5", None)]),
+    ("evidence/vaticanus-1john5.html", "../", "evvatj",
+     [("Project home", "index.html"), ("Ancient Manuscripts", None),
+      ("Evidence — Vaticanus at 1 John 5", None)]),
+    ("evidence/vaticanus-mark16.html", "../", "evvatm",
+     [("Project home", "index.html"), ("Ancient Manuscripts", None),
+      ("Evidence — Vaticanus at the end of Mark", None)]),
+    ("evidence/1john5-explorer.html", "../", "exjn",
+     [("Project home", "index.html"), ("Manuscript Explorer", None),
+      ("Passage explorer — 1 John 5:6–10", None)]),
+    ("evidence/mark16-explorer.html", "../", "exmk",
+     [("Project home", "index.html"), ("Manuscript Explorer", None),
+      ("Passage explorer — Mark 16", None)]),
 ] + [
     (f"studies/{slug}.html", "../", "docs",
      [("Project home", "index.html"), ("Document Library", "docs.html"),

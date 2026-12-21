@@ -58,11 +58,12 @@ CHIP_CLASS = {"H": "v-holds", "P": "v-partly", "D": "v-fails", "CV": "v-cant"}
 # stated in the article head from the register's own figures.
 def S(num, slug, title, short, tally, plain=None, related=(),
       idmap=None, anchors=(), row_extra=None, textrows=None,
-      figures=None, diagram=None):
+      figures=None, diagram=None, evidence=()):
     return dict(num=num, slug=slug, title=title, short=short, tally=tally,
                 plain=plain, related=list(related), idmap=idmap,
                 anchors=list(anchors), row_extra=row_extra or {},
-                textrows=textrows or {}, figures=figures, diagram=diagram)
+                textrows=textrows or {}, figures=figures, diagram=diagram,
+                evidence=list(evidence))
 
 FIG_MARK16 = dict(
     src="../ai/evidence-images/vaticanus-p1303-mark16.jpg",
@@ -283,7 +284,14 @@ STUDIES = [
             "such promise exists in his writings. The Comma was not "
             "original to 1 John.",
       related=("009", "010", "006"), idmap=lambda c: "S008-" + c.replace("-", ""),
-      figures=[FIG_SIN_1JN5, FIG_VAT_1JN5], diagram="comma"),
+      figures=[FIG_SIN_1JN5, FIG_VAT_1JN5], diagram="comma",
+      evidence=[("../evidence/1john5-explorer.html",
+                 "Passage explorer — 1 John 5:6–10: the witnesses and "
+                 "the graded claims"),
+                ("../evidence/sinaiticus-1john5.html",
+                 "Evidence page — Codex Sinaiticus at 1 John 5"),
+                ("../evidence/vaticanus-1john5.html",
+                 "Evidence page — Codex Vaticanus at 1 John 5")]),
     S("009", "009-ending-of-mark",
       "The Ending of Mark: 16:8 and the Longer Ending", "Study 009",
       (9, 4, 4, 2),
@@ -298,7 +306,15 @@ STUDIES = [
             "Whether the blank column proves the scribe knew the longer "
             "ending is a separate question, and it stays open.",
       related=("008", "010", "006"), idmap=lambda c: "S009-" + c.replace("-", ""),
-      figures=[FIG_MARK16]),
+      figures=[FIG_MARK16],
+      evidence=[("../evidence/mark16-explorer.html",
+                 "Passage explorer — Mark 16: the witnesses and the "
+                 "graded claims"),
+                ("../evidence/vaticanus-mark16.html",
+                 "Evidence page — Codex Vaticanus at the end of Mark"),
+                ("../investigations/ch-001.html",
+                 "Investigation CH-001 — the blank column in "
+                 "Vaticanus")]),
     S("010", "010-pericope-adulterae",
       "The Pericope Adulterae (John 7:53–8:11)", "Study 010",
       (9, 4, 4, 2),
@@ -848,6 +864,18 @@ def build_article(study):
             parts.append(f"<figcaption>{fig['caption']}</figcaption>")
             parts.append("</figure>")
         parts.append("</section>")
+    if study["evidence"]:
+        # Round 5 (Cross-Walk 035, D-17/D-21): the article links out to
+        # the evidence and explorer pages built from its own dossiers;
+        # those pages link back (guarded by regression check 25).
+        parts.append('<nav class="related evidence-nav" '
+                     'aria-label="Evidence pages">')
+        parts.append("<h2>See the evidence</h2>")
+        parts.append("<ul>")
+        for href, label in study["evidence"]:
+            parts.append(f'<li><a href="{href}">{esc(label)}</a></li>')
+        parts.append("</ul>")
+        parts.append("</nav>")
     if study["related"]:
         parts.append('<nav class="related" aria-label="Related studies">')
         parts.append("<h2>Related studies</h2>")

@@ -85,12 +85,12 @@
 ## Round 5 — Evidence presentation
 
 - **Intended deliverables:** D-16 two-mode study presentation (one record, derived renderings); D-17 compliant manuscript viewing (locator-keyed annotations, institutions' viewers); D-22 witness-table extensions; D-36/D-45 investigation/study page pattern generalised from the CH-001 pilot.
-- **Changes actually completed:** —
-- **Defects identified:** —
-- **Tests actually executed:** —
-- **Verification scope:** —
-- **Outstanding blockers:** —
-- **Next-round priorities:** —
+- **Changes actually completed:** D-17 and D-21 built and published (Cross-Walk 035, on Calvin's Rule 44 approval of Dec 20, 2026): three evidence pages under site/evidence/ (Sinaiticus at 1 John 5; Vaticanus at 1 John 5, p. 1441; Vaticanus at Mark 16, p. 1303) — image large and first, then the dossier in labelled layers (plain terms / primary text / translation / witness / assessment / reconstruction / interpretation / competing views / confidence / corrections) with three-audience progressive disclosure via native details, no JavaScript required; two passage explorers (1 John 5:6–10; Mark 16) with witness tables and 18 fidelity-checked graded claim pairs. Drawer gains an Evidence section; Studies 008/009 link to their evidence/explorer pages and back (generator-carried); homepage gains an evidence entry point below the hero (front-door order undisturbed). D-16's two-mode presentation and D-22's witness tables were already delivered in earlier rounds (article pages; CW014) and are not re-counted here.
+- **Defects identified:** none in the build. One build-order lesson, recorded: the generator chain must run build_articles before build_site/build_meta (article regeneration empties the shared blocks by design); the first chain run in the wrong order failed checks 10/18/22 on exactly that, and the corrected order is a fixed point. One fixture update: tests/build_site_fixtures.py's minimal tree now carries the five evidence pages build_site.PAGES requires. One test-authoring correction: check 25's homepage assertion was re-scoped to the entry block after the drawer legitimately gained evidence links.
+- **Tests actually executed:** full regression suite, 25 checks: **24 PASS / 0 FAIL / 1 SKIP** (check 8 is the standing publishing-pass SKIP), including new check 25 (evidence pages: CL-05 image binding, layer labels, CORR-003 verbatim, explorer pair fidelity against the governing scorecards, link lattice, homepage position). Publication verification: Entry 19 (both hosts, full).
+- **Verification scope:** class A (source/static) throughout, plus the publishing pass's both-hosts hash comparison. Rendered classes B–F were NOT executed for the new pages — no rendering engine is available on this side (the standing capability gap); the APR-015 §9 no-JS and keyboard items were verified at their static preconditions only and are recorded that way in CW035 §5.
+- **Outstanding blockers:** Round 6 independent QA (ChatGPT's rendered battery via CG-GR-01A/01B; TEST-SIDEBAR-01…10 rendered; class D/F checks of the new pages).
+- **Next-round priorities:** Round 6 execution; Muse's snapshot-self-contained executable pack once ChatGPT's CG-GR-01B workflow skeleton exists.
 
 ## Round 6 — Independent quality assurance
 

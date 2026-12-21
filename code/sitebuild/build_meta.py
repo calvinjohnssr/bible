@@ -83,6 +83,26 @@ META = {
         "Investigation CH-001: the blank column after Mark 16:8 in Codex "
         "Vaticanus — what the page shows, what a survey of all 302 New "
         "Testament pages found, and what remains open."),
+    "evidence/sinaiticus-1john5.html": ("article",
+        "Evidence page: Codex Sinaiticus at 1 John 5 — the leaf itself, "
+        "the short text read at first hand, layer by layer, with the "
+        "limits of the image stated."),
+    "evidence/vaticanus-1john5.html": ("article",
+        "Evidence page: Codex Vaticanus, page 1441, at 1 John 5 — the "
+        "page itself, the short text read at first hand, and where this "
+        "codex parts from Sinaiticus."),
+    "evidence/vaticanus-mark16.html": ("article",
+        "Evidence page: Codex Vaticanus, page 1303, at the end of Mark — "
+        "the text stops at 16:8 and a whole column stands blank; what "
+        "that shows, and what it does not."),
+    "evidence/1john5-explorer.html": ("article",
+        "Passage explorer: 1 John 5:6–10 through its earliest witnesses "
+        "— the passage, the two codices examined at first hand, and the "
+        "graded claims with their filed verdicts."),
+    "evidence/mark16-explorer.html": ("article",
+        "Passage explorer: the ending of Mark — 16:8, the blank column, "
+        "the competing endings, and the graded claims with their filed "
+        "verdicts."),
     "studies/001-enoch-and-the-canon.html": ("article",
         "Study 001: 1 Enoch and the Canon — canonical in Ethiopia, quoted "
         "by Jude, and never in a single 'original canon'. Eleven claims "

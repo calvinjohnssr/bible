@@ -568,6 +568,29 @@ figure.hero figcaption{font-size:.9rem;color:var(--mut);margin-top:.55rem;line-h
 .src-note{font-size:.9rem;color:var(--mut);margin-top:1.2rem}
 .study .diagram .svg-small{font-size:12.5px}
 .diagram .lane-note{font-family:var(--mono);font-size:11px;letter-spacing:.05em;fill:var(--mut)}
+/* Round 5 (Cross-Walk 035, D-17/D-21): the labelled evidence layers.
+   Each layer of an evidence or explorer page is a visibly separated,
+   labelled block — primary text, translation, witness, reconstruction,
+   interpretation, assessment, competing views, confidence, corrections —
+   so a reader can see which kind of statement they are reading. */
+.layer{
+  border:1px solid var(--line-soft);border-left:3px solid var(--gold-soft);
+  background:var(--surface);border-radius:var(--radius);
+  padding:.85rem 1.1rem;margin:1rem 0;
+}
+.layer-tag{
+  font-family:var(--mono);font-size:.72rem;font-weight:700;
+  text-transform:uppercase;letter-spacing:.07em;color:var(--acc-deep);
+  margin:0 0 .35rem;
+}
+.layer h2,.layer h3{margin:.1rem 0 .45rem}
+.layer details{margin:.6rem 0 0}
+.dipl{
+  font-family:var(--mono);font-size:.85rem;line-height:1.55;
+  white-space:pre-wrap;word-break:break-word;
+  border:1px solid var(--line-soft);background:var(--surface);
+  padding:.7rem .9rem;margin:.6rem 0;overflow-x:auto;
+}
 @media (max-width:640px){
   main.article-main{padding:1.2rem .95rem 2.2rem}
   .art-body{font-size:1.05rem;line-height:1.76}

@@ -54,6 +54,13 @@ HTML_PAGES = [
     "index.html", "overview.html", "docs.html", "ai.html",
     "security.html", "progress.html", "glossary.html", "search.html",
     "investigations/ch-001.html",
+    # Round 5 (Cross-Walk 035): the D-17 evidence pages and D-21
+    # passage explorers join the indexed reader pages.
+    "evidence/sinaiticus-1john5.html",
+    "evidence/vaticanus-1john5.html",
+    "evidence/vaticanus-mark16.html",
+    "evidence/1john5-explorer.html",
+    "evidence/mark16-explorer.html",
 ]
 
 # Operative-status overrides, each with its record basis. Anything not
