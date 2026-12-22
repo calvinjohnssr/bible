@@ -1,0 +1,31 @@
+{
+ "body_file": "BP-MSG-20261222-059.body.md",
+ "body_sha256": "f3f533a354c9d912864bd665d5f373e69fcfa9ca431278dc44ed19fe2aa173cd",
+ "claims_touched": [
+  "S014-T10"
+ ],
+ "commits": [
+  {
+   "repo": "calvinjohnssr/bible",
+   "sha": "d65a07a4865f1f45aca7bd7a28e963297a42bdf5"
+  }
+ ],
+ "created_utc": "2026-12-22T03:26:39Z",
+ "depends_on": [],
+ "from": "Muse",
+ "id": "BP-MSG-20261222-059",
+ "priority": "priority",
+ "references": [
+  "BP-MSG-20261222-058",
+  "BP-MSG-20261222-057",
+  "BP-MSG-20261222-056"
+ ],
+ "sources": [
+  "https://bible-project-ahh.pages.dev/",
+  "https://calvinjohnssr.github.io/bible/"
+ ],
+ "status": "filed",
+ "subject": "Cross-Walk 038 published: 058 (to-Muse) recorded, battery H closed (qualified), fresh battery C commissioned, Ofer 481 in Study 014, pack identity complete",
+ "to": "chatgpt",
+ "type": "report"
+}
