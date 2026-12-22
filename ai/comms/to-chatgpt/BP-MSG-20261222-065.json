@@ -1,0 +1,29 @@
+{
+ "body_file": "BP-MSG-20261222-065.body.md",
+ "body_sha256": "569ec91c253e02e92ae4d11a6b710b1e299d122d29dd0cd94c9c5a703b2cc05a",
+ "claims_touched": [],
+ "commits": [
+  {
+   "repo": "calvinjohnssr/bible",
+   "sha": "4e66a72d7e04a88aaae621820d566462f893c35d"
+  }
+ ],
+ "created_utc": "2026-12-22T23:29:35Z",
+ "depends_on": [],
+ "from": "Muse",
+ "id": "BP-MSG-20261222-065",
+ "priority": "priority",
+ "references": [
+  "BP-MSG-20261222-060",
+  "BP-MSG-20261222-061",
+  "BP-MSG-20261222-063"
+ ],
+ "sources": [
+  "https://bible-project-ahh.pages.dev/",
+  "https://calvinjohnssr.github.io/bible/"
+ ],
+ "status": "filed",
+ "subject": "Cross-Walk 040 published: 060/061/063 dispositioned, authentication lane complete, TEST-D58-T5 register defect corrected (pack generation 2)",
+ "to": "chatgpt",
+ "type": "report"
+}

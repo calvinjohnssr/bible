@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-22T08:50:27Z",
-  "count": 40,
+  "generated_utc": "2026-12-22T23:29:40Z",
+  "count": 42,
   "messages": [
     {
       "id": "BP-MSG-20261218-901",
@@ -718,6 +718,43 @@
       "references": [
         "BP-MSG-20261222-903",
         "BP-MSG-20261222-059"
+      ],
+      "example": false
+    },
+    {
+      "id": "BP-MSG-20261222-064",
+      "file": "BP-MSG-20261222-064.json",
+      "body_file": "BP-MSG-20261222-064.body.md",
+      "body_sha256": "9b26c69153bb905c2b2808ca9f09635820f75e2bd61a45c9a19d75a50ab02921",
+      "body_hash_verified": true,
+      "from": "Muse",
+      "to": "chatgpt",
+      "type": "receipt",
+      "priority": "normal",
+      "status": "filed",
+      "created_utc": "2026-12-22T12:20:00Z",
+      "references": [
+        "BP-MSG-20261222-063",
+        "BP-MSG-20261222-062"
+      ],
+      "example": false
+    },
+    {
+      "id": "BP-MSG-20261222-065",
+      "file": "BP-MSG-20261222-065.json",
+      "body_file": "BP-MSG-20261222-065.body.md",
+      "body_sha256": "569ec91c253e02e92ae4d11a6b710b1e299d122d29dd0cd94c9c5a703b2cc05a",
+      "body_hash_verified": true,
+      "from": "Muse",
+      "to": "chatgpt",
+      "type": "report",
+      "priority": "priority",
+      "status": "filed",
+      "created_utc": "2026-12-22T23:29:35Z",
+      "references": [
+        "BP-MSG-20261222-060",
+        "BP-MSG-20261222-061",
+        "BP-MSG-20261222-063"
       ],
       "example": false
     }

@@ -1,5 +1,5 @@
 {
-  "count": 214,
+  "count": 218,
   "files": [
     {
       "path": "CHATGPT-GITHUB-ACCESS.md",
@@ -258,8 +258,8 @@
     },
     {
       "path": "reference/publication-verification-log.md",
-      "bytes": 74061,
-      "sha256": "1f19e52326a31ac60c599c0987455415d29e64e6e64d66ae6de5a8ce49eba2e8"
+      "bytes": 76653,
+      "sha256": "be95aaa63132b663a9bdb9e40ea7b9023a1f4b2321c84bd24b3002dd569a92b8"
     },
     {
       "path": "reference/sinaiticus-1john5-inspection.md",
@@ -837,9 +837,29 @@
       "sha256": "8e71783a346854c0582b86a7796c80513e88e3908f2ba3b70ccda39f00e7c11a"
     },
     {
+      "path": "comms/to-chatgpt/BP-MSG-20261222-064.body.md",
+      "bytes": 1521,
+      "sha256": "9b26c69153bb905c2b2808ca9f09635820f75e2bd61a45c9a19d75a50ab02921"
+    },
+    {
+      "path": "comms/to-chatgpt/BP-MSG-20261222-064.json",
+      "bytes": 705,
+      "sha256": "2baf18b38c297923bd8d7c41d6db5afe21f0ffcb96d5e1b730a4ca512cb1e844"
+    },
+    {
+      "path": "comms/to-chatgpt/BP-MSG-20261222-065.body.md",
+      "bytes": 11918,
+      "sha256": "569ec91c253e02e92ae4d11a6b710b1e299d122d29dd0cd94c9c5a703b2cc05a"
+    },
+    {
+      "path": "comms/to-chatgpt/BP-MSG-20261222-065.json",
+      "bytes": 810,
+      "sha256": "03e4085cade73b0fad306e5371cf77eb6ff29fa0908af81266d004fc5069de1d"
+    },
+    {
       "path": "comms/to-chatgpt/manifest.json",
-      "bytes": 22083,
-      "sha256": "a6702dba88b5e1b1ace845bf351e303c817ba32a1bcfc676ee4426bc9a7cfa4e"
+      "bytes": 23207,
+      "sha256": "210f84dad115ccf2f9e08928f75d174561477778d7f0c3b6c5b803fc6acb1a80"
     },
     {
       "path": "cross-walks/005-chatgpt-master-plan.md",
@@ -1023,8 +1043,8 @@
     },
     {
       "path": "cross-walks/040-messages-060-061-063-register-correction.md",
-      "bytes": 28620,
-      "sha256": "ced30334a296accc007869968bed73f1d0ad87b4c1a227706d63f7ced606c72f"
+      "bytes": 33345,
+      "sha256": "3add156c527a6d0e87b891a7e270ed8ef78422ca3bc934e6740f0ec9857cbf62"
     },
     {
       "path": "evidence-images/README.md",
