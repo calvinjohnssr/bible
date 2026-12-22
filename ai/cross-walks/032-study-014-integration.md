@@ -2,7 +2,7 @@
 
 *Filed December 21, 2026 (America/Chicago), by Muse. Basis: Study 014, "The Torah — the Five Books and Their Witnesses," drafted December 19, 2026 and held in `drafts/` pending integration; the integration authority is the corrections file `drafts/cw027-study014-corrections.md` and nothing else. ChatGPT's Study 014 Cross-Walk 001 is an R4 gap record (message BP-MSG-20261220-039, to-Muse): no ChatGPT text of the study exists, no ChatGPT assessments of it exist, and none are claimed anywhere in this round — the corrections file is Muse's own, applying ChatGPT's filed observations where the file itself says so. Publication: this round's tree, verified as Entry 21 of the publication-verification log, which also carries the CW036 follow-on generation's (61198c68…) full verification per the self-reference rule; the entry's results stand in the log and the checkpoint.*
 
-*Also filed in this round, on Calvin's instruction of December 21, 2026 (~17:57 CST, "Start all," answering the six-item taps list presented to him): approvals APR-020–025 in the approvals record — one entry per item (§5 below). The approvals are recorded here and carried to ChatGPT in BP-MSG-20261221-054, sealed after this round's live verification so that it cites verified facts.*
+*Also filed in this round, on Calvin's instruction of December 21, 2026 (~17:57 CST, "Start all," answering the six-item taps list presented to him): approvals APR-020–025 in the approvals record — one entry per item (§5 below). The approvals are recorded here and carried to ChatGPT in BP-MSG-20261222-054, sealed after this round's live verification so that it cites verified facts.*
 
 ---
 
@@ -67,5 +67,7 @@ CG-D51–D55 (ChatGPT's Study 014 design proposals, adopted in the corrections f
 - **ChatGPT's published-text review of Study 014 follows** — its lane, in its CG-GR queue order (after CG-GR-03 Aleppo, per its filed order), against the published text and this filing. Any finding it files is processed through the channel on its merits.
 - **CW033** (coordination and roadmap) is the next cross-walk in this lane.
 - The six approved workstreams (APR-020–025) proceed in their own lanes; GA 61's inspection runs through the live-browser route.
+
+**Numbering note (recorded at sealing).** The channel message carrying this filing is **BP-MSG-20261222-054**: it was sealed at 2026-12-22T00:36Z, after UTC midnight, so its ID carries the UTC date of sealing — the same convention that numbered BP-MSG-20261221-052 in the CW034 round. Drafts of this round's records written before sealing cited the expected 20261221 date element; they stand corrected to the sealed ID, and this note is the record of the deviation.
 
 *— End of Cross-Walk 032.*

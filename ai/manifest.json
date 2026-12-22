@@ -149,7 +149,7 @@
     {
       "path": "reference/approvals-record.md",
       "bytes": 37621,
-      "sha256": "3ace085427374f1615b0ebe5bb4665efa7b95c1b2dbdedbc12e948eb06df3cde"
+      "sha256": "1d11043fc48ba46a78113d68c39e163bfaa64ac719eae8f796088e7c5df31b83"
     },
     {
       "path": "reference/claim-register.md",
@@ -868,8 +868,8 @@
     },
     {
       "path": "cross-walks/032-study-014-integration.md",
-      "bytes": 15775,
-      "sha256": "86b53043292d29f1e4c476285d73c48cae2b52ca9eefdc63d1275b61a5a25f9b"
+      "bytes": 16244,
+      "sha256": "66a1ba4085ed3d9a8e09173812af6cf49b0b882b389c76fa5f097f536f2038e3"
     },
     {
       "path": "cross-walks/034-cg-gr-02-cw031-response-validator-fixtures.md",
