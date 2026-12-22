@@ -124,6 +124,7 @@ PAGES = [
         ("011", "011-canon-list-comparison"),
         ("012", "012-geneva-bible-1560"),
         ("013", "013-ethiopian-bible-81-books"),
+        ("014", "014-torah-five-books-witnesses"),
     ]
 ]
 

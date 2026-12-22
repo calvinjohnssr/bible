@@ -12,21 +12,21 @@
       }
     },
     "studies_corrected": {
-      "claims": 157,
+      "claims": 175,
       "tally": {
         "cant_verify": 11,
-        "doesnt_hold": 55,
-        "holds_up": 54,
-        "partly_holds": 37
+        "doesnt_hold": 63,
+        "holds_up": 61,
+        "partly_holds": 40
       }
     },
     "studies_printed": {
-      "claims": 165,
+      "claims": 183,
       "tally": {
         "cant_verify": 14,
-        "doesnt_hold": 57,
-        "holds_up": 55,
-        "partly_holds": 39
+        "doesnt_hold": 65,
+        "holds_up": 62,
+        "partly_holds": 42
       }
     }
   },
@@ -201,6 +201,19 @@
       "title": "The Ethiopian Bible and the 81-Book Canon (E-01–E-12; ordered by Calvin Dec 19, 2026)"
     },
     {
+      "claims": 18,
+      "file": "studies/014-torah-five-books-witnesses.md",
+      "kind": "study",
+      "set": "S014",
+      "tally": {
+        "cant_verify": 0,
+        "doesnt_hold": 8,
+        "holds_up": 7,
+        "partly_holds": 3
+      },
+      "title": "The Torah — the Five Books and Their Witnesses (T-01–T-18; integrated Cross-Walk 032)"
+    },
+    {
       "claims": 6,
       "file": "reference/2.1-textual-criticism.md` §§5–7",
       "kind": "reference-base",
@@ -289,11 +302,11 @@
   ],
   "generated": {
     "by": "site/code/sitebuild/build_data_json.py",
-    "generated_utc": "2026-12-20T23:08:51Z",
+    "generated_utc": "2026-12-22T00:13:21Z",
     "sources": {
-      "reference/claim-register.md": "07b4a8c757a26adc5efb01d521dac98d584c8b752650c97895d4526def1480c2",
+      "reference/claim-register.md": "8866fef802600655924d7b7f66c539d9b2f3443d8883a0f9f9ba27d3601554ff",
       "reference/corrections-register.md": "c49328a4d26d633e23e2251be7bb03a2d16b72559082e40bb4ae6e6afea9dbc2",
-      "site/code/sitebuild/data_snapshot.json": "2215f58a2d9198010427ce6f6e70da304c437f432b155e177ab196546862be73"
+      "site/code/sitebuild/data_snapshot.json": "be2506bb88550520e312d2a5bfb21027c366ee1b60453ce84079682ce50731c4"
     }
   },
   "predictions": [],
@@ -315,8 +328,8 @@
     "queue_file": "QUEUE.md (project record)",
     "rules_file": "PROJECT-RULES.md (project record; 44 rules, sections A–H)",
     "standing_verdict": null,
-    "standing_verdict_note": "157 unique graded study claims (54 hold up / 37 partly / 55 don't hold / 11 can't verify; 165 as printed, with the eight flagged restatements in Studies 008–010 counted once) across Studies 001–013, plus 40 reference-base headline claims/cases (13/12/14/1). Semantic deduplication is pending (MP-13): 157 is the claim register's corrected total, not an exhaustively deduplicated project-wide total.",
-    "status": "live — repos + both sites verified; Studies 001–013, reference base 2.1–2.3, the palaeography & codicology foundation, the claim and corrections registers, and the first-hand inspection dossiers filed (December 19, 2026)",
+    "standing_verdict_note": "Corrected total: 175 unique graded claims across Studies 001-014: 61 hold up, 40 partly hold, 63 don't hold, 11 can't verify; printed total 183 claims. Reference base: 40 headline claims/cases, 13/12/14/1. Eight flagged restatements in Studies 008-010 counted once. Semantic deduplication (MP-13) pending.",
+    "status": "live — repos + both sites verified; Studies 001–014, reference base 2.1–2.3, the palaeography & codicology foundation, the claim and corrections registers, and the first-hand inspection dossiers filed (December 19, 2026)",
     "tagline": "Every reading collated. Every claim graded. Every correction on the record — including ours."
   },
   "reference_base": [

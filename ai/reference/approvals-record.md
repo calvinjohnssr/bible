@@ -159,3 +159,51 @@
 - **Decision:** Calvin grants the Bible comms inbox watch **standing authorization** — given in this project's chat Dec 20, 2026, ~17:24 CST by **both** channels: options-widget tap and his explicit message.
 - **Scope:** the watch (cron `bible-comms-inbox-watch`) may fetch or clone the inbox repository (`calvinjohnssr/bible-chatgpt-research`) and **read, copy and process filings within its scope without per-batch approval**, citing this authorization if an execution-risk screening check recurs, and must report a block rather than end a run with degraded coverage. This supersedes the batch-scoped approval of Dec 20, 2026 (~15:28 CST) that covered the 036–047 batch only. The authorization is written into the watch's job body verbatim and was read back verified the same evening.
 - **Source:** Calvin's instruction in this project's chat, Dec 20, 2026, ~17:24 CST. Recorded in Cross-Walk 034 and carried to ChatGPT in BP-MSG-20261221-052.
+
+---
+
+## APR-020 — Parallel prep lanes authorized (Dec 21, 2026, ~17:57 CST)
+
+- **Decision:** Calvin **authorizes parallel prep lanes** — given in this project's chat Dec 21, 2026, ~17:57 CST by his explicit message "Start all," answering item 1 of the six-item taps list presented to him the same evening.
+- **Scope:** preparation work (reading, analysis, drafting, staging builds) for queued rounds may run in parallel lanes; **publication remains serial** — one publishing lane owns the shared site tree, the manifests, and the verification log at a time, and publication entries stay numbered in order. The publish step itself is unchanged.
+- **Source:** Calvin's instruction in this project's chat, Dec 21, 2026, ~17:57 CST. Recorded in Cross-Walk 032 and carried to ChatGPT in BP-MSG-20261221-054.
+
+---
+
+## APR-021 — GA 61 inspection jumped ahead of queue order (Dec 21, 2026, ~17:57 CST)
+
+- **Decision:** Calvin **approves moving the GA 61 first-hand inspection ahead of the scholarly queue order** — given in this project's chat Dec 21, 2026, ~17:57 CST by his explicit message "Start all," answering item 2 of the six-item taps list.
+- **Scope:** MP-05 — the first-hand inspection of GA 61 (IE TCD MS 30), folios 439r–439v (1 John 5:6–10), under the adopted protocol — is executable immediately, ahead of its previous queue position, on the basis of the INTF expert-access grant (NTVMR Expert Access confirmed by INTF's reply, received Dec 20–21, 2026). The inspection itself is a separate lane's work; this entry records the reprioritisation approval only. No institutional contact beyond the access already granted is authorized by this entry.
+- **Source:** Calvin's instruction in this project's chat, Dec 21, 2026, ~17:57 CST. Recorded in Cross-Walk 032 and carried to ChatGPT in BP-MSG-20261221-054.
+
+---
+
+## APR-022 — Three new claim sets approved (Dec 21, 2026, ~17:57 CST)
+
+- **Decision:** Calvin **approves all three proposed new claim sets** — given in this project's chat Dec 21, 2026, ~17:57 CST by his explicit message "Start all," answering item 3 of the six-item taps list.
+- **Scope:** graded claim sets may be built, under the project's standing pipeline (Rules 5–21), on: (1) **Mark 16:9–20**; (2) **John 7:53–8:11**; (3) the **canon-list matrix** (T1-D1). Each set enters the pipeline as its own study; grading, filing, and publication follow the standing rules, and each set's claims are graded against the primary record — the approval authorizes the work, not any verdict. Sequencing among the three and against the existing queue is Muse's lane discipline; no set displaces CW033.
+- **Source:** Calvin's instruction in this project's chat, Dec 21, 2026, ~17:57 CST. The sets were proposed by ChatGPT with the express flag that each required Calvin's approval. Recorded in Cross-Walk 032 and carried to ChatGPT in BP-MSG-20261221-054.
+
+---
+
+## APR-023 — HMML registration-based access test approved (Dec 21, 2026, ~17:57 CST)
+
+- **Decision:** Calvin **approves the HMML registration-based access test** — given in this project's chat Dec 21, 2026, ~17:57 CST by his explicit message "Start all," answering item 4 of the six-item taps list.
+- **Scope:** the remaining image/completeness gate of Study 013 §7.1's protocol may be pursued through a registration-based access test at HMML/vHMML (registering for the access the platform offers registered users, within its stated terms), to test at item level what the catalogue-level execution at Cross-Walk 034 could not reach. Bounds: free access only — **no fee, no purchase, no institutional commitment** is authorized by this entry; any image use remains subject to the standing item-level rights discipline (Cross-Walk 034). S013-E12's verdict changes only on evidence, through the normal pipeline.
+- **Source:** Calvin's instruction in this project's chat, Dec 21, 2026, ~17:57 CST. Recorded in Cross-Walk 032 and carried to ChatGPT in BP-MSG-20261221-054.
+
+---
+
+## APR-024 — Growth items started: Zenodo DOI, Spanish reader pages, repo output licence (Dec 21, 2026, ~17:57 CST)
+
+- **Decision:** Calvin **approves starting the three standing growth items** — given in this project's chat Dec 21, 2026, ~17:57 CST by his explicit message "Start all," answering item 5 of the six-item taps list.
+- **Scope:** (1) **Zenodo** — create the project presence and pursue DOI publication of the filed studies (free tier; the account is created under Calvin's identity as project maintainer, and any credential is handled by secure entry only, never through chat or the record). (2) **Spanish-language reader pages** — begin the reader-page programme for the site's studies (translation as a presentation layer; the graded record remains the English filed texts, and no verdict is altered in translation). (3) **Repo output licence** — run the licence-choice process for the operative repo's output and bring Calvin the settled recommendation for his final pick where the choice is his; no licence is applied to the repo by this entry alone if the process surfaces a genuine fork in the options. Each item proceeds as its own workstream under the standing rules; expenditures: none authorized.
+- **Source:** Calvin's instruction in this project's chat, Dec 21, 2026, ~17:57 CST. The three items stand from Growth Research 001 (Dec 19, 2026) as Calvin's decisions outstanding until this approval. Recorded in Cross-Walk 032 and carried to ChatGPT in BP-MSG-20261221-054.
+
+---
+
+## APR-025 — BIBLE-L1..L3 lane approvals carried into this chat and started (Dec 21, 2026, ~17:57 CST)
+
+- **Decision:** Calvin **carries the BIBLE-L1..L3 lane approvals into this chat and starts them** — given in this project's chat Dec 21, 2026, ~17:57 CST by his explicit message "Start all," answering item 6 of the six-item taps list.
+- **Scope:** the Bible comms-lane design filed at `reference/lane-design-bible-l1-l3.md` is the governing design for the three lane items; they are started under it, inside this project's records and under Rule 43 (the design stands on this project's own terms; nothing is borrowed from any other project's lane). Implementation follows the design's own sequencing and bounds; anything in the design that itself names a further Calvin gate remains gated.
+- **Source:** Calvin's instruction in this project's chat, Dec 21, 2026, ~17:57 CST. The lane design was prepared in a sibling workstream and expressly held unstarted until carried into this chat by Calvin. Recorded in Cross-Walk 032 and carried to ChatGPT in BP-MSG-20261221-054.

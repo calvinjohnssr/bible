@@ -4,7 +4,7 @@
 
 **Tally order everywhere below:** holds up / partly holds / doesn't hold / can't verify.
 
-## 1. Studies — 165 graded claims filed (001–013)
+## 1. Studies — 183 graded claims filed (001–014)
 
 | Study | Claim set | Claims | Tally | Filed location |
 |---|---|---:|---:|---|
@@ -21,14 +21,17 @@
 | 011 | Canon lists in chronological order (C-01–C-12, MP-09 grading — approved Dec 19, 2026) | 12 | 4 / 1 / 6 / 1 | `studies/011-canon-list-comparison.md` |
 | 012 | The 1560 Geneva Bible (G-01–G-14; ordered by Calvin Dec 19, 2026) | 14 | 8 / 5 / 1 / 0 | `studies/012-geneva-bible-1560.md` |
 | 013 | The Ethiopian Bible and the 81-Book Canon (E-01–E-12; ordered by Calvin Dec 19, 2026) | 12 | 3 / 3 / 5 / 1 | `studies/013-ethiopian-bible-81-books.md` |
-| **Total** | **Studies only, each set's tally as printed** | **165** | **55 / 39 / 57 / 14** | — |
-| **Corrected total** | **Studies only, with the eight [R] restatements in Studies 008–010 counted once only (supersession note below)** | **157** | **54 / 37 / 55 / 11** | — |
+| 014 | The Torah — the Five Books and Their Witnesses (T-01–T-18; integrated Cross-Walk 032) | 18 | 7 / 3 / 8 / 0 | `studies/014-torah-five-books-witnesses.md` |
+| **Total** | **Studies only, each set's tally as printed** | **183** | **62 / 42 / 65 / 14** | — |
+| **Corrected total** | **Studies only, with the eight [R] restatements in Studies 008–010 counted once only (supersession note below)** | **175** | **61 / 40 / 63 / 11** | — |
 
 **Supersession note for Studies 008–010 (Dec 19, 2026).** Studies 008–010 expand and supersede Reference 2.1 §§5.6, 5.4, and 5.5 respectively as the operative dossiers. Eight claims inside them are flagged **[R]** restatements of claims already graded in earlier sets, carried so each dossier is complete and excluded from the corrected total above: Study 008 — E-16 (restates CG-JC-05, Cross-Walk 002 set), E-17 (restates the §5.6 headline), E-18 (restates CG-JC-02, Cross-Walk 002 set); Study 009 — M-01 (restates the §5.4 headline), M-13 (restates §5.4's subordinate grade); Study 010 — P-01 (restates the §5.5 headline), P-17 and P-18 (restate §5.5's subordinate grades). **Every restated verdict was confirmed unchanged; no Reference 2.1 headline verdict changed.** The new claims added by Studies 008–010 number 48 (15 + 17 + 16), tallying 23 / 9 / 13 / 3 (Study 008's contribution corrected by CORR-007, Cross-Walk 028 — see the note below). Study 011's own boundary flags below stand as written and are not altered by this note.
 
 **CORR-005 note (December 19, 2026, Cross-Walk 022; Calvin's approval APR-011).** Study 007's tally in the table above was corrected from its originally printed 3/3/5/4 to **3/2/7/3** — the sum of its own §9 rows — and both total lines were recomputed from the governing sources: the Total line from the studies' own printed tally lines (45/32/48/14 → **45/31/50/13**), and the Corrected total from the printed total minus the eight [R] restatement grades (1/2/2/3, verified claim-by-claim), because the corrected total was tally-derived and had inherited the error (44/30/46/11 → **44/29/48/10**). Counts unchanged (139 / 131); no verdict changed. Full record: corrections register Entry 5 (CORR-005), including the fifteen source rows.
 
 **CORR-007 note (December 19, 2026, Cross-Walk 028; Calvin's approval APR-016).** Study 008's tally in the table above was corrected from its originally printed 7/3/6/2 to **6/3/7/2** — the sum of its own eighteen scorecard rows — and both total lines were recomputed **from the studies' rows** (governing sources: the claim-accounting mapping CSVs for Studies 001–004 and 012–013, §7.5–§7.7 for Studies 005–007, the studies' own scorecards for Studies 008–011): the Total line 56/39/56/14 → **55/39/57/14**, and the Corrected total (printed minus the eight [R] restatement grades 1/2/2/3) 55/37/54/11 → **54/37/55/11**. The supersession note's new-claims figure for Studies 008–010 was likewise corrected (24/9/12/3 → **23/9/13/3**). The totals published at Cross-Walk 026 had inherited Study 008's tally-line figures through this table, notwithstanding that filing's "recomputed from the rows" wording; the row-derived figures now govern. Counts unchanged (165 / 157); **no verdict changed**. The discrepancy was identified by the article-fidelity check built at Cross-Walk 028 (regression check 23) and filed as Candidate C-3 before application. Full record: corrections register Entry 7 (CORR-007), including the eighteen source rows.
+
+**Study 014 note (December 21, 2026, Cross-Walk 032).** Study 014 (T-01–T-18, canonical S014-T01…S014-T18) entered with its counting-unit mapping from the outset (`reference/claim-accounting/study-014-counting-units.csv`). All eighteen claims count; none is flagged [R]: the set was checked against every earlier set at integration, and no T-claim restates an earlier graded proposition. The nearest neighbour, S014-T18 (a complete, openly accessible digital copy of the **Torah** exists — holds up), grades a different object from S013-E12 (a complete official digital copy of the **81-book Ge'ez Bible** — can't verify) and reaches the opposite verdict on its own evidence; the pair is flagged here as adjacent, not merged, and no dedup adjudication is claimed (§7.14). Both total lines were recomputed from the rows at integration: the study's own scorecard rows sum to its printed score line (7/3/8/0) exactly, and the totals moved 165 → **183** printed (55/39/57/14 → **62/42/65/14**) and 157 → **175** corrected (54/37/55/11 → **61/40/63/11**). No verdict in Studies 001–013 changed. The reference-base subtotal (§2) is untouched: 40 headline claims/cases, 13/12/14/1.
 
 **Accounting basis and open limitation (December 19, 2026, Cross-Walk 023; CG-D22 disclosure).** The operative figures in this section are the sums of the studies' own printed tally lines, corrected only through the corrections register (CORR-005). A machine-readable counting-unit mapping — one row per graded proposition, with canonical ID, parent (for subordinates), classification, counting eligibility, printed and unique contributions, and duplicate-adjudication status — now exists for Studies 001–004 at `reference/claim-accounting/` (CG-ACC-001 layer, adopted Cross-Walk 023), and a deterministic validator (`tests/claim_accounting_check.py`, regression check 15) derives those four studies' tallies from the mapping and gates the published surfaces against the validated distribution. **Limitation, stated until it closes:** the mapping reproduces all four printed tallies, but one named exception stands — **EXC-002-A** (Study 002's unit attribution: the study's header names claims iii and v as the split claims; the eighth unit is supplied by claim (i)'s two separately graded halves, the only reading under which the study's verdict structure reproduces its tally; an alternative split yields identical totals and cannot be excluded from the text alone). Row-level reconciliation of Studies 001–004 counting units is therefore recorded as **partially resolved (Candidate C-2; repair filed as CORR-006)** — the totals are unaffected under either reading, and no verdict is touched by any of this (§6.3: arithmetic reconciliation verifies no verdict).
 
@@ -379,6 +382,33 @@ Tally 8/5/1/0 — reconciles with §1 and with the study's own closing tally lin
 | S013-E12 | §7 | A complete official digital copy of the 81-book Ge'ez Bible is openly accessible online | CV | counts |
 
 Tally 3/3/5/1 — reconciles with §1 and with the study's own closing tally line. S013-E02 is adjacent to Study 001's Enoch-canonicity claims (it grades the contents of the 81-book list, not Enoch's status) — flagged at §1's update note, not merged, no dedup adjudication claimed.
+
+### 7.14 Study 014 — The Torah: the Five Books and Their Witnesses (18 rows: 18 count)
+
+*Filed December 21, 2026, Cross-Walk 032, integrating the draft of December 19, 2026 with the corrections file `drafts/cw027-study014-corrections.md` applied in full. The study's local IDs are a T-series; the canonical forms below are the citations of record (§6.1). The tally-bearing layer is the counting-unit mapping at `reference/claim-accounting/study-014-counting-units.csv`, built from the study's rows, from which the table below is also drawn.*
+
+| ID | § | Claim (one line) | Verdict | Eligibility |
+|---|---|---|---|---|
+| S014-T01 | §1 | The Torah is the five books — Genesis, Exodus, Leviticus, Numbers, Deuteronomy | H | counts |
+| S014-T02 | §1 | The word *torah* means teaching/instruction and is also used in wider senses beyond the five books | H | counts |
+| S014-T03 | §2.1 | The Torah text itself claims that Moses wrote the whole of the five books | D | counts |
+| S014-T04 | §2.2 | Moses personally wrote the five books in essentially their present form | D | counts |
+| S014-T05 | §2.3 | "Scholarship has proved Moses wrote none of it — the Torah is a late fabrication" | D | counts |
+| S014-T06 | §2.4 | The classic four-source documentary hypothesis (JEDP, in its textbook form) is the settled scholarly consensus | P | counts |
+| S014-T07 | §3 | Ezra publicly read and established "the book of the Torah of Moses" (Nehemiah 8) | H | counts |
+| S014-T08 | §3 | The Torah reached substantially its present form by the Persian period | P | counts |
+| S014-T09 | §4.1 | The Leningrad Codex (1008/1009) is the oldest complete Hebrew Bible codex | H | counts |
+| S014-T10 | §4.2 | The Aleppo Codex preserves the Torah | D | counts |
+| S014-T11 | §4.3 | "The Samaritans corrupted the Torah text" | D | counts |
+| S014-T12 | §4.3 | The Samaritan Pentateuch is an independent ancient textual family, not a medieval rewrite | H | counts |
+| S014-T13 | §4.4 | "The Septuagint is a loose paraphrase, unreliable as a witness to the Hebrew" | D | counts |
+| S014-T14 | §4.5 | "The Dead Sea Scrolls prove the Bible was corrupted" | D | counts |
+| S014-T15 | §4.5 | "The Dead Sea Scrolls prove the text never changed" | D | counts |
+| S014-T16 | §6 | "The Ketef Hinnom amulets prove the Torah existed in the First Temple period" | P | counts |
+| S014-T17 | §5 | The Nash Papyrus was the oldest known Hebrew Bible fragment before the Dead Sea Scrolls | H | counts |
+| S014-T18 | §7 | A complete, official, openly accessible digital copy of the Torah exists | H | counts |
+
+Tally 7/3/8/0 — reconciles with §1 and with the study's own closing tally line, recomputed from the rows at integration. S014-T18 is adjacent to S013-E12 (different object — the Torah, not the Ge'ez Bible — and the opposite verdict on its own evidence) — flagged at §1's Study 014 note, not merged, no dedup adjudication claimed.
 
 ### 7.11 M-17 semantic dedup pass over the backfilled sets — candidates flagged, nothing merged
 

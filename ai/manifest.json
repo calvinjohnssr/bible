@@ -1,5 +1,5 @@
 {
-  "count": 181,
+  "count": 184,
   "files": [
     {
       "path": "CHATGPT-GITHUB-ACCESS.md",
@@ -33,8 +33,8 @@
     },
     {
       "path": "QUEUE.md",
-      "bytes": 147618,
-      "sha256": "4787a9f937f65f85fd6563b23fe1f7cea466a77a4fb702b0fd328fad206e2971"
+      "bytes": 150554,
+      "sha256": "6c6c9040e9867b7d9adc01cd5a5faefcdc45b3c9b82a77afb8f6670d7defe92a"
     },
     {
       "path": "README.md",
@@ -107,6 +107,11 @@
       "sha256": "91d9f6de221bd4440fbf5dfb86b220a860c02a76f37ec9da3e935d96e7fb98af"
     },
     {
+      "path": "studies/014-torah-five-books-witnesses.md",
+      "bytes": 46964,
+      "sha256": "bd72b61d242d94e359062d92674c9898284f0889e6435eaca2a225d46330f465"
+    },
+    {
       "path": "studies/README.md",
       "bytes": 315,
       "sha256": "158f5bca353e481d8dbc6a770fc2544d85f421f28ebd284f0a75de0e91faf152"
@@ -143,13 +148,13 @@
     },
     {
       "path": "reference/approvals-record.md",
-      "bytes": 31044,
-      "sha256": "e88a0dd778cba510f54b330e4cb2f344afa266cd48a8bd516b217c8f7ff3fdc6"
+      "bytes": 37621,
+      "sha256": "3ace085427374f1615b0ebe5bb4665efa7b95c1b2dbdedbc12e948eb06df3cde"
     },
     {
       "path": "reference/claim-register.md",
-      "bytes": 58685,
-      "sha256": "07b4a8c757a26adc5efb01d521dac98d584c8b752650c97895d4526def1480c2"
+      "bytes": 62985,
+      "sha256": "8866fef802600655924d7b7f66c539d9b2f3443d8883a0f9f9ba27d3601554ff"
     },
     {
       "path": "reference/claude-research-ideas-001.md",
@@ -183,8 +188,8 @@
     },
     {
       "path": "reference/design-change-register.md",
-      "bytes": 95970,
-      "sha256": "a1baf187458bd12dbf427ce6ead8ecef031127f70760bb8084a64f3b26a1f423"
+      "bytes": 98179,
+      "sha256": "d24fd85740db2fc2901ec5b26ecde04e6aba17fcb28acd517f60563ddb990096"
     },
     {
       "path": "reference/eng-r3-04-investigation.md",
@@ -325,6 +330,11 @@
       "path": "reference/claim-accounting/study-002-alternative-mapping.csv",
       "bytes": 3607,
       "sha256": "1f107760c5dcd966c6a6c880d50216f8584b5a987a52c816f112a3d5928b124b"
+    },
+    {
+      "path": "reference/claim-accounting/study-014-counting-units.csv",
+      "bytes": 3769,
+      "sha256": "40e74cba0a96b5201e82f5c985b0c36087bf7868c2e955f735dd97af1e96c7a5"
     },
     {
       "path": "sources/README.md",
@@ -845,6 +855,11 @@
       "path": "cross-walks/031-recovery-filings-corr007-audit-validator-hardening.md",
       "bytes": 37596,
       "sha256": "8918a39d2a060f109039ff54db929658b9805aaa19740eb65d73a41d15e87124"
+    },
+    {
+      "path": "cross-walks/032-study-014-integration.md",
+      "bytes": 15775,
+      "sha256": "86b53043292d29f1e4c476285d73c48cae2b52ca9eefdc63d1275b61a5a25f9b"
     },
     {
       "path": "cross-walks/034-cg-gr-02-cw031-response-validator-fixtures.md",

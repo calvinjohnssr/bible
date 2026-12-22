@@ -158,6 +158,10 @@ META = {
         "Study 013: the Ethiopian Bible and the 81-book canon — what "
         "the broader canon contains and what the famous claims get "
         "wrong. Twelve claims graded."),
+    "studies/014-torah-five-books-witnesses.html": ("article",
+        "Study 014: the Torah and its witnesses — the Leningrad and "
+        "Aleppo codices, the Samaritan Pentateuch, the Septuagint, "
+        "and the Dead Sea Scrolls. Eighteen claims graded."),
 }
 
 # The page registry is build_site's — one registry, no second list.

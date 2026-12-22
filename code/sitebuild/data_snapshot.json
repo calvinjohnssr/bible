@@ -1,1 +1,122 @@
-{"_about": "Checked prose snapshot for build_data_json.py. Everything countable in data.json (claim sets, tallies, corrections) is DERIVED from reference/claim-register.md and reference/corrections-register.md at build time and validated against the registers' own totals; this file holds only the prose blocks (project, repos, sites, reference base, tracks) that have no register source. Edit prose here, never in data.json.", "project": {"evidence_standard": "Primary sources as judge: ancient manuscripts and facsimiles, critical editions and apparatuses (BHS/BHQ, NA28/UBS5, Rahlfs-Hanhart, DJD), excavation reports and dated artefacts, peer-reviewed scholarship. Never summaries of summaries; never AI output as evidence.", "founded": "2026-12-18", "full_title": "The Bible Project — Manuscripts, Canon & Claims Checked Against the Record", "grading": ["holds up", "partly holds", "doesn't hold", "can't verify"], "maintainers": ["Calvin Lee Johns Sr.", "Muse"], "name": "The Bible Project", "queue_file": "QUEUE.md (project record)", "rules_file": "PROJECT-RULES.md (project record; 44 rules, sections A–H)", "standing_verdict": null, "standing_verdict_note": "157 unique graded study claims (54 hold up / 37 partly / 55 don't hold / 11 can't verify; 165 as printed, with the eight flagged restatements in Studies 008–010 counted once) across Studies 001–013, plus 40 reference-base headline claims/cases (13/12/14/1). Semantic deduplication is pending (MP-13): 157 is the claim register's corrected total, not an exhaustively deduplicated project-wide total.", "status": "live — repos + both sites verified; Studies 001–013, reference base 2.1–2.3, the palaeography & codicology foundation, the claim and corrections registers, and the first-hand inspection dossiers filed (December 19, 2026)", "tagline": "Every reading collated. Every claim graded. Every correction on the record — including ours."}, "reference_base": [{"id": "2.1", "status": "filed 2026-12-18", "title": "Textual Criticism of the Hebrew Bible and the New Testament"}, {"id": "2.2", "status": "filed 2026-12-18", "title": "Canon Formation"}, {"id": "2.3", "status": "filed 2026-12-18", "title": "Second Temple Judaism and Christian Origins in Context"}, {"id": "FND-PC", "status": "filed 2026-12-19", "title": "Foundations — Palaeography & Codicology (MP-12 first study)"}], "repos": [{"name": "bible", "role": "main-public-record", "status": "verified-live 2026-12-18 20:21-20:22 CST", "url": "https://github.com/calvinjohnssr/bible", "visibility": "public"}, {"name": "bible-chatgpt-research", "note": "Inbox, not a second record. Nothing enters the operative record from here except through a filed cross-walk (ADDS / DUPLICATES / CONFLICTS).", "role": "chatgpt-research-inbox", "status": "verified-live 2026-12-18 20:21-20:22 CST", "url": "https://github.com/calvinjohnssr/bible-chatgpt-research", "visibility": "public"}, {"name": "bible-ai-collaboration", "note": "Instructions, drafts, work in progress. Nothing is operative because it is there.", "role": "private-ai-working", "status": "verified-live 2026-12-18 20:21-20:22 CST", "url": "https://github.com/calvinjohnssr/bible-ai-collaboration", "visibility": "private"}], "sites": [{"host": "cloudflare-pages", "status": "VERIFIED LIVE 2026-12-18 — project bible-project created via Cloudflare API; home/ai/docs/data fetched fresh; continuously redeployed and re-verified after every finished task since", "url": "https://bible-project-ahh.pages.dev/"}, {"host": "github-pages", "status": "VERIFIED LIVE 2026-12-18 — site source pushed to the bible repo; Pages enabled via repo Settings; build status: built; homepage fetched and verified; continuously redeployed and re-verified after every finished task since", "url": "https://calvinjohnssr.github.io/bible/"}], "tracks": [{"first_study": "Study 001 — 1 Enoch and the Canon", "id": "T1", "status": "active — Studies 001, 004, 005, 011 filed", "title": "Canon & Lost Books"}, {"first_study": "Variant dossiers worked end-to-end (Mark 16; John 7:53–8:11; Luke 22:43–44; the Johannine Comma)", "id": "T2", "status": "active — Studies 006, 008, 009, 010 and the first-hand inspection dossiers and NT layout survey filed", "title": "Ancient Manuscripts & Transmission"}, {"first_study": "\"Son of Man\" dossier: Daniel 7 → Parables of Enoch → Gospels", "id": "T3", "status": "planned — no dedicated study filed yet", "title": "Theology & Doctrine"}, {"first_study": "Study 007 — Abraham and Ur dossier", "id": "T4", "status": "active — Study 007 filed", "title": "History & Archaeology"}, {"first_study": "Study 002 — five conspiracy starters, graded", "id": "T5", "status": "active — Study 002 filed; suppression-test ledger in progress", "title": "Conspiracy Claims vs. the Record"}, {"first_study": "Study 003 — Language, Writing, and the Abraham Connection", "id": "T6", "status": "active — Study 003 filed (track adopted December 18, 2026)", "title": "Language, Writing & the Abraham Connection"}]}
+{
+  "_about": "Checked prose snapshot for build_data_json.py. Everything countable in data.json (claim sets, tallies, corrections) is DERIVED from reference/claim-register.md and reference/corrections-register.md at build time and validated against the registers' own totals; this file holds only the prose blocks (project, repos, sites, reference base, tracks) that have no register source. Edit prose here, never in data.json.",
+  "project": {
+    "evidence_standard": "Primary sources as judge: ancient manuscripts and facsimiles, critical editions and apparatuses (BHS/BHQ, NA28/UBS5, Rahlfs-Hanhart, DJD), excavation reports and dated artefacts, peer-reviewed scholarship. Never summaries of summaries; never AI output as evidence.",
+    "founded": "2026-12-18",
+    "full_title": "The Bible Project — Manuscripts, Canon & Claims Checked Against the Record",
+    "grading": [
+      "holds up",
+      "partly holds",
+      "doesn't hold",
+      "can't verify"
+    ],
+    "maintainers": [
+      "Calvin Lee Johns Sr.",
+      "Muse"
+    ],
+    "name": "The Bible Project",
+    "queue_file": "QUEUE.md (project record)",
+    "rules_file": "PROJECT-RULES.md (project record; 44 rules, sections A–H)",
+    "standing_verdict": null,
+    "standing_verdict_note": "Corrected total: 175 unique graded claims across Studies 001-014: 61 hold up, 40 partly hold, 63 don't hold, 11 can't verify; printed total 183 claims. Reference base: 40 headline claims/cases, 13/12/14/1. Eight flagged restatements in Studies 008-010 counted once. Semantic deduplication (MP-13) pending.",
+    "status": "live — repos + both sites verified; Studies 001–014, reference base 2.1–2.3, the palaeography & codicology foundation, the claim and corrections registers, and the first-hand inspection dossiers filed (December 19, 2026)",
+    "tagline": "Every reading collated. Every claim graded. Every correction on the record — including ours."
+  },
+  "reference_base": [
+    {
+      "id": "2.1",
+      "status": "filed 2026-12-18",
+      "title": "Textual Criticism of the Hebrew Bible and the New Testament"
+    },
+    {
+      "id": "2.2",
+      "status": "filed 2026-12-18",
+      "title": "Canon Formation"
+    },
+    {
+      "id": "2.3",
+      "status": "filed 2026-12-18",
+      "title": "Second Temple Judaism and Christian Origins in Context"
+    },
+    {
+      "id": "FND-PC",
+      "status": "filed 2026-12-19",
+      "title": "Foundations — Palaeography & Codicology (MP-12 first study)"
+    }
+  ],
+  "repos": [
+    {
+      "name": "bible",
+      "role": "main-public-record",
+      "status": "verified-live 2026-12-18 20:21-20:22 CST",
+      "url": "https://github.com/calvinjohnssr/bible",
+      "visibility": "public"
+    },
+    {
+      "name": "bible-chatgpt-research",
+      "note": "Inbox, not a second record. Nothing enters the operative record from here except through a filed cross-walk (ADDS / DUPLICATES / CONFLICTS).",
+      "role": "chatgpt-research-inbox",
+      "status": "verified-live 2026-12-18 20:21-20:22 CST",
+      "url": "https://github.com/calvinjohnssr/bible-chatgpt-research",
+      "visibility": "public"
+    },
+    {
+      "name": "bible-ai-collaboration",
+      "note": "Instructions, drafts, work in progress. Nothing is operative because it is there.",
+      "role": "private-ai-working",
+      "status": "verified-live 2026-12-18 20:21-20:22 CST",
+      "url": "https://github.com/calvinjohnssr/bible-ai-collaboration",
+      "visibility": "private"
+    }
+  ],
+  "sites": [
+    {
+      "host": "cloudflare-pages",
+      "status": "VERIFIED LIVE 2026-12-18 — project bible-project created via Cloudflare API; home/ai/docs/data fetched fresh; continuously redeployed and re-verified after every finished task since",
+      "url": "https://bible-project-ahh.pages.dev/"
+    },
+    {
+      "host": "github-pages",
+      "status": "VERIFIED LIVE 2026-12-18 — site source pushed to the bible repo; Pages enabled via repo Settings; build status: built; homepage fetched and verified; continuously redeployed and re-verified after every finished task since",
+      "url": "https://calvinjohnssr.github.io/bible/"
+    }
+  ],
+  "tracks": [
+    {
+      "first_study": "Study 001 — 1 Enoch and the Canon",
+      "id": "T1",
+      "status": "active — Studies 001, 004, 005, 011 filed",
+      "title": "Canon & Lost Books"
+    },
+    {
+      "first_study": "Variant dossiers worked end-to-end (Mark 16; John 7:53–8:11; Luke 22:43–44; the Johannine Comma)",
+      "id": "T2",
+      "status": "active — Studies 006, 008, 009, 010 and the first-hand inspection dossiers and NT layout survey filed",
+      "title": "Ancient Manuscripts & Transmission"
+    },
+    {
+      "first_study": "\"Son of Man\" dossier: Daniel 7 → Parables of Enoch → Gospels",
+      "id": "T3",
+      "status": "planned — no dedicated study filed yet",
+      "title": "Theology & Doctrine"
+    },
+    {
+      "first_study": "Study 007 — Abraham and Ur dossier",
+      "id": "T4",
+      "status": "active — Study 007 filed",
+      "title": "History & Archaeology"
+    },
+    {
+      "first_study": "Study 002 — five conspiracy starters, graded",
+      "id": "T5",
+      "status": "active — Study 002 filed; suppression-test ledger in progress",
+      "title": "Conspiracy Claims vs. the Record"
+    },
+    {
+      "first_study": "Study 003 — Language, Writing, and the Abraham Connection",
+      "id": "T6",
+      "status": "active — Study 003 filed (track adopted December 18, 2026)",
+      "title": "Language, Writing & the Abraham Connection"
+    }
+  ]
+}

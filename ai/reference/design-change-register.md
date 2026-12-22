@@ -292,6 +292,18 @@
 | CG-D90 | Navigation state preservation (privacy-preserving, local only; cf. CG-D84) | E reading experience |
 | CG-D92 | Navigation resilience (slow connections, JS disabled, enlarged text, landscape, long titles, incomplete feature availability) | E reading experience |
 
+## Cycle 19 — Study 014 design items CG-D51–D55 reconciled (Cross-Walk 032)
+
+*Numbering note, recorded plainly: the CG-D51–D55 numbers below are ChatGPT's, assigned in its Study 014 design proposals (filed with the corrections file `drafts/cw027-study014-corrections.md`, item 7, and ADOPTED there as proposals). They are a different series from this register's own D-51 (a Cycle 7 process item, CW018) — the CG- prefix keeps the two apart, and the collision is recorded here rather than silently renumbered. Reconciled into this register at Cross-Walk 032. Status for all five: **proposals adopted — no site build claimed**, except where a study-text half is realised inside Study 014 itself, as noted per item.*
+
+| Item | Proposal | Status at CW032 |
+|---|---|---|
+| CG-D51 | Three-traditions diagram (MT / SP / LXX), none presented as automatically authentic | Proposal adopted; site build is a future design-round item |
+| CG-D52 | Aleppo survival map — surviving / missing / recovered / photographed visually distinct, with a textual equivalent; no reconstruction drawn as surviving evidence | Proposal adopted; the four-category discipline it encodes is realised in Study 014 §4.2's text at filing; the map itself is a future design-round item |
+| CG-D53 | Witness-access classification labels on every digital-copy link (manuscript photograph / facsimile / diplomatic transcription / critical or edited text / translation / catalogue only / restricted) | Proposal adopted; the study-text half is realised in Study 014 §7's classified access entries (a)–(e); site-wide link labelling is a future design-round item |
+| CG-D54 | Version-and-licence identity displayed with the working text (implements the UXLC identity correction) | Proposal adopted; realised in Study 014 §7(a) and §9 at filing (UXLC 1.2 pinned, fork identity, text-only licence); site-wide display is a future design-round item |
+| CG-D55 | Three-witness passage comparison (Deut 32:8; Genesis chronology; Gerizim readings), populated ONLY with lawfully accessible, independently verified readings | Proposal adopted; population gated on the readings being verified to that standard — nothing populated at CW032 |
+
 ## Deployment reconciliation log (append-only — ENG-04, opened at Cross-Walk 019)
 
 *Rule: transitions are APPENDED here with their dates and sources. The Implementation/Deployment cells of earlier cycles are historical states and are never overwritten; this log is where a row's later states live. "Publisher-verified" means the publishing pass's dual-host verification recorded in the cited cross-walk's publication — the ENG-03 log carries per-publication entries from Cross-Walk 019 onward.*

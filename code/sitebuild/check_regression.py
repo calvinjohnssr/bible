@@ -90,9 +90,12 @@ built site tree, so a previously corrected condition cannot silently return:
      In plain terms blocks in the library mirrors.
  21. Two-tap path (Cross-Walk 027, CG-D56/D59) — a static link-graph
      walk from index.html reaches the featured readable pages in at
-     most two taps, and no homepage link points at the unpublished
-     Study 014. Class A (source inspection): a link graph is not a
-     rendered task-completion test (CG-D58's test half stays open).
+     most two taps. CG-D59's no-link rule bound the UNPUBLISHED state;
+     since Study 014's filing (Cross-Walk 032) the check asserts the
+     published state instead: the homepage links the Study 014 article
+     page, and never the library copy as a reading route. Class A
+     (source inspection): a link graph is not a rendered
+     task-completion test (CG-D58's test half stays open).
  22. Navigation & sidebar structure (Cross-Walk 028) — static
      preconditions for TEST-SIDEBAR-01…10.
  23. Article claim/verdict fidelity (Cross-Walk 028) — delegates to
@@ -578,7 +581,11 @@ def check_frontdoor():
                    "The Ethiopian Bible and the 81-Book Canon",
                    "The 1560 Geneva Bible",
                    "The Torah and Its Witnesses",
-                   "Forthcoming",
+                   # Cross-Walk 032: Study 014 is filed — the card's
+                   # state needle is its filed verdict line, replacing
+                   # the pre-filing "Forthcoming" needle.
+                   "18 claims graded — 7 hold up, 3 partly hold, "
+                   "8 don't hold, 0 can't verify",
                    "Start here"):
         if needle not in index:
             problems.append(f"homepage missing: {needle[:50]!r}")
@@ -589,14 +596,16 @@ def check_frontdoor():
         if "In plain terms" not in text:
             problems.append(f"D-16 block missing in ai/studies/{study}.md")
     # Round 4 Phase 2 (CW028): D-16 extended to ALL thirteen studies —
-    # every article page carries its plain-terms block.
+    # every article page carries its plain-terms block. Study 014
+    # (Cross-Walk 032) joins the list: fourteen studies.
     for slug in ("001-enoch-and-the-canon", "002-conspiracy-starters",
                  "003-language-writing-abraham", "004-jubilees-and-the-canon",
                  "005-jasher-lost-and-later", "006-luke-22-43-44-dossier",
                  "007-abraham-ur-dossier", "008-erasmus-johannine-comma",
                  "009-ending-of-mark", "010-pericope-adulterae",
                  "011-canon-list-comparison", "012-geneva-bible-1560",
-                 "013-ethiopian-bible-81-books"):
+                 "013-ethiopian-bible-81-books",
+                 "014-torah-five-books-witnesses"):
         text = open(os.path.join(SITE, "studies", slug + ".html"),
                     encoding="utf-8").read()
         if 'id="plain-terms"' not in text:
@@ -641,6 +650,9 @@ def check_two_tap():
                "studies/001-enoch-and-the-canon.html": None,
                "studies/012-geneva-bible-1560.html": None,
                "studies/013-ethiopian-bible-81-books.html": None,
+               # Study 014 filed (Cross-Walk 032): its article page
+               # joins the two-tap targets.
+               "studies/014-torah-five-books-witnesses.html": None,
                # Round 5 (CW035): the evidence entry point on the
                # homepage puts the D-17/D-21 pages within two taps.
                "evidence/vaticanus-mark16.html": None,
@@ -660,16 +672,22 @@ def check_two_tap():
         if t not in seen:
             problems.append(f"not reachable in ≤2 taps: {t}")
     index = open(os.path.join(SITE, "index.html"), encoding="utf-8").read()
-    if "ai/studies/014" in index or "014-torah" in index:
-        problems.append("homepage links to the UNPUBLISHED Study 014 "
-                        "(CG-D59 violation)")
+    # CG-D59, published-state form (Cross-Walk 032): Study 014 is
+    # filed, so the homepage must link its ARTICLE page; a link to the
+    # library copy (ai/studies/014…) as the reading route still fails.
+    if "studies/014-torah-five-books-witnesses.html" not in index:
+        problems.append("homepage does not link the PUBLISHED Study 014 "
+                        "article page (CG-D59 published-state violation)")
+    if "ai/studies/014" in index:
+        problems.append("homepage links the Study 014 library copy "
+                        "instead of its article page (CG-D59 violation)")
     if problems:
         report(name, "FAIL", "; ".join(problems))
     else:
-        report(name, "PASS", "giants + the Study 001/012/013 ARTICLE "
+        report(name, "PASS", "giants + the Study 001/012/013/014 ARTICLE "
                              "pages (and the 001 library copy) reachable "
                              "in ≤2 taps from the homepage's static links; "
-                             "no link to unpublished Study 014")
+                             "Study 014 linked in its published state")
 
 
 # Round 4 Phase 2 (CW028) — the navigation structure the Phase 1 build
@@ -682,7 +700,8 @@ ARTICLE_SLUGS = ["001-enoch-and-the-canon", "002-conspiracy-starters",
                  "006-luke-22-43-44-dossier", "007-abraham-ur-dossier",
                  "008-erasmus-johannine-comma", "009-ending-of-mark",
                  "010-pericope-adulterae", "011-canon-list-comparison",
-                 "012-geneva-bible-1560", "013-ethiopian-bible-81-books"]
+                 "012-geneva-bible-1560", "013-ethiopian-bible-81-books",
+                 "014-torah-five-books-witnesses"]
 ALL_PAGES = (["index.html", "overview.html", "docs.html", "ai.html",
               "security.html", "progress.html", "glossary.html",
               "search.html", "giants.html", "investigations/ch-001.html",

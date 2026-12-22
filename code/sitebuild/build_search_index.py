@@ -217,10 +217,12 @@ def claim_entries():
         })
 
     # (a) CG-ACC-001 mapping — Studies 001–004, fullest accounting context;
-    #     Studies 012–013 mapping (Cross-Walk 026) read the same way.
+    #     Studies 012–013 mapping (Cross-Walk 026) and Study 014 mapping
+    #     (Cross-Walk 032) read the same way.
     mapped_ids = set()
     for mapping in (ROOT / "reference" / "claim-accounting" / "studies-001-004-counting-units.csv",
-                    ROOT / "reference" / "claim-accounting" / "studies-012-013-counting-units.csv"):
+                    ROOT / "reference" / "claim-accounting" / "studies-012-013-counting-units.csv",
+                    ROOT / "reference" / "claim-accounting" / "study-014-counting-units.csv"):
         if not mapping.exists():
             continue
         with open(mapping, newline="", encoding="utf-8") as fh:

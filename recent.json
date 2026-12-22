@@ -173,5 +173,12 @@
   "timestamp": "2026-12-21T16:15:00-06:00",
   "summary": "Four fixes from the Dec 21, 2026 homepage audit, approved by Calvin and applied at the generators so no rebuild can drop them. The homepage now has exactly one h1 — its masthead brand, wrapped by the site builder on that page only, the topbar's appearance unchanged. Every page opens with a skip-to-content link (first focusable element, hidden until keyboard focus) whose target is the page's main landmark. The homepage head carries a favicon — drawn by the metadata builder from the Parchment palette, the share image's identity at icon size — and a theme colour matching the parchment desk. A styled 404 page now stands at the site root with the full navigation, a plain statement that the page does not exist, and links home and to the Document Library; it is deliberately absent from the sitemap and the search index. A new regression check (26) guards all four. The audit's fifth item (structured data) was not approved and is not built. No claim graded or changed.",
   "link": "ai/cross-walks/036-homepage-audit-fixes.md"
+ },
+ {
+  "kind": "Study",
+  "title": "Study 014 filed — The Torah: the Five Books and Their Witnesses (Cross-Walk 032)",
+  "timestamp": "2026-12-21T18:30:00-06:00",
+  "summary": "The Torah study, drafted December 19, 2026, is integrated and filed with the corrections file applied in full: the working Hebrew text is correctly identified as UXLC 1.2 — the pinned release of the independently maintained fork of WLC 4.20 — with its licence stated precisely (the Hebrew text only, never a blanket public-domain claim); Aleppo's losses are kept in four separate categories (missing leaves, recovered fragments, photographs, reconstruction), with the 294/295 leaf-count difference printed as the counting basis it is; Leningrad's date is reconciled against its colophon's five era reckonings rather than harmonised; the Brooklyn Exodus 8 fragment is cited to Ofer, Textus 26 (2016); and the MS Nablus 6 edition (Florentin & Tal, 2025) joins the access table with its qualifications. Eighteen claims graded — 7 hold up, 3 partly hold, 8 don't hold, 0 can't verify — and the headline totals move to 183 printed / 175 unique. The round also files Calvin's six Dec 21 approvals (APR-020–025).",
+  "link": "studies/014-torah-five-books-witnesses.html"
  }
 ]

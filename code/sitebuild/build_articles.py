@@ -2,7 +2,7 @@
 """build_articles.py — Round 4 Phase 2: readable article pages for the
 filed studies (CG-D59/D62/D66/D67; design register Cycle 18).
 
-Every published study (001–013) is rendered as a full article page at
+Every published study (001–014) is rendered as a full article page at
 studies/NNN-slug.html. This is a RENDERING of the filed studies in
 studies/ (mirrored at ai/studies/): no claim is altered, added, or
 softened. The discipline is mechanical:
@@ -17,11 +17,11 @@ softened. The discipline is mechanical:
     compares every article's annotation set against that record and
     fails the build on any mismatch;
   * the article template orders the page for readers (CG-D67):
-    plain-terms block first (D-16, extended to all thirteen studies),
+    plain-terms block first (D-16, extended to all fourteen studies),
     a compact contents menu (CG-D66), then the study itself, then the
     evidence figures where the project holds them, then related
     articles and the route back to the library record;
-  * for Studies 001/012/013 the plain-terms block is the study's own
+  * for Studies 001/012/013/014 the plain-terms block is the study's own
     head blockquote, moved (not duplicated) into the template slot;
     for the other ten it was written for this build from the filed
     verdicts and is labelled as the article's summary layer.
@@ -350,6 +350,10 @@ STUDIES = [
       "The Ethiopian Bible and the 81-Book Canon", "Study 013",
       (3, 3, 5, 1), related=("001", "011", "004"),
       idmap=lambda c: "S013-" + c.replace("-", "")),
+    S("014", "014-torah-five-books-witnesses",
+      "The Torah — the Five Books and Their Witnesses", "Study 014",
+      (7, 3, 8, 0), related=("011", "013", "001"),
+      idmap=lambda c: "S014-" + c.replace("-", "")),
 ]
 BY_NUM = {s["num"]: s for s in STUDIES}
 
