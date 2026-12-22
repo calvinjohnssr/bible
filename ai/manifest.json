@@ -1,5 +1,5 @@
 {
-  "count": 200,
+  "count": 202,
   "files": [
     {
       "path": "CHATGPT-GITHUB-ACCESS.md",
@@ -108,8 +108,8 @@
     },
     {
       "path": "studies/014-torah-five-books-witnesses.md",
-      "bytes": 46964,
-      "sha256": "bd72b61d242d94e359062d92674c9898284f0889e6435eaca2a225d46330f465"
+      "bytes": 48263,
+      "sha256": "3caf3578440ed779b2d87f52d28d23f88a25a165bc7c4fb3576196121d223fd7"
     },
     {
       "path": "studies/README.md",
@@ -150,6 +150,11 @@
       "path": "reference/approvals-record.md",
       "bytes": 39209,
       "sha256": "41e1e9eea565cd0edf5ce001b693eac07874018320da81b0699602b7d4983f62"
+    },
+    {
+      "path": "reference/cg-gr-03-f1-ofer-481-verification-2.md",
+      "bytes": 11700,
+      "sha256": "cfc18c5e2785164cdc33811b58d64d09cd66bdbe758ffd62f5a4c6ba37aea3df"
     },
     {
       "path": "reference/claim-register.md",
@@ -955,6 +960,11 @@
       "path": "cross-walks/037-chip-nesting-register-and-l3.md",
       "bytes": 29240,
       "sha256": "5790e3b3a700e92a1aa422af4606ad79e988c8c2be34180ef6771e61610bd1e6"
+    },
+    {
+      "path": "cross-walks/038-message-058-h-closure-ofer-pack-identity.md",
+      "bytes": 37010,
+      "sha256": "da1e4ef458dd914de7a7eb080fb1f995252190ff165d08a3a7d78a7b1b19eafc"
     },
     {
       "path": "evidence-images/README.md",
