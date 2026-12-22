@@ -126,6 +126,14 @@ built site tree, so a previously corrected condition cannot silently return:
      exactly that census. Delegates to tests/html_nesting_check.py.
      Source-level (class A); it verifies well-nesting only and is
      never evidence for rendered classes B-F.
+ 28. Published checker retrievability (Cross-Walk 039) — the
+     standalone stack parser of check 27 must itself be retrievable
+     from the published tree, at tests/html_nesting_check.py, byte-
+     identical (SHA-256) to the operative tests/html_nesting_check.py
+     it is a copy of. Filed after BP-MSG-20261222-903 §5 recorded
+     that an independent party could read check 27's invocation in
+     the published tree but could not execute the parser from
+     published material. Presence + hash only (class A).
 
 Read-only property: every check in this suite only reads. A failed
 check blocks publication without touching the last verified version
@@ -384,6 +392,10 @@ ALLOW_DIR_EXTS = {
     # evidence pages and D-21 passage explorers live under evidence/
     # as .html only.
     "evidence": {".html"},
+    # Deliberate extension at Cross-Walk 039: the standalone check-27
+    # parser is published under tests/ as .py so an independent party
+    # can retrieve and execute it from the published tree (903 §5).
+    "tests": {".py"},
 }
 
 
@@ -879,6 +891,29 @@ def check_html_nesting():
                f"html nesting exit {proc.returncode}: {summary}")
 
 
+def check_published_checker():
+    name = ("28. Published checker retrievability — Cross-Walk 039 "
+            "(site/tests/html_nesting_check.py byte-identical to the "
+            "operative parser; class A)")
+    operative = os.path.join(ROOT, "tests", "html_nesting_check.py")
+    published = os.path.join(SITE, "tests", "html_nesting_check.py")
+    if not os.path.isfile(published):
+        report(name, "FAIL", "site/tests/html_nesting_check.py missing "
+                             "from the published tree")
+        return
+    import hashlib
+    def digest(p):
+        return hashlib.sha256(open(p, "rb").read()).hexdigest()
+    op, pub = digest(operative), digest(published)
+    if op == pub:
+        report(name, "PASS", f"published copy present, SHA-256 {pub} "
+                             f"MATCHES the operative parser")
+    else:
+        report(name, "FAIL", f"published copy SHA-256 {pub} != operative "
+                             f"{op} — the retrievable parser has drifted "
+                             f"from the one check 27 runs")
+
+
 def main():
     print("D-23 PRE-PUBLISH REGRESSION CHECKS — mechanically testable subset")
     print("(semantic accuracy is not machine-checkable; it stays with cross-walk review)\n")
@@ -914,6 +949,7 @@ def main():
     check_evidence_pages()
     check_homepage_audit()
     check_html_nesting()
+    check_published_checker()
     failed = [n for n, s in RESULTS if s == "FAIL"]
     print(f"\nSummary: {sum(1 for _, s in RESULTS if s == 'PASS')} PASS, "
           f"{len(failed)} FAIL, {sum(1 for _, s in RESULTS if s == 'SKIP')} SKIP")

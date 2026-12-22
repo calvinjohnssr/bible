@@ -1,5 +1,5 @@
 {
-  "count": 204,
+  "count": 211,
   "files": [
     {
       "path": "CHATGPT-GITHUB-ACCESS.md",
@@ -33,8 +33,8 @@
     },
     {
       "path": "QUEUE.md",
-      "bytes": 167724,
-      "sha256": "b6937a8904200d92f8a052378e7774efd96debd86e0b583460d32969938188e8"
+      "bytes": 173389,
+      "sha256": "481f44bd328870fc76d79701f466bb0c761f0e35399d4e2c763f1c8c9435bcf8"
     },
     {
       "path": "README.md",
@@ -382,6 +382,36 @@
       "sha256": "bacd9b339b6f41b77711fdf9ccf6a4e3202cd1d1266b0ddc853f253cb573fdb5"
     },
     {
+      "path": "reference/snapshot-entry23/BLOCKED-status.md",
+      "bytes": 4725,
+      "sha256": "5627739655735a8e5650ea79ac79d2feba9ce9ad9d98600e9890040df9752c3b"
+    },
+    {
+      "path": "reference/snapshot-entry23/publisher-shell-manifest.json",
+      "bytes": 11679,
+      "sha256": "c5fd540edfc242a2c3693f4ecda77dcb851de46709ec9776b7f3185b5e4039fc"
+    },
+    {
+      "path": "reference/snapshot-entry23/publisher-shell-manifest.md",
+      "bytes": 9408,
+      "sha256": "f18017103cfab911a1db18bd875cc4323a2b13cbb5276605b41c9fda3c29418f"
+    },
+    {
+      "path": "reference/snapshot-entry23/route-memo.md",
+      "bytes": 6089,
+      "sha256": "f5405024f0530c155d03333d4c60655fe5fc328ac6c12e049d14bdfdd26efcfb"
+    },
+    {
+      "path": "reference/snapshot-entry23/snapshot-inventory.json",
+      "bytes": 42262,
+      "sha256": "a1ce9a6116e1fafc07c31221e275f293d852b4cef90d687544a138d651f689f4"
+    },
+    {
+      "path": "reference/snapshot-entry23/snapshot-inventory.md",
+      "bytes": 34701,
+      "sha256": "bd78d389888f7853d57bc1bf3eed030cf48ee39e3b279699dc67511cbe711393"
+    },
+    {
       "path": "sources/README.md",
       "bytes": 229,
       "sha256": "4b8262446c1d82f92d7c59ca6e2d171f54d0662f713b712f59561a5c7cd47de4"
@@ -403,8 +433,8 @@
     },
     {
       "path": "comms/processing-state-claude.json",
-      "bytes": 24060,
-      "sha256": "ad2f8e9a8965816d17239bed34c8f8a50da2b081b26eea285b3f17aa92082777"
+      "bytes": 30541,
+      "sha256": "a3eb8d7373a27ee5706b01caa24558b4100ed66f57d1a67cb66ddbb927229e0c"
     },
     {
       "path": "comms/to-chatgpt/BP-MSG-20261218-901.body.md",
@@ -975,6 +1005,11 @@
       "path": "cross-walks/038-message-058-h-closure-ofer-pack-identity.md",
       "bytes": 40238,
       "sha256": "15a1d6a55265f009dd871c1d6c13c6059ce987c2cd9f3ecc83eca226b7f7461b"
+    },
+    {
+      "path": "cross-walks/039-message-903-c-closure-checker-snapshot.md",
+      "bytes": 27161,
+      "sha256": "12fea1cb4204a8c4f366a8b0f2e7fac0e4793f9d22c0d5e811937afcf1ac63fa"
     },
     {
       "path": "evidence-images/README.md",
