@@ -147,8 +147,12 @@ def render_nav(prefix, current):
     return out
 
 
-def render_footer():
-    return (TEMPLATES / "footer.tmpl").read_text(encoding="utf-8").rstrip("\n")
+def render_footer(prefix):
+    # {{PREFIX}} (Cross-Walk 033, APR-026): the footer's licence line
+    # links to the security page's licence section, so — like the nav —
+    # it is rendered per page depth.
+    out = (TEMPLATES / "footer.tmpl").read_text(encoding="utf-8").rstrip("\n")
+    return out.replace("{{PREFIX}}", prefix)
 
 
 def render_crumbs(prefix, trail):
@@ -197,7 +201,7 @@ def adopt_block(text, markers, body, page, what, pattern):
 
 def transform(text, rel, prefix, current, trail):
     nav = render_nav(prefix, current)
-    footer = render_footer()
+    footer = render_footer(prefix)
     if M_NAV[0] in text:
         text = replace_block(text, M_NAV, nav, rel, "nav")
     elif rel == "index.html":

@@ -261,6 +261,9 @@ REQUIRED = ["index.html", "overview.html", "docs.html", "ai.html", "security.htm
             "search-index.json", "investigations/ch-001.html", "theme.css",
             "giants.html", "sitemap.xml", "robots.txt", "og-image.png",
             "data.json", "recent.json", "publication.json", "ai/manifest.json", "ai/QUEUE.md",
+            # Cross-Walk 033 (APR-026): the licence pair and the citation
+            # file at the published-tree root.
+            "LICENSE", "LICENSE-CONTENT.md", "CITATION.cff",
             "ai/reference/claim-register.md", "ai/reference/corrections-register.md",
             "ai/reference/adversarial-challenge-register.md",
             # Round 4 Phase 2 (CW028): the drawer enhancement script and
@@ -351,7 +354,11 @@ def check_credentials():
 # ".png" (the generated share image) and ".xml" (the generated sitemap)
 # added deliberately at Cross-Walk 027 (Round 4 sharing/discovery
 # clusters), with "sitemap.xml" and "robots.txt" as named files.
-ALLOW_TOP_NAMES = {"_headers", ".nojekyll", "sitemap.xml", "robots.txt"}
+# "LICENSE" and "CITATION.cff" added deliberately at Cross-Walk 033
+# (APR-026 licence application): the repo-root licence file carries no
+# extension, and the citation file's .cff extension is its schema's own.
+ALLOW_TOP_NAMES = {"_headers", ".nojekyll", "sitemap.xml", "robots.txt",
+                   "LICENSE", "CITATION.cff"}
 ALLOW_TOP_EXTS = {".html", ".css", ".js", ".json", ".md", ".png", ".xml"}
 ALLOW_DIR_EXTS = {
     "ai": {".md", ".json", ".csv", ".jpg", ".jpeg", ".png"},

@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this record, please cite it as below."
+title: "The Bible Project — Manuscripts, Canon & Claims Checked Against the Record"
+type: software
+authors:
+  - family-names: "Johns"
+    given-names: "Calvin Lee"
+    name-suffix: "Sr."
+abstract: >-
+  The public record of the Bible Project: the Bible and its ancient
+  witnesses studied at PhD depth — every reading collated, every claim
+  graded holds up / partly / doesn't hold / can't verify, every
+  correction on the record. A running, public study of the Bible in all
+  its witnesses: the Hebrew Bible / Old Testament, the New Testament,
+  the deuterocanonical books, and the wider ancient literature that
+  surrounds them, with readings collated across the Masoretic Text, the
+  Septuagint, the Dead Sea Scrolls, and the ancient versions.
+repository-code: "https://github.com/calvinjohnssr/bible"
+url: "https://bible-project-ahh.pages.dev/"
+license: "CC-BY-4.0"
+keywords:
+  - Bible
+  - textual criticism
+  - canon formation
+  - manuscripts
+  - Dead Sea Scrolls
+  - Septuagint
+  - pseudepigrapha
