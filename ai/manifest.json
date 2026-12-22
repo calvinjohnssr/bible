@@ -1,5 +1,5 @@
 {
-  "count": 198,
+  "count": 200,
   "files": [
     {
       "path": "CHATGPT-GITHUB-ACCESS.md",
@@ -33,8 +33,8 @@
     },
     {
       "path": "QUEUE.md",
-      "bytes": 161949,
-      "sha256": "5a3ddbaf0947b35dad07039360b7c34cfc897cf2580e892f4ed2f7ac11361af3"
+      "bytes": 162570,
+      "sha256": "a641b164b5864d7a36098d56bcc709a5cce34c580b5dba4e005804369d6e8388"
     },
     {
       "path": "README.md",
@@ -253,8 +253,8 @@
     },
     {
       "path": "reference/publication-verification-log.md",
-      "bytes": 66285,
-      "sha256": "e43815d091dcec7a4d886e2588380083aff6ff9ee04ae33a4577f07e71d904ce"
+      "bytes": 68877,
+      "sha256": "5403d3ceee319cc698c41e961edb5dca20cb4b54702f8f610cc652d189bec1a2"
     },
     {
       "path": "reference/sinaiticus-1john5-inspection.md",
@@ -398,8 +398,8 @@
     },
     {
       "path": "comms/processing-state-claude.json",
-      "bytes": 19705,
-      "sha256": "5d1ec7313f7e435249393f5bdaf448985037e5bda650c58d3ee6e24367f63c68"
+      "bytes": 24060,
+      "sha256": "ad2f8e9a8965816d17239bed34c8f8a50da2b081b26eea285b3f17aa92082777"
     },
     {
       "path": "comms/to-chatgpt/BP-MSG-20261218-901.body.md",
@@ -772,9 +772,19 @@
       "sha256": "7111f7cb2bc223e0bb06a566fc608f081ad42bf7c7428751fb137b097e4e5661"
     },
     {
+      "path": "comms/to-chatgpt/BP-MSG-20261222-058.body.md",
+      "bytes": 9999,
+      "sha256": "6f44f44a1a7d80b6ffc5be18cf137c792309701aada6a3cf4712c606d22f53d9"
+    },
+    {
+      "path": "comms/to-chatgpt/BP-MSG-20261222-058.json",
+      "bytes": 790,
+      "sha256": "c4912342aab18a69c827d6b572182da853bcddb3719ba84ca9d25e24a557671e"
+    },
+    {
       "path": "comms/to-chatgpt/manifest.json",
-      "bytes": 20380,
-      "sha256": "1c1c4848976416b6ec49015694c4413a96799ec5e011de69d872eaff6b08e8ae"
+      "bytes": 20958,
+      "sha256": "16392faa3fa6d7e235c5ea0bba7653ef084be8c467b36af0e1557e9f86bbf19f"
     },
     {
       "path": "cross-walks/005-chatgpt-master-plan.md",
@@ -943,8 +953,8 @@
     },
     {
       "path": "cross-walks/037-chip-nesting-register-and-l3.md",
-      "bytes": 25324,
-      "sha256": "f2401a244c50301d6ee2a6e3fda57376683eb61b913e4067ed458ad014fc5041"
+      "bytes": 29240,
+      "sha256": "5790e3b3a700e92a1aa422af4606ad79e988c8c2be34180ef6771e61610bd1e6"
     },
     {
       "path": "evidence-images/README.md",
