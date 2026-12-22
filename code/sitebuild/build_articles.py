@@ -401,16 +401,30 @@ def verdict_of(text):
 
 def chipify(cell_html, letter):
     """Wrap the first verdict phrase in a chip span (text + class; the
-    symbol is CSS, the words stay)."""
+    symbol is CSS, the words stay).
+
+    Cross-Walk 037: when the phrase arrives wrapped in <strong>...</strong>
+    (inline() has already rendered the markdown bold), the trailing
+    </strong> is consumed into the match and re-emitted INSIDE the
+    span, so the chip is well-nested:
+    <span class="chip ..."><strong>Holds up</strong></span>. The close
+    is moved only as the pair of a consumed opening <strong>; on every
+    other path the match still ends at the phrase, byte-for-byte as
+    before (a </strong> following a non-bold phrase is left untouched).
+    """
     cls = CHIP_CLASS[letter]
     for phrase in ("Doesn't hold", "Partly holds", "Holds up",
                    "Can't verify", "Does not hold"):
-        pat = re.compile(r"(<strong>)?(" + re.escape(phrase) + r")", re.I)
+        pat = re.compile(r"(<strong>)?(" + re.escape(phrase) + r")(</strong>)?", re.I)
         m = pat.search(cell_html)
         if m:
+            if m.group(1) and m.group(3):
+                return (cell_html[:m.start()] + f'<span class="chip {cls}">'
+                        + m.group(1) + m.group(2) + m.group(3) + "</span>"
+                        + cell_html[m.end():])
             return (cell_html[:m.start()] + f'<span class="chip {cls}">'
                     + (m.group(1) or "") + m.group(2) + "</span>"
-                    + cell_html[m.end():])
+                    + cell_html[m.end(2):])
     return cell_html
 
 ID_CELL = re.compile(

@@ -118,6 +118,14 @@ built site tree, so a previously corrected condition cannot silently return:
      serving of the 404 and the favicon is the publishing pass's
      verification, and the rendered focus behaviour belongs to the
      CG-GR-01B battery.
+ 27. HTML nesting (Cross-Walk 037) — every generated .html file in the
+     tree parses under stack discipline with zero misnested closes,
+     stray closes, or unclosed elements. Built for the verdict-chip
+     defect (chipify emitted </span> over an open <strong>, 163 times
+     across 13 study articles); the check FAILS on that tree with
+     exactly that census. Delegates to tests/html_nesting_check.py.
+     Source-level (class A); it verifies well-nesting only and is
+     never evidence for rendered classes B-F.
 
 Read-only property: every check in this suite only reads. A failed
 check blocks publication without touching the last verified version
@@ -855,6 +863,22 @@ def check_homepage_audit():
                f"homepage audit exit {proc.returncode}: {summary}")
 
 
+def check_html_nesting():
+    name = ("27. HTML nesting — Cross-Walk 037 "
+            "(tests/html_nesting_check.py; class A)")
+    proc = subprocess.run(
+        [sys.executable,
+         os.path.join(ROOT, "tests", "html_nesting_check.py")],
+        capture_output=True, text=True)
+    tail = proc.stdout.strip().splitlines()
+    summary = tail[-1] if tail else ""
+    if proc.returncode == 0:
+        report(name, "PASS", summary)
+    else:
+        report(name, "FAIL",
+               f"html nesting exit {proc.returncode}: {summary}")
+
+
 def main():
     print("D-23 PRE-PUBLISH REGRESSION CHECKS — mechanically testable subset")
     print("(semantic accuracy is not machine-checkable; it stays with cross-walk review)\n")
@@ -889,6 +913,7 @@ def main():
     check_comms_validator()
     check_evidence_pages()
     check_homepage_audit()
+    check_html_nesting()
     failed = [n for n, s in RESULTS if s == "FAIL"]
     print(f"\nSummary: {sum(1 for _, s in RESULTS if s == 'PASS')} PASS, "
           f"{len(failed)} FAIL, {sum(1 for _, s in RESULTS if s == 'SKIP')} SKIP")
