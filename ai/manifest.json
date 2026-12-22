@@ -1,5 +1,5 @@
 {
-  "count": 213,
+  "count": 214,
   "files": [
     {
       "path": "CHATGPT-GITHUB-ACCESS.md",
@@ -33,8 +33,8 @@
     },
     {
       "path": "QUEUE.md",
-      "bytes": 173389,
-      "sha256": "481f44bd328870fc76d79701f466bb0c761f0e35399d4e2c763f1c8c9435bcf8"
+      "bytes": 179487,
+      "sha256": "489fafc8de2fc6a6fcb2f54c8158f622a9a57c88055c64764e1c97cd0028ad70"
     },
     {
       "path": "README.md",
@@ -378,8 +378,8 @@
     },
     {
       "path": "reference/round6-pack/test-register.json",
-      "bytes": 38140,
-      "sha256": "bacd9b339b6f41b77711fdf9ccf6a4e3202cd1d1266b0ddc853f253cb573fdb5"
+      "bytes": 38285,
+      "sha256": "2e37f40e582d2a635205673bedf0acacd8e16a3ee4deec043b1c7ec345352646"
     },
     {
       "path": "reference/snapshot-entry23/BLOCKED-status.md",
@@ -433,8 +433,8 @@
     },
     {
       "path": "comms/processing-state-claude.json",
-      "bytes": 30541,
-      "sha256": "a3eb8d7373a27ee5706b01caa24558b4100ed66f57d1a67cb66ddbb927229e0c"
+      "bytes": 35481,
+      "sha256": "5b29fb40488a375f19adc97bd91b51ecd374fea197632c681f6b289d08a1d66d"
     },
     {
       "path": "comms/to-chatgpt/BP-MSG-20261218-901.body.md",
@@ -1020,6 +1020,11 @@
       "path": "cross-walks/039-message-903-c-closure-checker-snapshot.md",
       "bytes": 31389,
       "sha256": "8673c7b09a8d47e30e038cf03f7cb5e851b8ae104e63935be865abed8e55c60f"
+    },
+    {
+      "path": "cross-walks/040-messages-060-061-063-register-correction.md",
+      "bytes": 28620,
+      "sha256": "ced30334a296accc007869968bed73f1d0ad87b4c1a227706d63f7ced606c72f"
     },
     {
       "path": "evidence-images/README.md",
