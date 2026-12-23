@@ -1,6 +1,6 @@
 {
   "record": "Bible Project publication record \u2014 one record for the structured data and every displayed revision stamp (S-09/D-35, Cross-Walk 016).",
-  "research_data_generated_utc": "2026-12-23T17:31:29Z",
+  "research_data_generated_utc": "2026-12-23T17:45:32Z",
   "research_data_sources": {
     "reference/claim-register.md": "8866fef802600655924d7b7f66c539d9b2f3443d8883a0f9f9ba27d3601554ff",
     "reference/corrections-register.md": "bd1bb13dbaa41839522693c58668f386fd92e9ccf6376d514b04c55fcfa33676",
@@ -9,10 +9,10 @@
   "source_revision": {
     "kind": "ai-library manifest digest (SHA-256 of ai/manifest.json; a consistency fingerprint, not authentication \u2014 Audit 001 \u00a78.2)",
     "manifest_file": "ai/manifest.json",
-    "manifest_sha256": "e972ebf6bfe0e1226e764a65629697c77c153a79cc82e5ad0ccf8fbc4daf0fd0",
-    "manifest_file_count": 222
+    "manifest_sha256": "79467e2f51cf2dc8f21cdf6d848fe0b70d40ab464ecc2e3c2eb4ee417ac84511",
+    "manifest_file_count": 224
   },
-  "publication_built_utc": "2026-12-23T17:31:43Z",
+  "publication_built_utc": "2026-12-23T17:45:36Z",
   "deployment_verified_utc": null,
   "deployment_verification_note": "Recorded by the publishing pass at publication (Rule 38; check_regression check 8 live variant). Not a build-time value; never stamped by this script."
 }
