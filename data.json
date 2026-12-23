@@ -302,14 +302,18 @@
     {
       "id": "CORR-009",
       "title": "Study 011's Ethiopian row: the Sinodos named as one item where its own figure counts it as four (CORR-009)"
+    },
+    {
+      "id": "CORR-010",
+      "title": "Cross-Walk 041 §3's attribution of the dual-065 envelope defects to ChatGPT's message 066 was a misreading by Muse (CORR-010)"
     }
   ],
   "generated": {
     "by": "site/code/sitebuild/build_data_json.py",
-    "generated_utc": "2026-12-23T06:29:22Z",
+    "generated_utc": "2026-12-23T17:31:29Z",
     "sources": {
       "reference/claim-register.md": "8866fef802600655924d7b7f66c539d9b2f3443d8883a0f9f9ba27d3601554ff",
-      "reference/corrections-register.md": "aefc5ad04544f8432079c1a09f5b553da09cc918404181f6599147bf0aed0fbb",
+      "reference/corrections-register.md": "bd1bb13dbaa41839522693c58668f386fd92e9ccf6376d514b04c55fcfa33676",
       "site/code/sitebuild/data_snapshot.json": "be2506bb88550520e312d2a5bfb21027c366ee1b60453ce84079682ce50731c4"
     }
   },
