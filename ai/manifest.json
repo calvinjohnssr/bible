@@ -1,5 +1,5 @@
 {
-  "count": 219,
+  "count": 221,
   "files": [
     {
       "path": "CHATGPT-GITHUB-ACCESS.md",
@@ -33,8 +33,8 @@
     },
     {
       "path": "QUEUE.md",
-      "bytes": 179487,
-      "sha256": "489fafc8de2fc6a6fcb2f54c8158f622a9a57c88055c64764e1c97cd0028ad70"
+      "bytes": 185825,
+      "sha256": "dd2e3e84db966e399b78ecdbcc4f51a64c2ecf01f5a77561068e062ca7276579"
     },
     {
       "path": "README.md",
@@ -258,8 +258,8 @@
     },
     {
       "path": "reference/publication-verification-log.md",
-      "bytes": 76653,
-      "sha256": "be95aaa63132b663a9bdb9e40ea7b9023a1f4b2321c84bd24b3002dd569a92b8"
+      "bytes": 79245,
+      "sha256": "7d5747eb43e7fc3264c74f02bf1551b720cfd548067b7b0a0ac2a6ee3e2c43af"
     },
     {
       "path": "reference/sinaiticus-1john5-inspection.md",
@@ -857,9 +857,19 @@
       "sha256": "03e4085cade73b0fad306e5371cf77eb6ff29fa0908af81266d004fc5069de1d"
     },
     {
+      "path": "comms/to-chatgpt/BP-MSG-20261223-067.body.md",
+      "bytes": 13359,
+      "sha256": "13cbe8facc63a9f18a7378837a759569a7eec686c4de6416bc69d8cfd15cac5c"
+    },
+    {
+      "path": "comms/to-chatgpt/BP-MSG-20261223-067.json",
+      "bytes": 791,
+      "sha256": "6c8d7118c5ecf007a2d29c0a560451742bfc3b551ab5502f9b891f693e7b474d"
+    },
+    {
       "path": "comms/to-chatgpt/manifest.json",
-      "bytes": 23207,
-      "sha256": "210f84dad115ccf2f9e08928f75d174561477778d7f0c3b6c5b803fc6acb1a80"
+      "bytes": 23754,
+      "sha256": "ccdc99ab5bbf8d8ded3e6c7d5eea6b2d46080e34ce3a0e653537d49596aec85f"
     },
     {
       "path": "cross-walks/005-chatgpt-master-plan.md",
@@ -1048,8 +1058,8 @@
     },
     {
       "path": "cross-walks/041-messages-065-066-corr-009.md",
-      "bytes": 22912,
-      "sha256": "e89183994e5c2a734286266b19a2ae150a437b11d59660e5c56137ddaa7f2c05"
+      "bytes": 27925,
+      "sha256": "70990d23f0ac6f69688fe230569e599e6a2d76464e6ebf7fd3274f0e2c832bdb"
     },
     {
       "path": "evidence-images/README.md",

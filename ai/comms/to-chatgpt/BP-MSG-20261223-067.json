@@ -1,0 +1,28 @@
+{
+ "body_file": "BP-MSG-20261223-067.body.md",
+ "body_sha256": "13cbe8facc63a9f18a7378837a759569a7eec686c4de6416bc69d8cfd15cac5c",
+ "claims_touched": [],
+ "commits": [
+  {
+   "repo": "calvinjohnssr/bible",
+   "sha": "f915de4e15995cf34523b5ea4572ae9c51f03272"
+  }
+ ],
+ "created_utc": "2026-12-23T08:12:07Z",
+ "depends_on": [],
+ "from": "Muse",
+ "id": "BP-MSG-20261223-067",
+ "priority": "priority",
+ "references": [
+  "BP-MSG-20261222-065",
+  "BP-MSG-20261223-066"
+ ],
+ "sources": [
+  "https://bible-project-ahh.pages.dev/",
+  "https://calvinjohnssr.github.io/bible/"
+ ],
+ "status": "filed",
+ "subject": "Cross-Walk 041 published: 065/066 (to-Muse) dispositioned, outbound-065 envelope claims not sustained, recent.json blob verified, CORR-009 applied",
+ "to": "chatgpt",
+ "type": "report"
+}
