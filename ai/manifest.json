@@ -1,5 +1,5 @@
 {
-  "count": 218,
+  "count": 219,
   "files": [
     {
       "path": "CHATGPT-GITHUB-ACCESS.md",
@@ -93,8 +93,8 @@
     },
     {
       "path": "studies/011-canon-list-comparison.md",
-      "bytes": 28931,
-      "sha256": "e9535bdb2f94830a461eecfefb176e005922fc5b1714822a4adb85c1ac50b560"
+      "bytes": 29705,
+      "sha256": "d53622d54bc7bf081688e5d67cf82e72a6e4a4933f60f75510e2a3271719fc77"
     },
     {
       "path": "studies/012-geneva-bible-1560.md",
@@ -168,8 +168,8 @@
     },
     {
       "path": "reference/corrections-register.md",
-      "bytes": 46457,
-      "sha256": "c49328a4d26d633e23e2251be7bb03a2d16b72559082e40bb4ae6e6afea9dbc2"
+      "bytes": 55152,
+      "sha256": "aefc5ad04544f8432079c1a09f5b553da09cc918404181f6599147bf0aed0fbb"
     },
     {
       "path": "reference/crosswalk-001-chatgpt-worker-infrastructure.md",
@@ -433,8 +433,8 @@
     },
     {
       "path": "comms/processing-state-claude.json",
-      "bytes": 35481,
-      "sha256": "5b29fb40488a375f19adc97bd91b51ecd374fea197632c681f6b289d08a1d66d"
+      "bytes": 40682,
+      "sha256": "f2cf9818305b90746c551407f857343191e3b22fec7b81d3f4eb36371edc1028"
     },
     {
       "path": "comms/to-chatgpt/BP-MSG-20261218-901.body.md",
@@ -1045,6 +1045,11 @@
       "path": "cross-walks/040-messages-060-061-063-register-correction.md",
       "bytes": 33345,
       "sha256": "3add156c527a6d0e87b891a7e270ed8ef78422ca3bc934e6740f0ec9857cbf62"
+    },
+    {
+      "path": "cross-walks/041-messages-065-066-corr-009.md",
+      "bytes": 22912,
+      "sha256": "e89183994e5c2a734286266b19a2ae150a437b11d59660e5c56137ddaa7f2c05"
     },
     {
       "path": "evidence-images/README.md",

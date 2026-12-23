@@ -298,14 +298,18 @@
     {
       "id": "CORR-008",
       "title": "Claim register §7.8's R21 rows aligned to the governing Reference 2.1 text (CORR-008)"
+    },
+    {
+      "id": "CORR-009",
+      "title": "Study 011's Ethiopian row: the Sinodos named as one item where its own figure counts it as four (CORR-009)"
     }
   ],
   "generated": {
     "by": "site/code/sitebuild/build_data_json.py",
-    "generated_utc": "2026-12-22T00:13:21Z",
+    "generated_utc": "2026-12-23T06:29:22Z",
     "sources": {
       "reference/claim-register.md": "8866fef802600655924d7b7f66c539d9b2f3443d8883a0f9f9ba27d3601554ff",
-      "reference/corrections-register.md": "c49328a4d26d633e23e2251be7bb03a2d16b72559082e40bb4ae6e6afea9dbc2",
+      "reference/corrections-register.md": "aefc5ad04544f8432079c1a09f5b553da09cc918404181f6599147bf0aed0fbb",
       "site/code/sitebuild/data_snapshot.json": "be2506bb88550520e312d2a5bfb21027c366ee1b60453ce84079682ce50731c4"
     }
   },
