@@ -28,8 +28,8 @@
     },
     {
       "path": "PROJECT-RULES.md",
-      "bytes": 20867,
-      "sha256": "4fa6058f39b836b06b3c4c6bf763cfb6f30710feef34ef6cfece701eca3a91b2"
+      "bytes": 21771,
+      "sha256": "bd58327569eab8a4e9ca8ec08041e99ec045802e56d5ab0b284b9025886ef1b2"
     },
     {
       "path": "QUEUE.md",
@@ -148,8 +148,8 @@
     },
     {
       "path": "reference/approvals-record.md",
-      "bytes": 39209,
-      "sha256": "41e1e9eea565cd0edf5ce001b693eac07874018320da81b0699602b7d4983f62"
+      "bytes": 41246,
+      "sha256": "8d58db8285e1f3c55b630e714c18013f119350ae3470aad11cab06265cf54d6d"
     },
     {
       "path": "reference/cg-gr-03-f1-ofer-481-verification-2.md",
