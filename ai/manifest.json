@@ -1,5 +1,5 @@
 {
-  "count": 224,
+  "count": 226,
   "files": [
     {
       "path": "CHATGPT-GITHUB-ACCESS.md",
@@ -33,13 +33,18 @@
     },
     {
       "path": "QUEUE.md",
-      "bytes": 191375,
-      "sha256": "45239baeffd0b9345aa250088f2b94ff2d4d5a085cefeb7d2f236d23d72000ec"
+      "bytes": 194094,
+      "sha256": "dc5147e9b40a4ad8ca5495d5baa554b0da364d812baa1b34d2b6d70d9991e186"
     },
     {
       "path": "README.md",
       "bytes": 2243,
       "sha256": "6c6cc16e19676f3729654613079963f858facbc5d5bd01d19ede70d16bc15b93"
+    },
+    {
+      "path": "STATE.md",
+      "bytes": 3623,
+      "sha256": "42d53cfcb10178041b1c71c6c1771a47d67a863c5a61562526c0d775b53f48be"
     },
     {
       "path": "studies/001-enoch-and-the-canon.md",
@@ -252,6 +257,11 @@
       "sha256": "f1bc7f753f5e54e95638db4f6a80f6d4d094bac03f8e69b67670b865c8aff01f"
     },
     {
+      "path": "reference/phase4-facts.json",
+      "bytes": 1058,
+      "sha256": "2ba3fd361371309fb7aca458c99f7e2e754f1bdf6564cbe49aa328cd1396116c"
+    },
+    {
       "path": "reference/proposition-c-comparison-protocol.md",
       "bytes": 11484,
       "sha256": "24dd7037386b8fb91bbb32959016235b91cf7e16b48d3f14c2d6021f0f740da3"
@@ -433,8 +443,8 @@
     },
     {
       "path": "comms/processing-state-claude.json",
-      "bytes": 43318,
-      "sha256": "bb69a65540524994262f813b0b2d0ff30b86fe1c6d3ded64c26fe357752fa306"
+      "bytes": 53705,
+      "sha256": "8daf588838b5c84ac5fb3dd0004dd6b2680b57556e86913e5f0ec539bc16f4fc"
     },
     {
       "path": "comms/to-chatgpt/BP-MSG-20261218-901.body.md",
