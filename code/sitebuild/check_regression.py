@@ -396,6 +396,12 @@ ALLOW_DIR_EXTS = {
     # parser is published under tests/ as .py so an independent party
     # can retrieve and execute it from the published tree (903 §5).
     "tests": {".py"},
+    # Deliberate extension at the Dec 29, 2026 pilot-discipline adoption:
+    # the comms tripwire workflow lives under .github/workflows/ as .yml
+    # (tripwire only — it gates nothing). The check keys on the top
+    # directory, so this admits .yml anywhere under .github/; the tree
+    # carries exactly one such file and the regression count is watched.
+    ".github": {".yml"},
 }
 
 
